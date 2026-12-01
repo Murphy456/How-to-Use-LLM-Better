@@ -1,0 +1,44 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "audio": null,
+  "status": "无声动态分镜预览，待补旁白与剪辑器工程",
+  "scenes": [
+    {
+      "duration": 8,
+      "title": "周末读书会",
+      "detail": "给已报名者的到场提醒",
+      "caption": "这是一份读书会到场提醒。",
+      "source": "F01"
+    },
+    {
+      "duration": 12,
+      "title": "12月12日",
+      "detail": "2026年 · 15:00–16:00",
+      "caption": "12月12日，15点开始，16点结束。",
+      "source": "F02"
+    },
+    {
+      "duration": 10,
+      "title": "青禾空间",
+      "detail": "二楼讨论室（虚构地点）",
+      "caption": "地点是青禾空间二楼讨论室。",
+      "source": "F03"
+    },
+    {
+      "duration": 10,
+      "title": "请带一本书",
+      "detail": "还有你的笔记本",
+      "caption": "请带一本书和一个笔记本。",
+      "source": "F05"
+    },
+    {
+      "duration": 5,
+      "title": "按通知到场",
+      "detail": "最多12人 · 教学模拟",
+      "caption": "请按已收到的通知到场。",
+      "source": "F04"
+    }
+  ]
+}
