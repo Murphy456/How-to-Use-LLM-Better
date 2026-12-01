@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "issue": 10,
+  "scope": "preparation only",
+  "lesson_minutes": [
+    8,
+    10,
+    12,
+    10,
+    10
+  ],
+  "real_model_api_calls": 0,
+  "actual_response": null,
+  "actual_usage": null,
+  "client_version": null,
+  "errors_and_recovery": "not executed",
+  "revocation_and_stop": "not executed",
+  "additional_purchases": 0,
+  "additional_api_spend": 0,
+  "candidate_provider": "DeepSeek",
+  "candidate_client": "Cherry Studio desktop; not validated",
+  "proposed_max_requests": 4,
+  "proposed_total_call_budget_cny": 1,
+  "budget_approved": false,
+  "all_acceptance_criteria_complete": false,
+  "blocking_conditions": [
+    "usable API account and existing credit",
+    "private credential configuration",
+    "concrete budget confirmation",
+    "working client and actual call capability"
+  ]
+}
