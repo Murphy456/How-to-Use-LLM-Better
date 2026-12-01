@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "pptx_sha256": "d0c754f5a6607d4daea89ed6fd009c31c8f79376b2a4ecb897cb1c267ecb996e",
+  "edit_roundtrip": {
+    "status": "passed",
+    "method": "实际PPTX导入，申请4改6，另存重开核对；定稿仍为4",
+    "test_copy_sha256": "df0ef2500796325ae4f5d66da93669622112c17303b246176a99bd5be2250a4d"
+  },
+  "preview": {
+    "status": "passed",
+    "method": "最终PPTX通过本机Impress引擎转PDF，五页逐一查看",
+    "pages": 5
+  },
+  "playback": {
+    "status": "pending",
+    "observed": "桌面无可用演示应用；尝试启动现有程序未出现演示窗口，本环境只有无界面引擎",
+    "completed_slides": null,
+    "software": null,
+    "version": null
+  },
+  "limits": [
+    "未声称在PowerPoint或WPS中播放通过",
+    "PDF预览不能代替实际幻灯片播放"
+  ]
+}
