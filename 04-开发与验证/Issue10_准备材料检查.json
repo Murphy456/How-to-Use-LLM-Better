@@ -1,20 +1,47 @@
 {
   "date": "2026-12-01",
-  "reference_commit": "97180708358e91fd3b0685ce747be9a7ce65db2a",
-  "scope": "API preparation content and repository structure; no real call",
+  "scope": "GPT编写正文＋本地固定样例回放；仅模拟验收",
   "errors": [],
-  "files_checked": 22,
-  "local_links_checked": 112,
-  "request_json": {
-    "syntax_valid": true,
-    "model": "deepseek-flash",
-    "max_tokens": 512,
-    "thinking": {
-      "type": "disabled"
+  "simulated_records_checked": 6,
+  "stages": [
+    "simulated_success",
+    "simulated_model_error",
+    "simulated_success",
+    "simulated_success",
+    "simulated_client_block",
+    "simulated_server_rejection"
+  ],
+  "simulated_statuses": [
+    200,
+    400,
+    200,
+    200,
+    null,
+    401
+  ],
+  "business_fact_checks": [
+    {
+      "attempt": "01",
+      "facts_matched": true
     },
-    "stream": false,
-    "credential_in_file": false
+    {
+      "attempt": "03",
+      "facts_matched": true
+    },
+    {
+      "attempt": "04",
+      "facts_matched": true
+    }
+  ],
+  "assumed_totals": {
+    "input_tokens": 1000,
+    "output_tokens": 340,
+    "total_tokens": 1340,
+    "cost_cny": "0.00472"
   },
+  "real_api_calls": 0,
+  "real_api_spend_cny": 0,
+  "real_api_implementation_verified": false,
   "lesson_minutes": [
     8,
     10,
@@ -22,31 +49,10 @@
     10,
     10
   ],
-  "design_minutes": 50,
-  "fee_estimate": {
-    "hypothetical_input_tokens": 2000,
-    "maximum_output_tokens": 512,
-    "input_cny_per_million": 2,
-    "output_cny_per_million": 8,
-    "estimated_single_call_cny": 0.008096,
-    "proposed_attempts": 5,
-    "estimated_five_call_cny": 0.04048,
-    "proposed_budget_cny": 1,
-    "approved": false
-  },
-  "real_call_evidence_complete": false,
-  "not_checked": [
-    "actual client operations",
-    "account balance and private credentials",
-    "model response and usage",
-    "error recovery",
-    "credential revocation and stop validation"
-  ],
-  "all_acceptance_criteria_complete": false,
-  "sequence": "normal -> error -> recovery -> migration -> revocation stop",
-  "independent_review": {
-    "standards_remaining": 0,
-    "spec_remaining_important": 3
-  },
-  "status": "preparation_checked; actual_API_acceptance_incomplete"
+  "simulation_file_checks_passed": true,
+  "limits": [
+    "状态码、模型名、用量和单价均为教学设定",
+    "不证明外部API连通或真实凭据撤销",
+    "未记录目标学员独立模拟效果或实际课程时长"
+  ]
 }

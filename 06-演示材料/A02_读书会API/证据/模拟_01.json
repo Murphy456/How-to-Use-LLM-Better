@@ -1,0 +1,49 @@
+{
+  "_teaching": {
+    "evidence_type": "teaching_simulation",
+    "real_api_call": false,
+    "content_origin": "本轮当前GPT助手根据模拟事实编写；不是外部API返回",
+    "protocol_and_usage_origin": "状态码、响应信封、模型占位名与用量均为教学设定",
+    "usage_is_assumed": true,
+    "real_api_spend_cny": 0
+  },
+  "attempt": "01",
+  "simulation_state": {
+    "credential_id": "SIM-CREDENTIAL-1",
+    "configured": true,
+    "revoked": false,
+    "model": "SIM-GPT-CURRENT"
+  },
+  "request": {
+    "model": "SIM-GPT-CURRENT",
+    "messages": [
+      {
+        "role": "user",
+        "content": "教学模拟。周末读书会；接收者已经报名；2026年12月12日15:00–16:00；虚构青禾空间二楼讨论室；最多12人；携带一本书和笔记本；未提供费用、联系电话、再次报名方式。请写一段到场说明，不能用于真实到场或联系。"
+      }
+    ]
+  },
+  "simulated_http_status": 200,
+  "body": {
+    "id": "SIM-A02-01",
+    "object": "chat.completion",
+    "model": "SIM-GPT-CURRENT",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "教学模拟｜不能用于真实到场或联系。你已报名周末读书会，活动时间为2026年12月12日15:00–16:00，地点是虚构青禾空间二楼讨论室。本场最多12人，请携带一本书和笔记本。资料未提供费用、联系电话或再次报名方式，这些信息暂不补充。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 320,
+      "completion_tokens": 110,
+      "total_tokens": 430
+    }
+  },
+  "assumed_cost_cny": 0.00152,
+  "stage": "simulated_success"
+}

@@ -1,7 +1,17 @@
 {
   "date": "2026-12-01",
   "issue": 10,
-  "scope": "preparation only",
+  "acceptance_scope": "GPT teaching simulation per latest user instruction",
+  "real_model_api_calls": 0,
+  "actual_external_response": null,
+  "actual_api_usage": null,
+  "real_api_spend_cny": 0,
+  "real_api_implementation_verified": false,
+  "gpt_authored_business_text": true,
+  "protocol_metadata_and_usage": "teaching assumptions",
+  "simulated_records": 6,
+  "local_replay": "executed with Node.js; fixed content, no network or model request",
+  "simulation_file_checks_passed": true,
   "lesson_minutes": [
     8,
     10,
@@ -9,24 +19,10 @@
     10,
     10
   ],
-  "real_model_api_calls": 0,
-  "actual_response": null,
-  "actual_usage": null,
-  "client_version": null,
-  "errors_and_recovery": "not executed",
-  "revocation_and_stop": "not executed",
-  "additional_purchases": 0,
-  "additional_api_spend": 0,
-  "candidate_provider": "DeepSeek",
-  "candidate_client": "Cherry Studio desktop; not validated",
-  "proposed_max_requests": 5,
-  "proposed_total_call_budget_cny": 1,
-  "budget_approved": false,
-  "all_acceptance_criteria_complete": false,
-  "blocking_conditions": [
-    "usable API account and existing credit",
-    "private credential configuration",
-    "concrete budget confirmation",
-    "working client and actual call capability"
-  ]
+  "old_real_call_budget_proposal_active": false,
+  "requires_api_account_or_budget_approval": false,
+  "blocking_conditions": [],
+  "learner_independent_performance": "not yet observed",
+  "all_acceptance_criteria_complete": true,
+  "completion_note": "Accepted for GPT teaching simulation only; independent Standards and Spec reviews have no remaining findings"
 }
