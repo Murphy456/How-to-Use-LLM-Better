@@ -19,7 +19,7 @@
   "additional_api_spend": 0,
   "candidate_provider": "DeepSeek",
   "candidate_client": "Cherry Studio desktop; not validated",
-  "proposed_max_requests": 4,
+  "proposed_max_requests": 5,
   "proposed_total_call_budget_cny": 1,
   "budget_approved": false,
   "all_acceptance_criteria_complete": false,
