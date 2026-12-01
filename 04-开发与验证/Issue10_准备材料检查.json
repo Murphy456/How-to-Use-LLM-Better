@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "reference_commit": "97180708358e91fd3b0685ce747be9a7ce65db2a",
+  "scope": "API preparation content and repository structure; no real call",
+  "errors": [],
+  "files_checked": 22,
+  "local_links_checked": 112,
+  "request_json": {
+    "syntax_valid": true,
+    "model": "deepseek-flash",
+    "max_tokens": 512,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "credential_in_file": false
+  },
+  "lesson_minutes": [
+    8,
+    10,
+    12,
+    10,
+    10
+  ],
+  "design_minutes": 50,
+  "fee_estimate": {
+    "hypothetical_input_tokens": 2000,
+    "maximum_output_tokens": 512,
+    "input_cny_per_million": 2,
+    "output_cny_per_million": 8,
+    "estimated_single_call_cny": 0.008096,
+    "proposed_attempts": 5,
+    "estimated_five_call_cny": 0.04048,
+    "proposed_budget_cny": 1,
+    "approved": false
+  },
+  "real_call_evidence_complete": false,
+  "not_checked": [
+    "actual client operations",
+    "account balance and private credentials",
+    "model response and usage",
+    "error recovery",
+    "credential revocation and stop validation"
+  ],
+  "all_acceptance_criteria_complete": false,
+  "sequence": "normal -> error -> recovery -> migration -> revocation stop",
+  "independent_review": {
+    "standards_remaining": 0,
+    "spec_remaining_important": 3
+  },
+  "status": "preparation_checked; actual_API_acceptance_incomplete"
+}
