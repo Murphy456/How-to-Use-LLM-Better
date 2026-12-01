@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "scope": "实际DOCX重开修改与PDF内容规格",
+  "files": [
+    {
+      "name": "活动到场说明_参考定稿",
+      "pdf_pages": 1,
+      "key_text": "matched",
+      "docx_roundtrip": "python-docx passed"
+    },
+    {
+      "name": "活动到场说明_教学错误样例",
+      "pdf_pages": 1,
+      "key_text": "matched",
+      "docx_roundtrip": "python-docx passed"
+    },
+    {
+      "name": "换资料练习_参考定稿",
+      "pdf_pages": 1,
+      "key_text": "matched",
+      "docx_roundtrip": "python-docx passed"
+    }
+  ],
+  "lesson_codes": [
+    "W01.01",
+    "W01.02",
+    "W01.03",
+    "W01.04",
+    "W01.05"
+  ],
+  "errors": [],
+  "limits": [
+    "DOCX修改重开为python-docx操作，不等于Word界面实测",
+    "PDF由对应DOCX转换；视觉QA另见执行记录",
+    "未验证其他产品账号能力、课堂录屏或新手学习效果"
+  ]
+}
