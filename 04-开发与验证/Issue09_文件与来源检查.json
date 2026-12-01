@@ -1,8 +1,6 @@
 {
   "date": "2026-12-01",
-  "errors": [
-    "待最终树与链接复核"
-  ],
+  "errors": [],
   "input_integrity": [
     {
       "path": "06-演示材料/T3_智能体/input/01_活动资料.md",
@@ -98,11 +96,16 @@
   ],
   "recovery_coverage_check": true,
   "actual_output_files_read": 6,
-  "local_links_checked": 21,
+  "local_links_checked": 126,
   "limits": [
     "核验基于GitHub实际提交树与逐个回读；未运行本地文件系统或桌面客户端",
     "教师当前会话实测，不等于学员本人或DSH实测",
     "50分钟为设计预算，非实测课程时长"
   ],
-  "status": "intermediate"
+  "reference_commit": "e1adf3447f745530e1c8071c48dd5ff9aaa703ca",
+  "missing_readback_probe": {
+    "expected_read_count": 5,
+    "actual_read_count": 5,
+    "missing_body_rejected": true
+  }
 }

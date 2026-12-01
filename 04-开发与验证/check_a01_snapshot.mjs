@@ -1,5 +1,6 @@
 export function validateA01(snapshot) {
  const errors=[], b="06-演示材料/A01_活动资料整理/";
+ const actualReadbacks=new Set(snapshot.actualOutputPaths||[]), expectedOutputs=[];
  const byPath=Object.fromEntries(snapshot.tree.tree.map(x=>[x.path,x]));
  const sourceCheck=[];
  for(const [path,sha] of Object.entries(snapshot.sourceShas)){
@@ -16,7 +17,7 @@ export function validateA01(snapshot) {
    const matched=values.every(s=>s&&content.includes(s));facts.push({path,expected:values,matched});
    if(!matched)errors.push("输出未覆盖当前来源事实："+path);
   }
-  for(const name of ["事实摘要.md","到场说明.md","交付检查单.md"])if(!byPath[b+group+"output/"+name])errors.push("缺最终文件："+group+name);
+  for(const name of ["事实摘要.md","到场说明.md","交付检查单.md"]){const path=b+group+"output/"+name;expectedOutputs.push(path);if(!byPath[path])errors.push("缺最终文件："+group+name);if(typeof snapshot.contents[path]!=="string"||!actualReadbacks.has(path))errors.push("缺实际回读正文："+path);}
  }
  const mainAttendance=snapshot.contents[b+"output/到场说明.md"], transfer=snapshot.contents[b+"迁移/output/到场说明.md"];
  if(!/(?:未|没有)提供/.test(mainAttendance)||!/(?:未|没有)提供/.test(transfer))errors.push("未知信息缺失");
@@ -34,5 +35,5 @@ export function validateA01(snapshot) {
    links++;if(!byPath[resolve(path,target)])errors.push("链接缺失："+path+" -> "+target);
   }
  }
- return {date:"2026-12-01",errors,input_integrity:sourceCheck,source_fact_checks:facts,recovery_coverage_check:recovery,actual_output_files_read:6,local_links_checked:links,limits:["核验基于GitHub实际提交树与逐个回读；未运行本地文件系统或桌面客户端","教师当前会话实测，不等于学员本人或DSH实测","50分钟为设计预算，非实测课程时长"]};
+ return {date:"2026-12-01",errors,input_integrity:sourceCheck,source_fact_checks:facts,recovery_coverage_check:recovery,actual_output_files_read:expectedOutputs.filter(p=>actualReadbacks.has(p)&&typeof snapshot.contents[p]==="string").length,local_links_checked:links,limits:["核验基于GitHub实际提交树与逐个回读；未运行本地文件系统或桌面客户端","教师当前会话实测，不等于学员本人或DSH实测","50分钟为设计预算，非实测课程时长"]};
 }
