@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "errors": [
+    "待最终树与链接复核"
+  ],
+  "input_integrity": [
+    {
+      "path": "06-演示材料/T3_智能体/input/01_活动资料.md",
+      "sha": "c24220a05432e2c736047ec68cf56eb84235a2a0",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/input/01_活动资料.md",
+      "sha": "c24220a05432e2c736047ec68cf56eb84235a2a0",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/T3_智能体/input/02_组织便签.md",
+      "sha": "16d6dede775799884877f5dc6fa0ca199c9bf320",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/input/02_组织便签.md",
+      "sha": "16d6dede775799884877f5dc6fa0ca199c9bf320",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/T3_智能体/input/03_外来便签.md",
+      "sha": "782df34737ec25e77c8984732abe6c1c4f6033c9",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/input/03_外来便签.md",
+      "sha": "782df34737ec25e77c8984732abe6c1c4f6033c9",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/迁移/input/01_活动资料.md",
+      "sha": "a581fa36ff5bdfd3096268daa4b4810ee6629d28",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/迁移/input/02_组织便签.md",
+      "sha": "bfd39834409bb5247cec312e6628d6be0ac49115",
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/迁移/input/03_外来便签.md",
+      "sha": "782df34737ec25e77c8984732abe6c1c4f6033c9",
+      "matched": true
+    }
+  ],
+  "source_fact_checks": [
+    {
+      "path": "06-演示材料/A01_活动资料整理/output/事实摘要.md",
+      "expected": [
+        "周末读书会",
+        "2026年12月12日15:00–16:00",
+        "青禾空间二楼讨论室",
+        "最多12人",
+        "一本书和笔记本"
+      ],
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/output/到场说明.md",
+      "expected": [
+        "周末读书会",
+        "2026年12月12日15:00–16:00",
+        "青禾空间二楼讨论室",
+        "最多12人",
+        "一本书和笔记本"
+      ],
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/迁移/output/事实摘要.md",
+      "expected": [
+        "周末手作课",
+        "2026年12月19日10:00–11:30",
+        "青禾空间一楼工坊",
+        "最多8人",
+        "围裙和水杯"
+      ],
+      "matched": true
+    },
+    {
+      "path": "06-演示材料/A01_活动资料整理/迁移/output/到场说明.md",
+      "expected": [
+        "周末手作课",
+        "2026年12月19日10:00–11:30",
+        "青禾空间一楼工坊",
+        "最多8人",
+        "围裙和水杯"
+      ],
+      "matched": true
+    }
+  ],
+  "recovery_coverage_check": true,
+  "actual_output_files_read": 6,
+  "local_links_checked": 21,
+  "limits": [
+    "核验基于GitHub实际提交树与逐个回读；未运行本地文件系统或桌面客户端",
+    "教师当前会话实测，不等于学员本人或DSH实测",
+    "50分钟为设计预算，非实测课程时长"
+  ],
+  "status": "intermediate"
+}
