@@ -90,7 +90,9 @@ def check():
         "reference_artifacts": media,
         "javascript_syntax": result.returncode == 0,
         "errors": errors,
-        "pending": ["浏览器打开HTML、修改、导出PNG、保存并重新打开工程", "AI网页端完整操作与账号条件", "讲解、操作、等待与本人练习的实际计时", "真实新手试学"],
+        "user_reported_browser_result": json.loads((ROOT / "04-开发与验证/Issue01_用户反馈.json").read_text())["original_reply"],
+        "evidence_note": "浏览器结果为用户自报，非本检查程序执行",
+        "pending": ["浏览器具体版本、实际PNG尺寸与SVG下载结果", "AI网页端完整操作与账号条件", "讲解、操作、等待与本人练习的实际计时", "真实新手试学"],
     }
     target = ROOT / "04-开发与验证/Issue01_结构与参考素材检查.json"
     target.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")

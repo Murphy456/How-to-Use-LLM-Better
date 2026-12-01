@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01",
+  "scope": "B02讲稿与静态参考文件",
+  "lesson_codes": [
+    "B02.01",
+    "B02.02",
+    "B02.03",
+    "B02.04",
+    "B02.05"
+  ],
+  "reference_change": {
+    "from": "14:00—16:00",
+    "to": "15:00—17:00",
+    "other_svg_content_unchanged": true
+  },
+  "png_dimensions": [
+    1080,
+    1440
+  ],
+  "errors": [],
+  "limits": [
+    "参考PNG由Inkscape从SVG构建",
+    "未执行浏览器新时间练习",
+    "未验证零基础学员独立完成或讲课实际时长"
+  ]
+}
