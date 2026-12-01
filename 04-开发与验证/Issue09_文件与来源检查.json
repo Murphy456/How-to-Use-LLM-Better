@@ -102,10 +102,24 @@
     "教师当前会话实测，不等于学员本人或DSH实测",
     "50分钟为设计预算，非实测课程时长"
   ],
-  "reference_commit": "e1adf3447f745530e1c8071c48dd5ff9aaa703ca",
+  "reference_commit": "3d5ed7a9c2d59693822c4b999ef00c09b0c24b85",
+  "output_tree_matches_actual_readbacks": true,
+  "lesson_minutes": [
+    8,
+    10,
+    12,
+    10,
+    10
+  ],
+  "total_design_minutes": 50,
   "missing_readback_probe": {
     "expected_read_count": 5,
     "actual_read_count": 5,
     "missing_body_rejected": true
-  }
+  },
+  "independent_review": {
+    "standards_remaining": 0,
+    "spec_remaining": 0
+  },
+  "status": "passed_for_demonstrated_file_entry"
 }
