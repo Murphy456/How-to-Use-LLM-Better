@@ -22,7 +22,7 @@
     155,
     160
   ],
-  "local_links_checked": 467,
+  "local_links_checked": 497,
   "reference_artifacts": [
     {
       "name": "第一版",
@@ -57,9 +57,12 @@
   "user_reported_browser_result": "修改、导出PNG、保存工程并重新打开均正常",
   "evidence_note": "浏览器结果为用户自报，非本检查程序执行",
   "pending": [
-    "浏览器具体版本、实际PNG尺寸与SVG下载结果",
-    "AI网页端完整操作与账号条件",
-    "讲解、操作、等待与本人练习的实际计时",
-    "真实新手试学"
-  ]
+    "AI网页端完整操作与账号条件随内容优化补齐",
+    "真人试学、试讲和录制后移"
+  ],
+  "unknown_non_blocking": [
+    "浏览器具体版本、本人PNG尺寸与SVG下载结果"
+  ],
+  "operation_timing_required": false,
+  "decision_date": "2026-12-07"
 }
