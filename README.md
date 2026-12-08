@@ -15,7 +15,9 @@
 | [X01独立迁移](06-演示材料/X01_独立迁移/README.md) | 六条职业路线的新资料，只选一条 |
 | [免费公开课](01-课程方案/免费公开课设计.md) | 三个职业成果开场、一次完整海报体验；P00自有资产仍有制作待项 |
 | [本轮收尾报告](04-开发与验证/2026-12-08_本轮收尾报告.md) | 已完成事项、检查结果与后续待项 |
-| [当前Spec](docs/superpowers/specs/2026-12-01-course-structure-and-content.md) | 已确认需求及补充决定 |
+| [统一课程优化Spec](docs/superpowers/specs/2026-12-08-unified-course-reading-and-onboarding.md) | 已确认：全部课程整合、中文命名、文风与按需导学；待实施 |
+| [统一课程实施任务](docs/superpowers/plans/2026-12-08-unified-course-issues.md) | 14项GitHub issues、依赖关系与需求覆盖 |
+| [课程任务设计依据](docs/superpowers/specs/2026-12-01-course-structure-and-content.md) | 原任务设计及工具、验证等补充决定；统一优化范围以新Spec为准 |
 
 首版为自学支持，不含逐人批改、固定直播或即时答疑。材料可用不代表课程定稿；真人学习效果尚未验证。
 
