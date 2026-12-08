@@ -12,8 +12,11 @@
     "scope": "Kdenlive clip monitor 0 to 29:24 and automatic stop; no seek during playback"
   },
   "human_listening": {
-    "status": "pending",
-    "reason": "interface cannot return audio for assistant perception; actual file provided for user feedback"
+    "status": "passed",
+    "date": "2026-12-08",
+    "evidence_type": "user_reported",
+    "original_reply": "视频也已试听没有问题",
+    "scope": "用户试听反馈，无播放器/设备版本或完整观看逐秒记录"
   },
   "spoken_narration": "none by design",
   "novice_trial": "deferred_by_user_2026-12-07",
@@ -26,11 +29,19 @@
     "sha256": "9c726034ec5b014e61d5fc098fdd094124025fb013369d8bf21acd299a4671c1"
   },
   "additional_purchases": 0,
-  "all_acceptance_criteria_complete": false,
+  "all_acceptance_criteria_complete": true,
   "delivery_update": {
     "date": "2026-12-07",
     "old_chat_download": "user_reported_failed",
     "repository_packet": "restored_for_publication",
-    "user_download_verified": false
+    "user_download_verified": false,
+    "user_access": "user_reported_listening_passed"
+  },
+  "updated": "2026-12-08",
+  "export_wait_reproduction": {
+    "status": "passed",
+    "method": "MLT Qt offscreen CLI reproduction of native Kdenlive timeline; not UI button timing",
+    "elapsed_seconds": 3.789,
+    "record": "Issue08_导出等待补记.json"
   }
 }

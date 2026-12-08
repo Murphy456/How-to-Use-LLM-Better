@@ -86,7 +86,8 @@ def check():
         with Image.open(CASE / "参考成果" / name) as image:
             image.load()
             if image.size != (720,1280): errors.append(f"{name}尺寸错误")
-    report = {"date":"2026-12-01", "errors":errors, "media":media, "editable_scenes":len(entries), "independent_music_track":True, "caption_count":len(dialogues), "spoken_narration":"none by design", "human_listening":"pending", "issue_acceptance_complete":False}
+    state = json.loads((ROOT / "04-开发与验证/Issue08_验证状态.json").read_text())
+    report = {"date":"2026-12-08", "errors":errors, "media":media, "editable_scenes":len(entries), "independent_music_track":True, "caption_count":len(dialogues), "spoken_narration":"none by design", "human_listening":state["human_listening"], "issue_acceptance_complete":not errors and state["human_listening"]["status"] == "passed"}
     (ROOT / "04-开发与验证/Issue08_视频与工程检查.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     return report
 

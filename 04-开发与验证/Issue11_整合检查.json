@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-08",
+  "scope": "current material routes, local file links and fresh X01 reference calculations; not learner trial",
+  "local_links_checked": 396,
+  "routes": {
+    "W01": {
+      "lecture": "05-课程文稿/W01_文档交付.md",
+      "packet": "06-演示材料/W01_一页说明",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    },
+    "W02": {
+      "lecture": "05-课程文稿/W02_教师组卷.md",
+      "packet": "06-演示材料/W02_教师组卷",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    },
+    "I01": {
+      "lecture": "05-课程文稿/I01_图片制作.md",
+      "packet": "06-演示材料/I01_烘焙店宣传图",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    },
+    "D01": {
+      "lecture": "05-课程文稿/D01_数据分析.md",
+      "packet": "06-演示材料/D01_报名数据分析",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    },
+    "P01": {
+      "lecture": "05-课程文稿/P01_汇报PPT.md",
+      "packet": "06-演示材料/P01_客服试行汇报",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    },
+    "V01": {
+      "lecture": "05-课程文稿/V01_短视频制作.md",
+      "packet": "06-演示材料/V01_烘焙店短视频",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    },
+    "A01": {
+      "lecture": "05-课程文稿/A01_智能体资料整理.md",
+      "packet": "06-演示材料/A01_活动资料整理",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    },
+    "A02": {
+      "lecture": "05-课程文稿/A02_API接入.md",
+      "packet": "06-演示材料/A02_读书会API",
+      "common": [
+        "B01",
+        "B02"
+      ],
+      "exit": "X01"
+    }
+  },
+  "independent_migration": "fresh X01 task facts, CSV, personal record and separate verification",
+  "x01_equation_solutions": [
+    "6",
+    "6",
+    "11",
+    "5",
+    "23/5",
+    "-1"
+  ],
+  "x01_data": {
+    "rows": 9,
+    "in_period_unique": 6,
+    "duplicate": 1,
+    "outside": 2,
+    "pending_amount": 1,
+    "known_net": 270,
+    "channels": {
+      "社群": 100,
+      "其他": 70,
+      "门店": 100
+    }
+  },
+  "html_ids_unique": true,
+  "original_video_sha256": "a4ec75e73d62e95c903ca325c1e2acb10d6811531f752ef7668d0b147ca8a851",
+  "human_feedback": {
+    "B01": "reported passed; timing waived",
+    "P01": "reported passed",
+    "V01": "listening reported passed on 2026-12-08"
+  },
+  "errors": [],
+  "limits": [
+    "No novice trial, teaching-time measurement or course recording",
+    "Some product-account UI and device conditions remain unverified",
+    "P00 own demonstration assets remain incomplete",
+    "Development candidate only; not trial-ready or release-ready"
+  ],
+  "validation_reports": {
+    "course_structure": {
+      "file": "Issue01_结构与参考素材检查.json",
+      "lessons": 57,
+      "design_minutes": 500,
+      "local_links_checked": 563,
+      "errors": []
+    },
+    "pptx": {
+      "file": "Issue07_演示文件检查.json",
+      "errors": [],
+      "playback": "user_reported_passed"
+    },
+    "video": {
+      "file": "Issue08_视频与工程检查.json",
+      "errors": [],
+      "human_listening": "user_reported_passed"
+    },
+    "native_export_wait": {
+      "file": "Issue08_导出等待补记.json",
+      "accepted": true,
+      "method": "Qt offscreen MLT CLI",
+      "elapsed_seconds": 3.789
+    }
+  }
+}

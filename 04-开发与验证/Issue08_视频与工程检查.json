@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-08",
   "errors": [],
   "media": [
     {
@@ -29,6 +29,12 @@
   "independent_music_track": true,
   "caption_count": 6,
   "spoken_narration": "none by design",
-  "human_listening": "pending",
-  "issue_acceptance_complete": false
+  "human_listening": {
+    "status": "passed",
+    "date": "2026-12-08",
+    "evidence_type": "user_reported",
+    "original_reply": "视频也已试听没有问题",
+    "scope": "用户试听反馈，无播放器/设备版本或完整观看逐秒记录"
+  },
+  "issue_acceptance_complete": true
 }
