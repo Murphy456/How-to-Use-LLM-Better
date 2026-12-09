@@ -1,0 +1,31 @@
+{
+  "_teaching": {
+    "evidence_type": "teaching_simulation",
+    "real_api_call": false,
+    "content_origin": "本轮当前GPT助手根据模拟事实编写；不是外部API返回",
+    "protocol_and_usage_origin": "状态码、响应信封、模型占位名与用量均为教学设定",
+    "usage_is_assumed": true,
+    "real_api_spend_cny": 0
+  },
+  "attempt": "05",
+  "simulation_state": {
+    "credential_id": "SIM-CREDENTIAL-1",
+    "configured": false,
+    "revoked": false,
+    "model": "SIM-GPT-CURRENT"
+  },
+  "request": {
+    "model": "SIM-GPT-CURRENT",
+    "messages": [
+      {
+        "role": "user",
+        "content": "教学模拟。周末手作课；接收者已经报名；2026年12月19日10:00–11:30；虚构青禾空间一楼工坊；最多8人；携带围裙和水杯；未提供费用、联系电话、再次报名方式。请写一段到场说明，不能用于真实到场或联系。"
+      }
+    ]
+  },
+  "simulated_http_status": null,
+  "body": null,
+  "assumed_cost_cny": null,
+  "stage": "simulated_client_block",
+  "explanation": "教学设定：本机模拟配置已移除，停在客户端，不产生服务端响应。"
+}

@@ -1,0 +1,9 @@
+file '短片画面1.png'
+duration 5
+file '短片画面2.png'
+duration 5
+file '短片画面3.png'
+duration 5
+file '短片画面4.png'
+duration 5
+file '短片画面4.png'

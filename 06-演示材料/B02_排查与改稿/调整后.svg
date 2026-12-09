@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="poster" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-label="旧书交换活动海报">
+<rect width="1080" height="1440" fill="#f5f0e3" />
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" fill="#173f35">
+<text x="88" y="91" font-size="25" letter-spacing="5">松果社区 · 周末旧书交换</text><path d="M88 121H992" stroke="#173f35" stroke-width="2" />
+<text id="s-title1" x="82" y="252" font-size="90" font-weight="800" letter-spacing="-2">把读完的书</text>
+<text id="s-title2" x="82" y="367" font-size="90" font-weight="800" letter-spacing="-2">换成新的故事</text>
+<text id="s-subtitle" x="88" y="441" font-size="32">让书继续被阅读，让邻里多一次见面</text>
+<circle cx="535" cy="700" r="205" fill="#e0e6cf" /><circle cx="822" cy="568" r="42" fill="#d85c40" />
+<g transform="translate(210 610) rotate(-11)"><rect width="300" height="210" rx="9" fill="#1d5649" /><path d="M22 0V210" stroke="#f1ead3" stroke-width="5" /><path d="M60 55H240M60 84H215M60 114H235" stroke="#e9e5d4" stroke-width="7" /><path d="M130 0V40L150 25L170 40V0" fill="#df7354" /></g>
+<g transform="translate(550 570) rotate(12)"><rect width="288" height="220" rx="9" fill="#d96847" /><path d="M20 0V220" stroke="#eedfc2" stroke-width="5" /><path d="M58 60H230M58 90H205M58 120H222" stroke="#f6ead8" stroke-width="7" /></g>
+<path d="M407 897Q550 967 695 883M695 883L669 886M695 883L689 910" fill="none" stroke="#1e5648" stroke-width="8" stroke-linecap="round" />
+<text id="s-rule" x="88" y="982" font-size="32" font-weight="600">每人带1—3本完整旧书</text>
+<rect id="info" x="76" y="1016" width="928" height="254" rx="20" fill="#1e5648" />
+<g id="facts" fill="#fff9e8"><text id="s-date" x="116" y="1080" font-size="37">2026年12月12日（周六）</text><text id="s-time" x="116" y="1162" font-size="58" font-weight="750">15:00—17:00</text><text id="s-place" x="116" y="1224" font-size="33">松果社区活动室</text></g>
+<text id="s-entry" x="88" y="1340" font-size="29">报名入口见活动群</text><text x="88" y="1402" font-size="19" fill="#63766b">免费参加 · 全部活动信息为教学模拟，请勿据此赴约</text>
+</g></svg>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>帆布袋宣传海报工作台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeeee8;color:#193f37;font:16px/1.65 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}main{max-width:1260px;margin:auto;padding:32px;display:grid;grid-template-columns:360px 1fr;gap:32px}h1{font-size:27px;margin:0 0 8px}h2{font-size:18px;margin:26px 0 8px}p{margin:8px 0}label{display:block;margin:12px 0 4px;font-weight:650}input{width:100%;padding:9px 12px;font:inherit;border:1px solid #abbeb6;border-radius:7px;background:white;color:#173e34}input[type=checkbox]{width:auto}button{cursor:pointer;border:0;border-radius:7px;padding:10px 14px;font:inherit;background:#1e5648;color:white;margin:5px 4px 5px 0}button.secondary{background:white;color:#1e5648;border:1px solid #9fb4a7}button:disabled{opacity:.45;cursor:not-allowed}.note{font-size:14px;color:#50645c}.panel{padding:22px;background:#f8f8f3;border-radius:15px}#preview{align-self:start;position:sticky;top:20px}#preview svg{display:block;width:100%;max-height:90vh;filter:drop-shadow(0 14px 25px #102f231a)}#message{min-height:28px;color:#8e2e24}#status{min-height:28px;color:#245743}.checks{border-top:1px solid #ccd5cd;margin-top:20px;padding-top:12px}@media(max-width:800px){main{grid-template-columns:1fr;padding:16px}#preview{position:static;grid-row:1}.panel{padding:18px}}
+</style></head><body><main>
+<section class="panel"><h1>帆布袋宣传海报工作台</h1><p class="note">产品为教学示意绘图，不代表真实商品。打开文件即可编辑；本页不调用模型、不上传资料。修改后请保存工程，方便下次继续。</p>
+<button id="draft" class="secondary">打开第一版</button><button id="reference" class="secondary">查看参考定稿</button>
+<form id="form">
+<label for="title1">标题第一行（最多10字）</label><input id="title1" required>
+<label for="title2">标题第二行（最多10字）</label><input id="title2" required>
+<label for="subtitle">说明（最多22字）</label><input id="subtitle" required>
+<label for="date">产品名（最多20字）</label><input id="date" required>
+<label for="time">价格（最多14字）</label><input id="time" required>
+<label for="place">入口说明（最多20字）</label><input id="place" required>
+<label for="rule">产品信息（最多24字）</label><input id="rule" required>
+<label for="entry">教学标识（最多24字）</label><input id="entry" required>
+<label><input id="emphasis" type="checkbox"> 让价格与产品信息更醒目</label>
+</form>
+<p id="message" role="alert"></p>
+<button id="png">导出PNG图片</button><button id="project">保存可编辑工程</button><button id="svg" class="secondary">保存SVG源图</button>
+<p id="status" role="status"></p>
+<div class="checks"><strong>导出后再查三件事</strong><p>产品、尺寸、价格对吗？缩到手机常见阅读大小看得清吗？图片能打开，尺寸是1080×1440吗？</p><p class="note">PNG是成品；HTML工程可继续编辑；SVG源图用于保留文字和图形。按钮下载到浏览器设置的保存位置，文件名称会带上导出时间。</p></div></section>
+<section id="preview" aria-label="海报预览">
+<svg id="poster" xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-label="帆布袋宣传产品海报">
+<rect width="1080" height="1440" fill="#f5f0e3"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" fill="#173f35">
+<text x="88" y="91" font-size="25" letter-spacing="5">青禾 · 自制产品示意</text><path d="M88 121H992" stroke="#173f35" stroke-width="2"/>
+<text id="s-title1" x="82" y="252" font-size="90" font-weight="800" letter-spacing="-2"/>
+<text id="s-title2" x="82" y="367" font-size="90" font-weight="800" letter-spacing="-2"/>
+<text id="s-subtitle" x="88" y="441" font-size="32"/>
+<g transform="translate(300 480)"><path d="M110 120V55C110 -35 310 -35 310 55V120" fill="none" stroke="#b9a788" stroke-width="32"/><path d="M30 110H390L420 400Q420 435 385 435H35Q0 435 0 400Z" fill="#e0d1b7" stroke="#b9a788" stroke-width="5"/><path d="M65 135L50 395M355 135L370 395" stroke="#c8b89b" stroke-width="3"/><text x="210" y="290" text-anchor="middle" font-size="48" fill="#466651">青禾</text><text x="210" y="339" text-anchor="middle" font-size="23" fill="#6d7667">教学示意绘图</text></g><text id="s-rule" x="88" y="982" font-size="32" font-weight="600"/>
+<rect id="info" x="76" y="1016" width="928" height="254" rx="20" fill="#ece8dc"/>
+<g id="facts" fill="#8b897f"><text id="s-date" x="116" y="1080" font-size="37"/><text id="s-time" x="116" y="1162" font-size="58" font-weight="750"/><text id="s-place" x="116" y="1224" font-size="33"/></g>
+<text id="s-entry" x="88" y="1340" font-size="29"/><text x="88" y="1402" font-size="19" fill="#63766b">产品、品牌与价格为教学设定，不提供真实购买入口</text>
+</g></svg></section></main>
+<script id="task-data" type="application/json">{"cases": {"first": {"title1": "把日常", "title2": "装进这一袋", "subtitle": "给日常通勤的你", "date": "青禾帆布袋", "time": "39元", "place": "购买入口（教学占位）", "rule": "浅米色 · 38×34厘米", "entry": "教学示意产品，不用于真实购买", "emphasis": false}, "reference": {"title1": "把日常", "title2": "装进这一袋", "subtitle": "给日常通勤的你", "date": "青禾帆布袋", "time": "39元", "place": "购买入口（教学占位）", "rule": "浅米色 · 38×34厘米", "entry": "教学示意产品，不用于真实购买", "emphasis": true}, "transfer": {"title1": "上课出门", "title2": "带上这一袋", "subtitle": "给上学与日常出行的你", "date": "青禾帆布袋", "time": "39元", "place": "购买入口（教学占位）", "rule": "浅米色 · 38×34厘米", "entry": "教学示意产品，不用于真实购买", "emphasis": true}}, "palette": {"muted": {"background": "#ece8dc", "text": "#8b897f"}, "emphasis": {"background": "#1e5648", "text": "#fff9e8"}}}</script>
+<script id="saved-state" type="application/json">{"title1": "把日常", "title2": "装进这一袋", "subtitle": "给日常通勤的你", "date": "青禾帆布袋", "time": "39元", "place": "购买入口（教学占位）", "rule": "浅米色 · 38×34厘米", "entry": "教学示意产品，不用于真实购买", "emphasis": true}</script>
+<script>
+'use strict';
+const taskData=JSON.parse(document.getElementById('task-data').textContent);
+const cases=taskData.cases,palette=taskData.palette;
+const first=cases.first,reference=cases.reference;
+const limits={title1:10,title2:10,subtitle:22,date:20,time:14,place:20,rule:24,entry:24};
+const fields=Object.keys(limits),byId=id=>document.getElementById(id);
+const initial=JSON.parse(byId('saved-state').textContent);
+let state={...first,...(initial||{})};
+function update(){
+ const errors=[];
+ for(const key of fields){const value=byId(key).value.trim();state[key]=value;byId('s-'+key).textContent=value;if(!value)errors.push(byId(key).previousElementSibling.textContent+'不能为空');else if(Array.from(value).length>limits[key])errors.push(byId(key).previousElementSibling.textContent+'太长，请缩短');}
+ state.emphasis=byId('emphasis').checked;
+ const colors=state.emphasis?palette.emphasis:palette.muted;
+ byId('info').setAttribute('fill',colors.background);
+ byId('facts').setAttribute('fill',colors.text);
+ byId('message').textContent=errors[0]||'';
+ for(const id of ['png','svg','project'])byId(id).disabled=errors.length>0;
+ byId('status').textContent='';
+ return !errors.length;
+}
+function load(next){state={...next};for(const key of fields)byId(key).value=state[key];byId('emphasis').checked=state.emphasis;update();}
+function svgText(){return '<?xml version="1.0" encoding="UTF-8"?>\n'+new XMLSerializer().serializeToString(byId('poster'));}
+function download(blob,name){const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function fileName(ext){return '帆布袋宣传海报-'+new Date().toISOString().replace(/[:.]/g,'-')+'.'+ext;}
+byId('form').addEventListener('submit',event=>event.preventDefault());
+byId('form').addEventListener('input',update);
+byId('draft').onclick=()=>load(first);byId('reference').onclick=()=>load(reference);
+byId('svg').onclick=()=>{if(update()){download(new Blob([svgText()],{type:'image/svg+xml;charset=utf-8'}),fileName('svg'));byId('status').textContent='已发起SVG下载。请在浏览器下载列表中确认文件。';}};
+byId('project').onclick=()=>{
+ if(!update())return;
+ const copy=document.documentElement.cloneNode(true);
+ copy.querySelector('#saved-state').textContent=JSON.stringify(state).replace(/</g,'\\u003c');
+ copy.querySelector('#status').textContent='';
+ download(new Blob(['<!doctype html>\n'+copy.outerHTML],{type:'text/html;charset=utf-8'}),fileName('html'));
+ byId('status').textContent='已发起工程下载。请重新打开下载的HTML确认修改已保存。';
+};
+byId('png').onclick=async()=>{
+ if(!update())return;
+ const button=byId('png');button.disabled=true;
+ try{
+  await document.fonts.ready;
+  const image=new Image();image.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svgText());await image.decode();
+  const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1440;
+  const context=canvas.getContext('2d');if(!context)throw Error('浏览器未能创建画布');context.drawImage(image,0,0);
+  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw Error('浏览器未能导出PNG');
+  download(blob,fileName('png'));byId('status').textContent='已发起PNG下载。请打开实际图片，检查文字和1080×1440尺寸。';
+ }catch(error){byId('message').textContent='导出未完成：'+error.message+'。请保留工程，使用电脑浏览器重新打开。';}
+ finally{button.disabled=false;}
+};
+load(state);
+</script></body></html>

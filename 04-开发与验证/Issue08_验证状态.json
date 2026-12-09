@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-01",
+  "issue": 8,
+  "tool": "Kdenlive 24.12.3 / MLT 7.30.0",
+  "system": "Linux",
+  "material_status": "built",
+  "native_edit_save_reopen": "passed",
+  "native_mp4_export": "passed",
+  "relocated_project_reopen": "passed",
+  "exported_mp4_playback": {
+    "status": "passed",
+    "scope": "Kdenlive clip monitor 0 to 29:24 and automatic stop; no seek during playback"
+  },
+  "human_listening": {
+    "status": "passed",
+    "date": "2026-12-08",
+    "evidence_type": "user_reported",
+    "original_reply": "视频也已试听没有问题",
+    "scope": "用户试听反馈，无播放器/设备版本或完整观看逐秒记录"
+  },
+  "spoken_narration": "none by design",
+  "novice_trial": "deferred_by_user_2026-12-07",
+  "timing": "45-minute design budget; not measured teaching time",
+  "project_sha256": "de71891b1da70f5c25fd7032f3d2e5d6ef18bb09bdeb59edbeb28119fee54ff2",
+  "movie_sha256": "a4ec75e73d62e95c903ca325c1e2acb10d6811531f752ef7668d0b147ca8a851",
+  "image_source": {
+    "path": "素材/面包示意.jpg",
+    "origin": "I01 selected image after cup removal; AI illustrative, model undisclosed",
+    "sha256": "9c726034ec5b014e61d5fc098fdd094124025fb013369d8bf21acd299a4671c1"
+  },
+  "additional_purchases": 0,
+  "all_acceptance_criteria_complete": true,
+  "delivery_update": {
+    "date": "2026-12-07",
+    "old_chat_download": "user_reported_failed",
+    "repository_packet": "restored_for_publication",
+    "user_download_verified": false,
+    "user_access": "user_reported_listening_passed"
+  },
+  "updated": "2026-12-08",
+  "export_wait_reproduction": {
+    "status": "passed",
+    "method": "MLT Qt offscreen CLI reproduction of native Kdenlive timeline; not UI button timing",
+    "elapsed_seconds": 3.789,
+    "record": "Issue08_导出等待补记.json"
+  }
+}
