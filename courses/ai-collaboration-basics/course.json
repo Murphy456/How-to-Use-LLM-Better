@@ -31,6 +31,6 @@
   "catalog": "catalog.json",
   "resources": "meta/resources.json",
   "start_unit": "poster",
-  "guide_unit": "start",
-  "learning_path": "先做一项共同基础任务，再回看方法。按工作需要选择专项，最后换一份资料自己完成。导学、操作帮助与进阶内容按需查阅；各专项不要求全部学完。"
+  "learning_path": "先做一项共同基础任务，再回看方法。按工作需要选择专项，最后换一份资料自己完成。基础概念与操作另见独立先导课，已有基础者可直接开始；各专项不要求全部学完。",
+  "guide_course": "ai-foundations"
 }

@@ -58,13 +58,6 @@
       "role": "learner"
     },
     {
-      "source": "shared/glossary.md",
-      "route": "glossary/index.html",
-      "title": "大模型概念速查：遇到时查到够用",
-      "index": true,
-      "role": "learner"
-    },
-    {
       "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/01_任务与边界.md",
       "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/01_任务与边界.html",
       "title": "任务与边界",

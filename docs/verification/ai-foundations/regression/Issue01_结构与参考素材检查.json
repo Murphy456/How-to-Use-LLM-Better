@@ -1,0 +1,69 @@
+{
+  "checked_on": "2026-12-09",
+  "date": "2026-12-01",
+  "scope": "课程结构、源图与静态参考成果；不含浏览器交互",
+  "lessons": 57,
+  "module_minutes": {
+    "B01": 45,
+    "B02": 35,
+    "W01": 50,
+    "W02": 50,
+    "I01": 45,
+    "D01": 50,
+    "P01": 50,
+    "V01": 45,
+    "A01": 50,
+    "A02": 50,
+    "X01": 30
+  },
+  "all_options_minutes": 500,
+  "common_and_exit_minutes": 110,
+  "five_basic_paths_minutes": 350,
+  "one_path_minutes": [
+    155,
+    160
+  ],
+  "local_links_checked": 1042,
+  "reference_artifacts": [
+    {
+      "name": "第一版",
+      "size": [
+        1080,
+        1440
+      ],
+      "svg_fields": "matched",
+      "project_state": "matched"
+    },
+    {
+      "name": "参考定稿",
+      "size": [
+        1080,
+        1440
+      ],
+      "svg_fields": "matched",
+      "project_state": "matched"
+    },
+    {
+      "name": "亲子迁移参考",
+      "size": [
+        1080,
+        1440
+      ],
+      "svg_fields": "matched",
+      "project_state": "matched"
+    }
+  ],
+  "javascript_syntax": true,
+  "errors": [],
+  "user_reported_browser_result": "修改、导出PNG、保存工程并重新打开均正常",
+  "evidence_note": "浏览器结果为用户自报，非本检查程序执行",
+  "pending": [
+    "AI网页端完整操作与账号条件随内容优化补齐",
+    "真人试学、试讲和录制后移"
+  ],
+  "unknown_non_blocking": [
+    "浏览器具体版本、本人PNG尺寸与SVG下载结果"
+  ],
+  "operation_timing_required": false,
+  "decision_date": "2026-12-07"
+}

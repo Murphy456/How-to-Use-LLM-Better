@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "understanding",
+      "title": "理解模型",
+      "summary": "先分清能力从何而来，这次如何使用，为什么还要核对结果。"
+    },
+    {
+      "id": "input",
+      "title": "组织输入与对话",
+      "summary": "把要求、资料和本次可参考的信息放在一起看。"
+    },
+    {
+      "id": "information",
+      "title": "获取和查找资料",
+      "summary": "区分搜索、读取、检索与基于资料生成。"
+    },
+    {
+      "id": "action",
+      "title": "产品、工具与执行",
+      "summary": "看清界面、操作能力、多步安排与运行条件。"
+    },
+    {
+      "id": "connection",
+      "title": "接入与费用",
+      "summary": "区分接入方式、凭据、权益和实际用量。"
+    }
+  ],
+  "terms": [
+    {
+      "id": "llm",
+      "title": "大语言模型",
+      "aliases": [
+        "LLM",
+        "大模型"
+      ],
+      "category": "understanding",
+      "level": "基础",
+      "brief": "经过大量数据训练、具有大量参数的语言模型，能够根据输入处理和生成语言内容。",
+      "explanation": "经过大量数据训练、具有大量参数的语言模型，能够根据输入处理和生成语言内容。",
+      "example": "依据活动便签拟两个海报标题，或把几条消息整理成通知草稿。",
+      "impact": "它能帮助生成和分析内容，但回答流畅不能代替事实依据。图像、音频等能力还要看具体模型支持什么。",
+      "confusion": "大模型不是互联网、权威数据库或某个聊天应用的同义词；不能把“大”解释为任何任务都更好，也不宜用固定参数门槛作为新手记忆题。",
+      "related": [
+        "training",
+        "inference",
+        "product",
+        "hallucination"
+      ],
+      "sources": [
+        {
+          "label": "Google for Developers，Machine Learning Glossary: Generative AI",
+          "url": "https://developers.google.com/machine-learning/glossary/generative"
+        },
+        {
+          "label": "OpenAI API，Key concepts",
+          "url": "https://developers.openai.com/api/docs/concepts"
+        }
+      ],
+      "legacy_anchors": [
+        "大语言模型llm课程中简称大模型"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "product",
+      "title": "产品入口",
+      "aliases": [
+        "应用或产品入口",
+        "应用入口"
+      ],
+      "category": "action",
+      "level": "基础",
+      "brief": "你实际打开并操作的产品。",
+      "explanation": "你实际打开并操作的产品。它把模型和对话、资料处理、工具调用等功能组织在一起。",
+      "example": "GPT 指模型系列，ChatGPT 是使用模型的产品入口；接入同一模型的其他产品，提供的功能可能不同。",
+      "impact": "选工具时，既要看生成效果，也要试上传、修改、保存和导出是否满足任务要求。",
+      "confusion": "模型支持某种能力，不代表任何接入它的产品都提供对应操作。“能写出文稿”“能生成并交出可编辑文件”是不同的完成条件。",
+      "related": [
+        "llm",
+        "tool",
+        "agent",
+        "api"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI Help Center，What is ChatGPT?",
+          "url": "https://help.openai.com/en/articles/6783457-what-is-chatgpt"
+        },
+        {
+          "label": "OpenAI API，Images and vision",
+          "url": "https://developers.openai.com/api/docs/guides/images-vision"
+        },
+        {
+          "label": "OpenAI API，Reasoning models",
+          "url": "https://developers.openai.com/api/docs/guides/reasoning"
+        }
+      ],
+      "legacy_anchors": [
+        "应用或产品入口"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "prompt",
+      "title": "提示词",
+      "aliases": [
+        "Prompt"
+      ],
+      "category": "input",
+      "level": "基础",
+      "brief": "提供给模型的任务说明及相关输入，常包含要求、资料、示例或需要回答的问题。",
+      "explanation": "提供给模型的任务说明及相关输入，常包含要求、资料、示例或需要回答的问题。",
+      "example": "“根据下面的已知信息，给社区居民拟两个旧书交换活动标题；不要增加联系人和报名方式。”",
+      "impact": "补齐用途、资料和要求，通常比堆叠形容词更有助于得到可判断的结果。",
+      "confusion": "提示词不是固定咒语；同一段输入在不同模型或版本上可能产生不同结果。写清楚要求仍需要检查输出。",
+      "related": [
+        "context",
+        "context-window"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI API，Key concepts",
+          "url": "https://developers.openai.com/api/docs/concepts"
+        },
+        {
+          "label": "OpenAI API，Prompt engineering",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+        }
+      ],
+      "legacy_anchors": [
+        "提示词prompt"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "context",
+      "title": "上下文",
+      "aliases": [
+        "Context"
+      ],
+      "category": "input",
+      "level": "基础",
+      "brief": "模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。",
+      "explanation": "模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。",
+      "example": "活动由14:00改到15:00，把更正消息与最后采用的时间一起交给模型，是在更新本次任务的上下文。",
+      "impact": "长对话出现混乱时，重新整理已确认事实、当前目标和待办，比只说“按前面那个来”更容易核对。",
+      "confusion": "对话界面保存过一条消息，不等于每次生成都会原样带入全部历史；产品可能对历史进行选择、摘要或压缩。上下文也不同于模型训练时见过的数据。",
+      "related": [
+        "prompt",
+        "context-window",
+        "training"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI API，Prompt engineering",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+        },
+        {
+          "label": "Claude Platform Docs，Context windows",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+        }
+      ],
+      "legacy_anchors": [
+        "上下文context"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "context-window",
+      "title": "上下文窗口",
+      "aliases": [
+        "Context window"
+      ],
+      "category": "input",
+      "level": "基础",
+      "brief": "一次生成能够容纳的上下文与生成内容的容量上限，通常用 Token 计量；具体计算规则随模型和接口而变。",
+      "explanation": "一次生成能够容纳的上下文与生成内容的容量上限，通常用 Token 计量；具体计算规则随模型和接口而变。",
+      "example": "上传一大包文件，再要求长篇输出，需要为输入、工具结果和输出共同留出空间。",
+      "impact": "把真正相关的资料组织好；资料太多时分段处理、检索相关部分或整理摘要，并保留来源以便核对。",
+      "confusion": "窗口更大，不等于每一处细节都能准确使用。文件大小限制、上下文上限和单次输出上限也不是同一项限制。",
+      "related": [
+        "context",
+        "token"
+      ],
+      "sources": [
+        {
+          "label": "Claude Platform Docs，Context windows",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+        },
+        {
+          "label": "OpenAI Help Center，Understanding and counting tokens",
+          "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+        }
+      ],
+      "legacy_anchors": [
+        "上下文窗口context-window"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "token",
+      "title": "Token",
+      "aliases": [],
+      "category": "input",
+      "level": "基础",
+      "brief": "模型处理内容时使用的计量单位。",
+      "explanation": "模型处理内容时使用的计量单位。对文字来说，一个 Token 可能对应一个字、词的一部分、完整词或标点等。",
+      "example": "同一份中文活动说明，其 Token 数不能直接用“汉字数”替代；加进历史对话和附件内容后，输入用量也会增加。",
+      "impact": "它与内容长度限制和部分 API 费用有关。需要精确预算时，使用对应模型的计数方式或实际用量记录。",
+      "confusion": "Token 不等于字数、单词数或聊天条数。英语的粗略换算不能直接套到中文；图片、音频等还有各自的计量方式。",
+      "related": [
+        "context-window",
+        "billing"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI Help Center，Understanding and counting tokens",
+          "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+        },
+        {
+          "label": "OpenAI API，Images and vision",
+          "url": "https://developers.openai.com/api/docs/guides/images-vision"
+        }
+      ],
+      "legacy_anchors": [
+        "token"
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "multimodal",
+      "title": "多模态",
+      "aliases": [
+        "Multimodal"
+      ],
+      "category": "understanding",
+      "level": "基础",
+      "brief": "模型的输入、输出或两者涉及多种数据类型，例如文字、图片、音频和视频。",
+      "explanation": "模型的输入、输出或两者涉及多种数据类型，例如文字、图片、音频和视频。",
+      "example": "把海报图片和“请检查时间地点是否容易找到”的文字要求一起输入，属于图文输入。",
+      "impact": "选工具时明确需要的是看图、生成图片、识别声音还是生成视频，再检查具体支持项。",
+      "confusion": "能分析图片不等于能生成或编辑图片；多模态也不表示所有数据类型都能双向处理。小字、图表或画面细节仍可能识别错误。",
+      "related": [
+        "llm",
+        "product",
+        "file-reading"
+      ],
+      "sources": [
+        {
+          "label": "Google for Developers，Machine Learning Glossary",
+          "url": "https://developers.google.com/machine-learning/glossary#multimodal-model"
+        },
+        {
+          "label": "OpenAI API，Images and vision",
+          "url": "https://developers.openai.com/api/docs/guides/images-vision"
+        }
+      ],
+      "legacy_anchors": [
+        "多模态multimodal"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "hallucination",
+      "title": "幻觉",
+      "aliases": [
+        "Hallucination"
+      ],
+      "category": "understanding",
+      "level": "基础",
+      "brief": "模型生成了看似合理、实际上不真实的内容，例如不存在的出处、错误的日期或虚构的事实。",
+      "explanation": "模型生成了看似合理、实际上不真实的内容，例如不存在的出处、错误的日期或虚构的事实。",
+      "example": "原资料没有联系电话，通知草稿却出现一个看起来真实的号码。",
+      "impact": "关键事实对照原资料；需要外部事实时打开可靠来源核实，不用“它说得很肯定”作为依据。",
+      "confusion": "“幻觉”不是对模型主观意图的判断；不要写成模型“故意骗人”。联网和推理能力可以帮助处理问题，但不保证结果没有错误。",
+      "related": [
+        "context",
+        "web-search",
+        "reasoning"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI，Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "label": "OpenAI Help Center，What is ChatGPT?",
+          "url": "https://help.openai.com/en/articles/6783457-what-is-chatgpt"
+        }
+      ],
+      "legacy_anchors": [
+        "幻觉hallucination"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "reasoning",
+      "title": "推导分析（Reasoning）",
+      "aliases": [
+        "Reasoning",
+        "推导分析"
+      ],
+      "category": "understanding",
+      "level": "基础",
+      "brief": "针对任务进行多步分析、推导或规划。",
+      "explanation": "针对任务进行多步分析、推导或规划。",
+      "example": "对照三条时间变更消息，确定哪条有效并说明依据。",
+      "impact": "需要复杂分析时评估这种能力，但结论仍要对照事实或计算核验。",
+      "confusion": "Reasoning与模型运行时的Inference不同；开启推理不意味着事实已查证。",
+      "related": [
+        "inference",
+        "hallucination"
+      ],
+      "sources": [
+        {
+          "label": "Google for Developers，Machine Learning Glossary: Generative AI",
+          "url": "https://developers.google.com/machine-learning/glossary/generative"
+        },
+        {
+          "label": "OpenAI API，Reasoning models",
+          "url": "https://developers.openai.com/api/docs/guides/reasoning"
+        }
+      ],
+      "legacy_anchors": [
+        "推理先区分两个常被译成同一中文词的概念"
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "web-search",
+      "title": "联网搜索",
+      "aliases": [
+        "Web search"
+      ],
+      "category": "information",
+      "level": "基础",
+      "brief": "通过搜索工具获取互联网上的信息，再结合所得内容回答问题。",
+      "explanation": "通过搜索工具获取互联网上的信息，再结合所得内容回答问题。",
+      "example": "活动需要核对最新交通安排，先找到官方发布的信息，再标出发布日期和链接。",
+      "impact": "涉及新近、变化中或自己不熟悉的事实时，确认本次是否实际搜索，并打开来源核对支持的具体内容。",
+      "confusion": "生成一段回答不等于已经搜索。搜索结果可能过时、无关或无法完整访问；有引用也仍需检查引用是否支持结论。",
+      "related": [
+        "file-search",
+        "rag"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI API，Web search",
+          "url": "https://developers.openai.com/api/docs/guides/tools-web-search"
+        },
+        {
+          "label": "OpenAI Help Center，What is ChatGPT?",
+          "url": "https://help.openai.com/en/articles/6783457-what-is-chatgpt"
+        }
+      ],
+      "legacy_anchors": [
+        "联网搜索web-search"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "file-reading",
+      "title": "资料读取",
+      "aliases": [
+        "文件读取"
+      ],
+      "category": "information",
+      "level": "基础",
+      "brief": "通过相应处理方式取得文件内容。",
+      "explanation": "通过相应处理方式取得文件内容。",
+      "example": "读取一份短便签，找出活动时间与参加办法。",
+      "impact": "确认具体读了哪份文件、哪一页和什么范围，再回原文核对。",
+      "confusion": "上传成功不证明每页每格都已正确读取；读取文件与从资料集合中检索片段不同。",
+      "related": [
+        "file-search",
+        "multimodal"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI API，File search",
+          "url": "https://developers.openai.com/api/docs/guides/tools-file-search"
+        },
+        {
+          "label": "OpenAI API，File inputs",
+          "url": "https://developers.openai.com/api/docs/guides/file-inputs"
+        }
+      ],
+      "legacy_anchors": [
+        "资料读取与文件检索"
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "agent",
+      "title": "智能体",
+      "aliases": [
+        "Agent"
+      ],
+      "category": "action",
+      "level": "基础",
+      "brief": "围绕任务安排并执行动作的系统，通常结合模型、可用工具和反馈来决定下一步。",
+      "explanation": "围绕任务安排并执行动作的系统，通常结合模型、可用工具和反馈来决定下一步。",
+      "example": "读取多份活动资料，列出缺失项，补读后整理并保存文件。",
+      "impact": "除了看最终答案，还要看它获得了哪些工具和权限、过程是否遗漏，以及哪些动作需要人工确认。",
+      "confusion": "名称为“智能体”的产品不一定具有相同能力；固定脚本串联步骤与模型动态选择动作也有区别。不能把智能体理解为无需资料、无需权限或永不出错的自动员工。",
+      "related": [
+        "workflow",
+        "tool-use",
+        "skill",
+        "harness"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic，Building effective agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
+        },
+        {
+          "label": "Google for Developers，Machine Learning Glossary: Generative AI",
+          "url": "https://developers.google.com/machine-learning/glossary/generative"
+        }
+      ],
+      "legacy_anchors": [
+        "智能体agent"
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "api",
+      "title": "API",
+      "aliases": [
+        "应用程序接口"
+      ],
+      "category": "connection",
+      "level": "基础",
+      "brief": "软件之间按约定请求功能、传递数据的接口。",
+      "explanation": "软件之间按约定请求功能、传递数据的接口。",
+      "example": "一个可视化资料整理客户端向模型服务发送输入，再取得结果。",
+      "impact": "先判断是否需要接入，再核对当前客户端、服务权限和费用。",
+      "confusion": "API不是另一种更聪明的模型，也不等于只有编程才能使用；API密钥另有身份凭据的作用。",
+      "related": [
+        "api-key",
+        "product",
+        "billing"
+      ],
+      "sources": [
+        {
+          "label": "MDN Web Docs，API 术语条目。",
+          "url": "https://developer.mozilla.org/en-US/docs/Glossary/API"
+        },
+        {
+          "label": "OpenAI API，Developer quickstart",
+          "url": "https://developers.openai.com/api/docs/quickstart"
+        }
+      ],
+      "legacy_anchors": [
+        "api-与-api-key"
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "billing",
+      "title": "订阅与用量",
+      "aliases": [
+        "API额度",
+        "API 额度"
+      ],
+      "category": "connection",
+      "level": "基础",
+      "brief": "订阅是按相应套餐购买的产品权益；额度是在指定账户和规则下可使用的量；用量是已发生的使用记录。",
+      "explanation": "订阅是按相应套餐购买的产品权益；额度是在指定账户和规则下可使用的量；用量是已发生的使用记录。",
+      "example": "购买聊天产品订阅后，另一个使用 API 的客户端是否可用、从哪里扣费，仍要查看该客户端和 API 账户的具体规则。",
+      "impact": "分别核对产品名称、账户、权益、计量单位、有效期和费用入口。消息次数、Token、积分和金额不能直接混为一个数。",
+      "confusion": "不能因为“已经付过订阅费”便推断任意 API 调用免费；也不能绝对写成“任何订阅永远都不附带 API 额度”。当前官方文档明确存在部分合资格订阅附促销 API 额度的情况，但 ChatGPT 和 API 平台的账单仍分别管理。",
+      "related": [
+        "token",
+        "api"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI Help Center，Managing billing for ChatGPT and the API platform",
+          "url": "https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform"
+        },
+        {
+          "label": "OpenAI Help Center，Understanding and counting tokens",
+          "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+        }
+      ],
+      "legacy_anchors": [
+        "订阅api-额度与实际用量"
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "rag",
+      "title": "检索增强生成",
+      "aliases": [
+        "RAG"
+      ],
+      "category": "information",
+      "level": "进阶选读",
+      "brief": "把检索到的外部资料作为模型生成回答的依据。",
+      "explanation": "把检索到的外部资料作为模型生成回答的依据。资料可以来自内部文件库，也可以来自其他可检索来源。",
+      "example": "先从社区活动档案中找到本次场地规定，再据此起草到场说明。",
+      "impact": "资料库是否完整、资料是否更新、检索是否命中正确片段，会影响最后的回答；需要保留可核对来源。",
+      "confusion": "RAG 不等于联网，也不等于“上传资料就重新训练模型”。检索到相关资料仍可能漏项或被错误解释；采用 RAG 不能承诺消除幻觉。",
+      "related": [
+        "file-search",
+        "embedding",
+        "fine-tuning"
+      ],
+      "sources": [
+        {
+          "label": "Lewis 等，Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401"
+        },
+        {
+          "label": "OpenAI API，File search",
+          "url": "https://developers.openai.com/api/docs/guides/tools-file-search"
+        }
+      ],
+      "legacy_anchors": [
+        "检索增强生成rag进阶选读"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "embedding",
+      "title": "嵌入",
+      "aliases": [
+        "Embedding"
+      ],
+      "category": "information",
+      "level": "进阶选读",
+      "brief": "把文本等内容表示为一串数字，使系统能够按一定方式比较内容之间的相关性。",
+      "explanation": "把文本等内容表示为一串数字，使系统能够按一定方式比较内容之间的相关性。",
+      "example": "把活动档案中的文字变成向量，用来寻找与“场地能否带餐食”相关的规定，即使原文没有一模一样的提问。",
+      "impact": "它常用于检索匹配，通常是资料查找背后的技术环节；普通学员知道其用途即可，不必先学向量计算。",
+      "confusion": "相关性不等于事实正确或规则有效。嵌入本身不是完整答案，也不保证最相关的资料一定被找出。",
+      "related": [
+        "rag",
+        "file-search"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI API，Vector embeddings",
+          "url": "https://developers.openai.com/api/docs/guides/embeddings"
+        }
+      ],
+      "legacy_anchors": [
+        "嵌入embedding进阶选读"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "fine-tuning",
+      "title": "微调",
+      "aliases": [
+        "Fine-tuning"
+      ],
+      "category": "understanding",
+      "level": "进阶选读",
+      "brief": "在预训练模型的基础上，用特定任务的数据继续训练，调整全部或部分参数，使其更适应该任务。",
+      "explanation": "在预训练模型的基础上，用特定任务的数据继续训练，调整全部或部分参数，使其更适应该任务。",
+      "example": "某机构有经过核准的大量问答样例，希望模型更稳定地遵循其分类方式或输出格式，可以评估微调；这是技术场景示例，不是本课操作要求。",
+      "impact": "需要合适的数据、评价办法和训练条件。普通使用者先通过清楚输入、补齐资料和检查结果完成任务，不必把训练模型当成入门前提。",
+      "confusion": "在聊天里提修改意见、上传附件或新增检索资料库，不能直接称为微调。微调不等于自动掌握所有新事实，也不能代替效果评价。",
+      "related": [
+        "training",
+        "context",
+        "rag"
+      ],
+      "sources": [
+        {
+          "label": "Google for Developers，Machine Learning Glossary: Generative AI",
+          "url": "https://developers.google.com/machine-learning/glossary/generative"
+        },
+        {
+          "label": "OpenAI API，Supervised fine-tuning",
+          "url": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning"
+        }
+      ],
+      "legacy_anchors": [
+        "微调fine-tuning进阶选读"
+      ],
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "training",
+      "title": "训练",
+      "aliases": [
+        "Training"
+      ],
+      "category": "understanding",
+      "level": "基础",
+      "brief": "用数据调整模型参数，形成或改变模型能力。",
+      "explanation": "训练通常发生在日常调用之外，包含预训练及针对任务的后续训练等不同阶段。",
+      "example": "用大量样例训练一个文本模型，与今天给它一页活动便签，是不同动作。",
+      "impact": "普通使用者先把本次输入与工具路径安排好，不必把训练模型作为入门条件。",
+      "confusion": "在聊天里补一条消息不等于训练或微调；本次上下文也不等于模型已永久掌握的知识。",
+      "related": [
+        "inference",
+        "fine-tuning"
+      ],
+      "sources": [
+        {
+          "label": "Google：大语言模型",
+          "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "inference",
+      "title": "模型运行（Inference）",
+      "aliases": [
+        "Inference",
+        "模型运行",
+        "模型推理"
+      ],
+      "category": "understanding",
+      "level": "基础",
+      "brief": "使用已经训练好的模型，根据输入产生输出。",
+      "explanation": "它描述模型被使用时的运行过程，不特指复杂逻辑分析。",
+      "example": "把活动便签交给模型，得到一版通知。",
+      "impact": "区分调用现成能力与重新训练，避免把每轮对话都说成训练模型。",
+      "confusion": "中文“推理”有歧义：Inference与任务中的Reasoning需要按上下文区分。",
+      "related": [
+        "training",
+        "reasoning"
+      ],
+      "sources": [
+        {
+          "label": "Google：大语言模型",
+          "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "file-search",
+      "title": "文件检索",
+      "aliases": [
+        "File search",
+        "资料检索"
+      ],
+      "category": "information",
+      "level": "基础",
+      "brief": "从文件集合中寻找与当前问题相关的内容。",
+      "explanation": "系统可能只将检索命中的片段交给模型，具体过程取决于产品。",
+      "example": "从几十份活动档案中找出本次场地规定，再核对完整原文。",
+      "impact": "检查命中了哪份文件和哪一段，是否有效、是否漏掉其他约束。",
+      "confusion": "检索到几段内容，不等于已经通读每份文件；它也不等于重新训练模型。",
+      "related": [
+        "file-reading",
+        "rag"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI：File search",
+          "url": "https://developers.openai.com/api/docs/guides/tools-file-search"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "api-key",
+      "title": "API密钥",
+      "aliases": [
+        "API Key",
+        "API 密钥"
+      ],
+      "category": "connection",
+      "level": "基础",
+      "brief": "某些服务用来识别调用身份、授予调用权限的凭据。",
+      "explanation": "它通常由服务账户管理，持有它可能获得相应调用能力，因此应按凭据保护。",
+      "example": "一个模型客户端需要配置服务密钥后才能发出请求。",
+      "impact": "仅在确有接入需要时按服务规则配置，不放入公开截图或普通任务附件。",
+      "confusion": "API是接口，API密钥是某些接口的身份凭据；有密钥不代表调用免费，也不代表任何模型都可用。",
+      "related": [
+        "api",
+        "billing"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI：API authentication",
+          "url": "https://developers.openai.com/api/reference/overview"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tool",
+      "title": "工具",
+      "aliases": [
+        "Tool"
+      ],
+      "category": "action",
+      "level": "基础",
+      "brief": "执行搜索、读取、计算或文件处理等具体操作的能力。",
+      "explanation": "模型可以处理操作请求和结果，实际执行通常由产品或运行环境安排。",
+      "example": "读取附件、运行计算或导出一个文件。",
+      "impact": "确认本次工具是否真正执行，返回了什么，失败在哪一步。",
+      "confusion": "模型说“已搜索”或“已保存”不等于对应操作已经成功。",
+      "related": [
+        "tool-use",
+        "product"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic：Building effective agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "tool-use",
+      "title": "工具调用",
+      "aliases": [
+        "Tool use",
+        "Function calling"
+      ],
+      "category": "action",
+      "level": "基础",
+      "brief": "按规定方式请求执行工具，并取得返回结果的过程。",
+      "explanation": "模型可能先生成工具请求，再根据运行环境返回的信息继续处理；工具清单与权限由所在系统提供。",
+      "example": "请求读取活动便签，取得文字后再起草通知。",
+      "impact": "观察执行记录、来源或实际文件，遇到失败先处理对应环节。",
+      "confusion": "请求格式正确不等于执行成功；函数调用是常见的工具接入方式，工具也不等于模型本身。",
+      "related": [
+        "tool",
+        "agent"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic：Building effective agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "workflow",
+      "title": "工作流",
+      "aliases": [
+        "Workflow"
+      ],
+      "category": "action",
+      "level": "基础",
+      "brief": "按事先规定的路径组织多个处理步骤。",
+      "explanation": "工作流可以包含模型和工具；关键步骤与转向由预设规则安排。",
+      "example": "固定按“读取便签、套用通知模板、保存文件”的顺序处理。",
+      "impact": "路径稳定的重复工作可以先用清楚步骤完成，不必一开始采用更复杂的自动安排。",
+      "confusion": "智能体与工作流可混合；某一步使用了模型，不意味着整条路径都由模型动态决定。",
+      "related": [
+        "agent",
+        "tool-use"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic：Building effective agents",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "skill",
+      "title": "智能体技能",
+      "aliases": [
+        "Agent Skill",
+        "Agent Skills"
+      ],
+      "category": "action",
+      "level": "进阶选读",
+      "brief": "供智能体发现和使用的任务说明及配套资源包。",
+      "explanation": "常见形式包含操作说明、脚本或参考资料，让通用智能体采用某类工作的具体做法。",
+      "example": "一份文档技能告诉系统怎样保留版式并检查导出文件。",
+      "impact": "看它适用什么任务、需要什么工具，以及做完后怎样核验。",
+      "confusion": "技能不是另一个模型，也不等于微调；加载说明不保证每次都能正确执行。",
+      "related": [
+        "agent",
+        "harness"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic：Agent Skills",
+          "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "harness",
+      "title": "智能体运行环境",
+      "aliases": [
+        "Harness",
+        "智能体运行框架"
+      ],
+      "category": "action",
+      "level": "进阶选读",
+      "brief": "围绕模型组织上下文、工具和执行过程的运行框架。",
+      "explanation": "不同实现可能还管理状态、权限、错误恢复和跨轮次的任务衔接；没有一个名称能代表所有产品的能力。",
+      "example": "整理多份文件时，运行环境安排读取和保存，并把执行结果交回模型。",
+      "impact": "评估智能体时既看模型，也看工具、上下文管理和任务恢复能力。",
+      "confusion": "Harness不是更换模型的同义词，也不是另一个通用聊天入口；普通入门任务不要求自己搭建。",
+      "related": [
+        "agent",
+        "tool",
+        "context"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic：Effective harnesses",
+          "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+        }
+      ],
+      "checked_on": "2026-12-09"
+    }
+  ]
+}

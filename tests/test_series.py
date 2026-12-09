@@ -79,6 +79,15 @@ class SeriesBuild(unittest.TestCase):
         self.assertIn('先比较两种数据口径',intro)
         self.assertNotIn('先做一项共同基础任务',intro)
         self.assertNotIn('先看简短导读',intro)
+    def test_course_can_recommend_a_separate_foundation_course(self):
+        path=self.root/'courses/first/course.json';data=json.loads(path.read_text())
+        data['guide_course']='second';path.write_text(json.dumps(data))
+        out=self.root/'dist';build(self.root,out)
+        intro=(out/'courses/first/index.html').read_text()
+        self.assertIn('href="../second/index.html"',intro)
+        self.assertIn('先导课：second课程',intro)
+        reading=(out/'courses/first/lessons/task/index.html').read_text()
+        self.assertNotIn('second章节',reading)
     def test_changed_catalog_requires_regeneration(self):
         from check_series import check
         out=self.root/'dist';build(self.root,out)

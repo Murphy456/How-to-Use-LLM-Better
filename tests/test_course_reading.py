@@ -36,7 +36,9 @@ class CourseReading(unittest.TestCase):
     def test_api_stays_simulated_and_help_is_optional(self):
         api=lesson('api');guide=lesson('start')
         self.assertIn('没有真实外部调用或消费',api)
-        self.assertIn('按需要查阅',guide);self.assertIn('不需要先完成一套电脑基础练习',guide)
+        self.assertIn('ai-foundations',guide);self.assertIn('location.replace',guide)
+        intro=(OUT/'courses/ai-collaboration-basics/index.html').read_text()
+        self.assertIn('先导课：AI 协同先导课',intro)
         glossary=(OUT/'glossary/index.html').read_text()
         for word in ['Token','RAG','Embedding','Fine-tuning','Inference','Reasoning']:self.assertIn(word,glossary)
     def test_unsupported_video_size_is_rejected(self):

@@ -4,22 +4,6 @@
   "baseline": "fa1b39a7b0f54422853472f100a169d3e165010f",
   "modules": [
     {
-      "id": "G00",
-      "slug": "start",
-      "title": "开始前：选对入口，准备好资料",
-      "stage": "开始前",
-      "source": "courses/ai-collaboration-basics/lessons/G00_按需导学.md",
-      "task": null,
-      "issue": 16,
-      "scenario": "认识工具与操作帮助",
-      "sections": [],
-      "planned_minutes": 0,
-      "prerequisites": [],
-      "legacy_sources": [
-        "courses/ai-collaboration-basics/lessons/M01_认识工具.md"
-      ]
-    },
-    {
       "id": "P00",
       "slug": "experience",
       "title": "让 AI 帮你做出第一份作品",

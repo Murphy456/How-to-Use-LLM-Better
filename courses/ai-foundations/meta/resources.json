@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "resources": [
+    {
+      "source": "shared/help.md",
+      "route": "help/index.html",
+      "title": "上传、下载与保存操作帮助",
+      "index": true
+    },
+    {
+      "source": "courses/ai-foundations/materials/起步练习与自检.md",
+      "route": "courses/ai-foundations/materials/起步练习与自检.html",
+      "title": "起步练习与自检",
+      "index": true
+    }
+  ]
+}

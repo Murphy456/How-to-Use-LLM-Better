@@ -1,0 +1,66 @@
+{
+  "checked_on": "2026-12-09",
+  "scope": "沿用实质材料检查，不等于真人学习效果",
+  "checks": [
+    {
+      "check": "check_a02_simulation.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_d01_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_b02_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_course_restructure.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_p01_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_w01_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_v01_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_w02_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    },
+    {
+      "check": "check_i01_materials.py",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    }
+  ]
+}

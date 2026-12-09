@@ -2,6 +2,8 @@
 
 面向零基础成年人，主要用电脑完成实际工作。从一张活动海报开始，再回看怎样提供资料、选择方案、检查并修改成果。随后按需要选择文字、图片、数据、PPT或视频，最后换资料自己完成一次。
 
+基础概念与操作另见[AI 协同先导课](../ai-foundations/README.md)，已有基础可以直接开始本课。
+
 [进入课程介绍与目录](https://murphy456.github.io/How-to-Use-LLM-Better/courses/ai-collaboration-basics/) · [回到AI协同系列](../../README.md)
 
 | 内容 | 位置 |

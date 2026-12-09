@@ -2,7 +2,7 @@
 
 阶段：开始前 · 会做的部分直接跳过
 
-[回到导读](../courses/ai-collaboration-basics/lessons/G00_按需导学.md) · [学习目录](../courses/ai-collaboration-basics/planning/design/学习目录.md)
+[AI 协同先导课](../courses/ai-foundations/README.md) · [入门实战课](../courses/ai-collaboration-basics/README.md)
 
 ## 发文字或使用语音
 
