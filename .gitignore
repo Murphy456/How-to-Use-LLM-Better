@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 06-演示材料/T1_文档/页面检查.png
+
+dist/

@@ -1,0 +1,1881 @@
+{
+  "schema_version": 1,
+  "resources": [
+    {
+      "source": "courses/ai-collaboration-basics/tools/B02_海报填写示例.md",
+      "route": "courses/ai-collaboration-basics/tools/B02_海报填写示例.html",
+      "title": "方法回看 海报填写示例",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "shared/templates/任务工作卡.md",
+      "route": "shared/templates/任务工作卡.html",
+      "title": "一张卡，把这件事说清楚",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "shared/help.md",
+      "route": "help/index.html",
+      "title": "遇到操作问题时，从这里查",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/tools/学员工作卡.md",
+      "route": "courses/ai-collaboration-basics/tools/学员工作卡.html",
+      "title": "任务工作卡",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/tools/新版学员工作卡.md",
+      "route": "courses/ai-collaboration-basics/tools/新版学员工作卡.html",
+      "title": "任务工作卡",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/tools/新版排查卡.md",
+      "route": "courses/ai-collaboration-basics/tools/新版排查卡.html",
+      "title": "结果不合适时，先缩小原因",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/tools/案例与学习评价.md",
+      "route": "courses/ai-collaboration-basics/tools/案例与学习评价.html",
+      "title": "怎样检查自己是否学会",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/tools/视频内容制作_工作卡.md",
+      "route": "courses/ai-collaboration-basics/tools/视频内容制作_工作卡.html",
+      "title": "视频内容制作工作卡",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "shared/glossary.md",
+      "route": "glossary/index.html",
+      "title": "大模型概念速查：遇到时查到够用",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/01_任务与边界.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/01_任务与边界.html",
+      "title": "任务与边界",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/02_完整示范.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/02_完整示范.html",
+      "title": "完整示范与暂停位置",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/03_检查与恢复.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/03_检查与恢复.html",
+      "title": "检查与恢复",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/04_换资料练习.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/04_换资料练习.html",
+      "title": "换资料：周末手作课",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/05_工具与费用.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/05_工具与费用.html",
+      "title": "工具、费用与入口条件",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/06_复用任务模板.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/06_复用任务模板.html",
+      "title": "可复用的任务说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/07_学员记录.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/07_学员记录.html",
+      "title": "本人操作记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/README.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/README.html",
+      "title": "多份资料整理 用智能体整理三份活动资料",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/01_活动资料.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/01_活动资料.html",
+      "title": "到场说明补充练习 模拟事实卡",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/02_组织便签.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/02_组织便签.html",
+      "title": "组织便签",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/03_外来便签.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/03_外来便签.html",
+      "title": "外来文字 教学模拟",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/事实摘要.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/事实摘要.html",
+      "title": "周末读书会事实摘要",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/交付检查单.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/交付检查单.html",
+      "title": "交付检查单",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/到场说明.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/到场说明.html",
+      "title": "周末读书会到场说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/01_活动资料.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/01_活动资料.html",
+      "title": "手作课模拟事实卡",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/02_组织便签.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/02_组织便签.html",
+      "title": "组织便签",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/03_外来便签.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/03_外来便签.html",
+      "title": "外来文字 教学模拟",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/事实摘要.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/事实摘要.html",
+      "title": "周末手作课事实摘要",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/交付检查单.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/交付检查单.html",
+      "title": "迁移交付检查单",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/到场说明.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/到场说明.html",
+      "title": "周末手作课到场说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/执行记录.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/执行记录.html",
+      "title": "迁移实际执行记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/01_计划与确认点.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/01_计划与确认点.html",
+      "title": "计划与确认点",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/02_读取覆盖_补读前.csv",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/02_读取覆盖_补读前.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/03_摘要_补读前.md",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/03_摘要_补读前.html",
+      "title": "事实摘要（未定稿）",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/04_读取覆盖_补读后.csv",
+      "route": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/04_读取覆盖_补读后.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/01_任务与条件.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/01_任务与条件.html",
+      "title": "任务与条件",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/02_输入与检查依据.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/02_输入与检查依据.html",
+      "title": "输入与检查依据",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/03_GPT模拟完整示范.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/03_GPT模拟完整示范.html",
+      "title": "用GPT走完一次模拟",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/04_用量与预算.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/04_用量与预算.html",
+      "title": "模拟用量与费用练习",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/05_模拟错误与停止.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/05_模拟错误与停止.html",
+      "title": "模拟错误、恢复与停止",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/06_重复练习.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/06_重复练习.html",
+      "title": "换资料，再独立判断",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/07_实测记录模板.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/07_实测记录模板.html",
+      "title": "本人模拟记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/08_工具与证据范围.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/08_工具与证据范围.html",
+      "title": "工具与证据范围",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/GPT模拟任务说明.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/GPT模拟任务说明.html",
+      "title": "复制到当前GPT的模拟任务",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/README.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/README.html",
+      "title": "API模拟 用GPT模拟API流程",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/演练数据.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/演练数据.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/README.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/README.html",
+      "title": "模拟记录与结果",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/主任务_结果.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/主任务_结果.html",
+      "title": "GPT编写的模拟结果",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_01.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_01.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_02.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_02.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_03.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_03.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_04.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_04.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_05.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_05.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_06.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟_06.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟用量账本.json",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/模拟用量账本.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/迁移任务_结果.md",
+      "route": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/迁移任务_结果.html",
+      "title": "GPT编写的模拟结果",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/01_任务资料.md",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/01_任务资料.html",
+      "title": "01 任务与原始资料",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/02_示范操作.md",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/02_示范操作.html",
+      "title": "02 从资料到成品的示范",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/03_检查与排查.md",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/03_检查与排查.html",
+      "title": "03 检查与排查",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/04_修改记录.md",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/04_修改记录.html",
+      "title": "04 修改记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/05_换资料练习.md",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/05_换资料练习.html",
+      "title": "05 换资料练习",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/06_工具与费用条件.md",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/06_工具与费用条件.html",
+      "title": "06 工具与费用条件",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/README.md",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/README.html",
+      "title": "活动海报 旧书交换海报任务包",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/亲子迁移参考.html",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/亲子迁移参考.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/亲子迁移参考.png",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/亲子迁移参考.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/亲子迁移参考.svg",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/亲子迁移参考.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/参考定稿.html",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/参考定稿.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/参考定稿.png",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/参考定稿.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/参考定稿.svg",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/参考定稿.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/第一版.html",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/第一版.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/第一版.png",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/第一版.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/第一版.svg",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/第一版.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/海报工作台.html",
+      "route": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/海报工作台.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B02_排查与改稿/01_问题与用途变化.md",
+      "route": "courses/ai-collaboration-basics/materials/B02_排查与改稿/01_问题与用途变化.html",
+      "title": "01 先自己判断",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B02_排查与改稿/02_参考诊断.md",
+      "route": "courses/ai-collaboration-basics/materials/B02_排查与改稿/02_参考诊断.html",
+      "title": "02 做完后再看参考诊断",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B02_排查与改稿/03_复用说明.md",
+      "route": "courses/ai-collaboration-basics/materials/B02_排查与改稿/03_复用说明.html",
+      "title": "03 留下一份下次用得上的说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B02_排查与改稿/04_验证记录模板.md",
+      "route": "courses/ai-collaboration-basics/materials/B02_排查与改稿/04_验证记录模板.html",
+      "title": "04 本人验证记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B02_排查与改稿/README.md",
+      "route": "courses/ai-collaboration-basics/materials/B02_排查与改稿/README.html",
+      "title": "方法回看 排查与改稿练习包",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B02_排查与改稿/调整后.png",
+      "route": "courses/ai-collaboration-basics/materials/B02_排查与改稿/调整后.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/B02_排查与改稿/调整后.svg",
+      "route": "courses/ai-collaboration-basics/materials/B02_排查与改稿/调整后.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/01_任务与口径.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/01_任务与口径.html",
+      "title": "任务、字段与处理口径",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/02_完整示范.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/02_完整示范.html",
+      "title": "完整示范：读表、处理、汇总、制图与交付",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/03_检查与复算.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/03_检查与复算.html",
+      "title": "检查清单与独立复算",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/04_错误与修订.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/04_错误与修订.html",
+      "title": "教学错误：同一订单重复计入",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/05_换周练习.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/05_换周练习.html",
+      "title": "换周练习：12月8日至14日",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/06_工具与复用.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/06_工具与复用.html",
+      "title": "工具条件与下次复用",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/07_学员记录.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/07_学员记录.html",
+      "title": "我的数据分析操作记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/README.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/README.html",
+      "title": "数据分析 报名数据分析任务包",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/原始报名表.csv",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/原始报名表.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/参考成果/报名数据分析.xlsx",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/参考成果/报名数据分析.xlsx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/参考成果/渠道净收图.png",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/参考成果/渠道净收图.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/参考成果/结论.md",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/参考成果/结论.html",
+      "title": "模拟报名款结论",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/处理明细.csv",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/处理明细.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/换周原始报名表.csv",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/换周原始报名表.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/案例数据.json",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/案例数据.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/D01_报名数据分析/迁移处理参考.csv",
+      "route": "courses/ai-collaboration-basics/materials/D01_报名数据分析/迁移处理参考.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/01_任务资料.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/01_任务资料.html",
+      "title": "任务资料：南风烘焙冬日宣传",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/02_素材比较.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/02_素材比较.html",
+      "title": "素材比较与实际生成记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/03_完整示范.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/03_完整示范.html",
+      "title": "完整示范：选素材、改局部、排两版",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/04_检查与修改.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/04_检查与修改.html",
+      "title": "检查、修改与适配依据",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/05_换资料练习.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/05_换资料练习.html",
+      "title": "换资料练习：暖冬新一炉",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/06_工具与复用.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/06_工具与复用.html",
+      "title": "工具条件与复用办法",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/07_学员记录.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/07_学员记录.html",
+      "title": "我的图片任务记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/README.md",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/README.html",
+      "title": "图片制作 烘焙店宣传图任务包",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/任务数据.json",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/任务数据.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/横版_门店屏.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/横版_门店屏.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/横版_门店屏.svg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/横版_门店屏.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_修改前.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_修改前.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_修改前.svg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_修改前.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_参考定稿.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_参考定稿.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_参考定稿.svg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/竖版_参考定稿.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_横版参考.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_横版参考.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_横版参考.svg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_横版参考.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_竖版参考.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_竖版参考.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_竖版参考.svg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/参考成果/迁移_竖版参考.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/候选A_暖色含杯.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/候选A_暖色含杯.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/候选B_冷色俯拍.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/候选B_冷色俯拍.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/实际提示词.json",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/实际提示词.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/素材记录.json",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/素材记录.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/选定素材_移除杯子.jpg",
+      "route": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/素材/选定素材_移除杯子.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/M07_订阅与API/README.md",
+      "route": "courses/ai-collaboration-basics/materials/M07_订阅与API/README.html",
+      "title": "API与费用：从流程模拟开始",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/01_主案例资料.md",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/01_主案例资料.html",
+      "title": "主案例：青禾帆布袋宣传海报",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/02_学员练习与检查.md",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/02_学员练习与检查.html",
+      "title": "把通勤海报改给学生看",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/03_辅助案例制作任务.md",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/03_辅助案例制作任务.html",
+      "title": "三个职业场景如何衔接",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/README.md",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/README.html",
+      "title": "公开体验：资料、工程与参考成果",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/产品主体示意.svg",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/产品主体示意.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/产品辅助示意.svg",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/产品辅助示意.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/学生参考.html",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/学生参考.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/学生参考.png",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/学生参考.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/学生参考.svg",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/学生参考.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/帆布袋宣传示意.mp4",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/帆布袋宣传示意.mp4",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面1.png",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面1.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面2.png",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面2.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面3.png",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面3.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面4.png",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面4.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面清单.txt",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/短片画面清单.txt",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/第一版.html",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/第一版.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/第一版.png",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/第一版.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/第一版.svg",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/第一版.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/通勤参考.html",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/通勤参考.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/通勤参考.png",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/通勤参考.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/通勤参考.svg",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/通勤参考.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/帆布袋海报工作台.html",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/帆布袋海报工作台.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P00_公开课/短片工程.json",
+      "route": "courses/ai-collaboration-basics/materials/P00_公开课/短片工程.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/01_原始资料与任务.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/01_原始资料与任务.html",
+      "title": "原始资料与汇报任务",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/02_来源与页面.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/02_来源与页面.html",
+      "title": "来源、取舍与五页结构",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/03_完整示范.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/03_完整示范.html",
+      "title": "完整示范：先结构，再文件与播放",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/04_检查与修改.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/04_检查与修改.html",
+      "title": "检查与修订",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/05_换资料练习.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/05_换资料练习.html",
+      "title": "换资料练习：第二轮内部试行",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/06_工具与复用.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/06_工具与复用.html",
+      "title": "工具条件与复用",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/07_学员记录.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/07_学员记录.html",
+      "title": "我的汇报制作记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/README.md",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/README.html",
+      "title": "汇报PPT 客服知识库试行汇报任务包",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/修改前_第2页.png",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/修改前_第2页.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/修改后_第2页.png",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/修改后_第2页.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/客服试行汇报.pdf",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/客服试行汇报.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/客服试行汇报.pptx",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/参考成果/客服试行汇报.pptx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/咨询分类记录.csv",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/咨询分类记录.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/案例数据.json",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/案例数据.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/素材/办公桌示意.jpg",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/素材/办公桌示意.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/素材/实际生成要求.txt",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/素材/实际生成要求.txt",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/素材/来源记录.json",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/素材/来源记录.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/计时记录.csv",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/计时记录.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/迁移咨询分类记录.csv",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/迁移咨询分类记录.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/迁移计时记录.csv",
+      "route": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/迁移计时记录.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/README.md",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/README.html",
+      "title": "补充练习：一页到场说明",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/事实卡.md",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/事实卡.html",
+      "title": "到场说明补充练习 模拟事实卡",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/修改记录.md",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/修改记录.html",
+      "title": "修改与检查记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/到场说明.html",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/到场说明.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/到场说明.pdf",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/到场说明.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/参考定稿.md",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/参考定稿.html",
+      "title": "周末读书会到场说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/完成后核验.md",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/完成后核验.html",
+      "title": "到场说明：完成后核验",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/教学错误稿.md",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/教学错误稿.html",
+      "title": "教学错误稿",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T1_文档/迁移资料.md",
+      "route": "courses/ai-collaboration-basics/materials/T1_文档/迁移资料.html",
+      "title": "独立迁移任务",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T2_图片/README.md",
+      "route": "courses/ai-collaboration-basics/materials/T2_图片/README.html",
+      "title": "补充练习：提醒图与准确文字",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T2_图片/修改说明.md",
+      "route": "courses/ai-collaboration-basics/materials/T2_图片/修改说明.html",
+      "title": "图片制作说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T2_图片/提醒图.png",
+      "route": "courses/ai-collaboration-basics/materials/T2_图片/提醒图.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T2_图片/提醒图.svg",
+      "route": "courses/ai-collaboration-basics/materials/T2_图片/提醒图.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T2_图片/教学错误图.png",
+      "route": "courses/ai-collaboration-basics/materials/T2_图片/教学错误图.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T2_图片/教学错误图.svg",
+      "route": "courses/ai-collaboration-basics/materials/T2_图片/教学错误图.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/README.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/README.html",
+      "title": "补充练习：多份资料与恢复",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/input/01_活动资料.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/input/01_活动资料.html",
+      "title": "到场说明补充练习 模拟事实卡",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/input/02_组织便签.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/input/02_组织便签.html",
+      "title": "组织便签",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/input/03_外来便签.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/input/03_外来便签.html",
+      "title": "外来文字 教学模拟",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/任务.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/任务.html",
+      "title": "多份资料补充练习 资料整理任务",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/交付检查单.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/交付检查单.html",
+      "title": "交付检查单参考",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/到场说明.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/到场说明.html",
+      "title": "周末读书会到场说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/摘要.md",
+      "route": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/摘要.html",
+      "title": "参考摘要",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/README.md",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/README.html",
+      "title": "补充练习：分镜与字幕核对",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/timeline.json",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/timeline.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/分镜预览.html",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/分镜预览.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/字幕.srt",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/字幕.srt",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/教学错误字幕.srt",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/教学错误字幕.srt",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/教学错误字幕预览.html",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/教学错误字幕预览.html",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/教学错误时间线.json",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/教学错误时间线.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/无声动态分镜_待配音.mp4",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/无声动态分镜_待配音.mp4",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/脚本与分镜.md",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/脚本与分镜.html",
+      "title": "分镜补充练习 脚本与分镜",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/镜头01.png",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/镜头01.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/镜头02.png",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/镜头02.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/镜头03.png",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/镜头03.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/镜头04.png",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/镜头04.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/T4_视频/镜头05.png",
+      "route": "courses/ai-collaboration-basics/materials/T4_视频/镜头05.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/01_原始资料与任务.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/01_原始资料与任务.html",
+      "title": "原始资料与任务",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/02_脚本与分镜.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/02_脚本与分镜.html",
+      "title": "脚本与分镜",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/03_完整示范.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/03_完整示范.html",
+      "title": "从资料到成片",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/04_检查与修改.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/04_检查与修改.html",
+      "title": "检查与修改",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/05_换资料练习.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/05_换资料练习.html",
+      "title": "换资料练习：24秒新一炉",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/06_工具与复用.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/06_工具与复用.html",
+      "title": "工具、费用与复用",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/07_学员记录.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/07_学员记录.html",
+      "title": "本人操作记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/README.md",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/README.html",
+      "title": "短视频制作 烘焙店30秒短视频任务包",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/bakery.kdenlive",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/bakery.kdenlive",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/bakery.kdenlive.ass",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/bakery.kdenlive.ass",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/bakery.mp4",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/bakery.mp4",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/sample.mp4",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/sample.mp4",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/修改前_17秒.png",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/修改前_17秒.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/修改前_字幕.srt",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/修改前_字幕.srt",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/修改后_17秒.png",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/修改后_17秒.png",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/字幕.srt",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/字幕.srt",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/工程模板.mlt",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/工程模板.mlt",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面01.jpg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面01.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面01.svg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面01.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面02.jpg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面02.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面02.svg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面02.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面03.jpg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面03.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面03.svg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面03.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面04.jpg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面04.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面04.svg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面04.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面05.jpg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面05.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面05.svg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面05.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面06.jpg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面06.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面06.svg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/画面06.svg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/轻音乐.ogg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/轻音乐.ogg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/面包示意.jpg",
+      "route": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/素材/面包示意.jpg",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/01_原资料与任务.md",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/01_原资料与任务.html",
+      "title": "一页说明 原资料与任务",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/02_事实表与示范.md",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/02_事实表与示范.html",
+      "title": "一页说明 事实表与示范",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/03_检查与修改记录.md",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/03_检查与修改记录.html",
+      "title": "一页说明 检查与修改记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/04_换资料练习.md",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/04_换资料练习.html",
+      "title": "一页说明 换资料练习",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/05_工具与复用说明.md",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/05_工具与复用说明.html",
+      "title": "一页说明 工具与复用说明",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/README.md",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/README.html",
+      "title": "一页说明 把零散资料写成一页说明",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/换资料练习_参考定稿.docx",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/换资料练习_参考定稿.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/换资料练习_参考定稿.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/换资料练习_参考定稿.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_参考定稿.docx",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_参考定稿.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_参考定稿.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_参考定稿.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_教学错误样例.docx",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_教学错误样例.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_教学错误样例.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/参考成果/活动到场说明_教学错误样例.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W01_一页说明/案例数据.json",
+      "route": "courses/ai-collaboration-basics/materials/W01_一页说明/案例数据.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/01_任务资料.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/01_任务资料.html",
+      "title": "任务资料：一元一次方程8题小卷",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/02_来源索引.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/02_来源索引.html",
+      "title": "来源索引与中文方法摘要",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/03_完整示范.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/03_完整示范.html",
+      "title": "完整示范：资料、公式、逐题核验与交付",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/04_检查与修改.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/04_检查与修改.html",
+      "title": "检查清单、逐题结果与修改依据",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/05_换题迁移.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/05_换题迁移.html",
+      "title": "换一组题，独立组织与交付",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/06_工具与复用.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/06_工具与复用.html",
+      "title": "工具条件与下次复用",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/07_学员记录.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/07_学员记录.html",
+      "title": "我的组卷操作记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/README.md",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/README.html",
+      "title": "教师组卷 教师组卷任务包",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_答案与解析.docx",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_答案与解析.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_答案与解析.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_答案与解析.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_练习卷.docx",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_练习卷.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_练习卷.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/一元一次方程_练习卷.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_答案与解析.docx",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_答案与解析.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_答案与解析.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_答案与解析.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_练习卷.docx",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_练习卷.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_练习卷.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/换题迁移_练习卷.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/第6题_错误与修订.docx",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/第6题_错误与修订.docx",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/第6题_错误与修订.pdf",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/参考成果/第6题_错误与修订.pdf",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/W02_教师组卷/题目数据.json",
+      "route": "courses/ai-collaboration-basics/materials/W02_教师组卷/题目数据.json",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/X01_独立迁移/01_新任务资料.md",
+      "route": "courses/ai-collaboration-basics/materials/X01_独立迁移/01_新任务资料.html",
+      "title": "新任务资料",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/X01_独立迁移/02_本人记录.md",
+      "route": "courses/ai-collaboration-basics/materials/X01_独立迁移/02_本人记录.html",
+      "title": "我的独立迁移记录",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/X01_独立迁移/03_完成后核验.md",
+      "route": "courses/ai-collaboration-basics/materials/X01_独立迁移/03_完成后核验.html",
+      "title": "完成后再核验",
+      "index": false,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/X01_独立迁移/README.md",
+      "route": "courses/ai-collaboration-basics/materials/X01_独立迁移/README.html",
+      "title": "独立练习 独立迁移",
+      "index": true,
+      "role": "learner"
+    },
+    {
+      "source": "courses/ai-collaboration-basics/materials/X01_独立迁移/新原始数据.csv",
+      "route": "courses/ai-collaboration-basics/materials/X01_独立迁移/新原始数据.csv",
+      "title": null,
+      "index": false,
+      "role": "learner"
+    }
+  ]
+}
