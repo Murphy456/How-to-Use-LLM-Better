@@ -1,0 +1,72 @@
+{
+  "checked_on": "2026-12-09",
+  "scope": "运行脚本逐段比较，不代替浏览器导出与音视频试听",
+  "files": [
+    {
+      "source": "06-演示材料/B01_旧书交换海报/参考成果/亲子迁移参考.html",
+      "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/亲子迁移参考.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/B01_旧书交换海报/参考成果/参考定稿.html",
+      "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/参考定稿.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/B01_旧书交换海报/参考成果/第一版.html",
+      "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/参考成果/第一版.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/B01_旧书交换海报/海报工作台.html",
+      "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/海报工作台.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/P00_公开课/参考成果/学生参考.html",
+      "target": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/学生参考.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/P00_公开课/参考成果/第一版.html",
+      "target": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/第一版.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/P00_公开课/参考成果/通勤参考.html",
+      "target": "courses/ai-collaboration-basics/materials/P00_公开课/参考成果/通勤参考.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/P00_公开课/帆布袋海报工作台.html",
+      "target": "courses/ai-collaboration-basics/materials/P00_公开课/帆布袋海报工作台.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/T1_文档/到场说明.html",
+      "target": "courses/ai-collaboration-basics/materials/T1_文档/到场说明.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/T4_视频/分镜预览.html",
+      "target": "courses/ai-collaboration-basics/materials/T4_视频/分镜预览.html",
+      "identical_html": true,
+      "identical_scripts": true
+    },
+    {
+      "source": "06-演示材料/T4_视频/教学错误字幕预览.html",
+      "target": "courses/ai-collaboration-basics/materials/T4_视频/教学错误字幕预览.html",
+      "identical_html": true,
+      "identical_scripts": true
+    }
+  ]
+}

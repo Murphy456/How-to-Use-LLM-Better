@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-09",
+  "source_commit": "40a0b8f91af4ad7040acd747033366c8beb49e0b",
+  "publication_commit": "07f61aef3962e6c6189dcbc97c103c7cc7e58bca",
+  "previous_publication": "b5bfb7a95248a65edbfc3d725266e5609737f4f5",
+  "tree": "f507871a745810a32f6a5db1bd804fe5f7f8123f",
+  "status": "deployed_success",
+  "deployment_run": "https://github.com/Murphy456/How-to-Use-LLM-Better/actions/runs/48243210106",
+  "site": "https://murphy456.github.io/How-to-Use-LLM-Better/",
+  "pending": [
+    "360px/768px/1280px browser walkthrough",
+    "JavaScript-disabled browser walkthrough"
+  ]
+}

@@ -1,7 +1,9 @@
 # 《AI协同》系列课程：仓库整理与站点改版任务索引
 
 日期：2026-12-09（北京时间）  
-状态：已创建11项GitHub实施Issue，全部待实施；本次未移动课程文件、改造生成器或切换网站。  
+状态：仓库重组与站点改版已合入main并上线；8项任务完成，3项保留浏览器验收待项。
+
+[实施、验证与真实部署记录](../../verification/ai-collaboration-basics/2026-12-09-series-deployment.md)  
 依据：[已确认Spec](../specs/2026-12-09-ai-collaboration-series-repository-and-site.md)
 
 ## 任务清单
@@ -10,19 +12,19 @@
 
 | Issue | 交付任务 | 直接前置 | 状态 |
 | --- | --- | --- | --- |
-| [#29](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/29) | 建立课程资产、旧入口与发布配置的迁移基线 | 无，可首先开始 | 待实施 |
-| [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 打通系列首页到课程、章节和资料的最小学习路径 | [#29](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/29) | 待实施 |
-| [#31](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/31) | 完整迁移导学、体验课与共同基础的学习路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 待实施 |
-| [#32](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/32) | 完整迁移文档、教师组卷与数据分析路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 待实施 |
-| [#33](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/33) | 完整迁移图片、PPT与视频制作路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 待实施 |
-| [#34](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/34) | 完整迁移智能体、API模拟与独立练习路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 待实施 |
-| [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35) | 完成系列选课首页、标签筛选与课程介绍 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 待实施 |
-| [#36](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/36) | 完成章节导航、配套资料与手机阅读体验 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 待实施 |
-| [#37](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/37) | 保留旧收藏、章节锚点与资料直链 | [#31](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/31)、[#32](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/32)、[#33](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/33)、[#34](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/34)、[#36](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/36) | 待实施 |
-| [#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38) | 收敛仓库来源并构建完整、可重复发布的站点 | [#37](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/37) | 待实施 |
-| [#39](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/39) | 完成全站回归、发布与线上验收 | [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35)、[#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38) | 待实施 |
+| [#29](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/29) | 建立课程资产、旧入口与发布配置的迁移基线 | 无，可首先开始 | 已完成 |
+| [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 打通系列首页到课程、章节和资料的最小学习路径 | [#29](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/29) | 已完成 |
+| [#31](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/31) | 完整迁移导学、体验课与共同基础的学习路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
+| [#32](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/32) | 完整迁移文档、教师组卷与数据分析路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
+| [#33](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/33) | 完整迁移图片、PPT与视频制作路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
+| [#34](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/34) | 完整迁移智能体、API模拟与独立练习路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
+| [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35) | 完成系列选课首页、标签筛选与课程介绍 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
+| [#36](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/36) | 完成章节导航、配套资料与手机阅读体验 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
+| [#37](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/37) | 保留旧收藏、章节锚点与资料直链 | [#31](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/31)、[#32](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/32)、[#33](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/33)、[#34](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/34)、[#36](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/36) | 已完成 |
+| [#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38) | 收敛仓库来源并构建完整、可重复发布的站点 | [#37](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/37) | 已完成 |
+| [#39](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/39) | 完成全站回归、发布与线上验收 | [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35)、[#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38) | 已上线，待三类视口验收 |
 
-全部任务使用已有的`ready-for-agent`标签；它表示任务适合由Agent接手，不表示阻塞项已完成。盘点任务另标记`documentation`，其余标记`enhancement`。创建Issue不等于开始或完成实施，所有验收项保持未勾选。
+全部任务使用已有的`ready-for-agent`标签；它表示任务适合由Agent接手，不表示阻塞项已完成。盘点任务另标记`documentation`，其余标记`enhancement`。各Issue按真实证据回填验收项；#35、#36和#39的未验证项保留未勾选。
 
 ## 执行顺序与依赖
 
@@ -33,7 +35,7 @@
 5. [#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38)在兼容完成后收敛旧来源与临时读取，生成完整候选站点并完善维护说明。
 6. [#39](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/39)同时等待选课页面和完整构建，完成全量复核后再发布，并记录线上验收与回退依据。
 
-当前可首先开始的任务只有[#29](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/29)。本轮拆分不领取或执行实施任务。
+当前代码与站点已经完成交付。剩余验收集中在#35、#36、#39：补齐360px、768px、1280px及禁用JavaScript的浏览器走查；不要求重复已通过的人工操作。
 
 ## 拆分依据
 
@@ -92,4 +94,4 @@
 
 目录细节如因既有构建约束调整，说明其等价性，不更改用户确认的职责边界。网站旧URL由发布产物兼容，GitHub源码旧路径提供迁移对照；两者分别验收。
 
-本索引仅记录本轮拆分，不改动或关闭已有父任务。上线完成以实际部署和线上走查为证据，候选构建通过不能单独写成已上线。
+本索引回填本轮实施状态，不改动或关闭已有父任务。上线完成以实际部署和线上走查为证据，候选构建通过不能单独写成已上线。
