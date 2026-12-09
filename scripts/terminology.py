@@ -53,7 +53,7 @@ class Terminology:
     def validate_sources(self,sources):
         for source in sources:
             if source.suffix=='.md':
-                for key in re.findall(r'\]\(term:([a-z0-9-]+)\)',source.read_text(encoding='utf-8')):
+                for key in re.findall(r'\]\(term:([^\n)]*)\)',source.read_text(encoding='utf-8')):
                     if key not in self.by_id:raise ValueError('正文引用未知术语：'+key)
 
     def annotate(self,markup,current):
@@ -74,29 +74,34 @@ class Terminology:
                 old=''.join(f'<span id="{H(a,quote=True)}"></span>' for a in term.get('legacy_anchors',[]) if a!=term['id'])
                 related=' · '.join(f'<a href="#{H(key)}">{H(self.by_id[key]["title"])}</a>' for key in term.get('related',[]))
                 sources=' · '.join(f'<a href="{H(s["url"],quote=True)}">{H(s["label"])}</a>' for s in term['sources'])
-                rows.append(f'<section class="term-entry" id="{H(term["id"])}" data-category="{H(category["id"])}" data-search="{H(search,quote=True)}">{old}<div class="term-title"><h3>{H(term["title"])}</h3><span class="tag">{H(term.get("level","基础"))}</span></div><p class="term-aliases">{H(aliases)}</p><p class="term-brief">{H(term["brief"])}</p><p>{H(term["explanation"])}</p><dl><dt>放到一件事里</dt><dd>{H(term["example"])}</dd><dt>会影响什么</dt><dd>{H(term["impact"])}</dd><dt>容易混淆</dt><dd>{H(term["confusion"])}</dd></dl><p class="term-related">相关概念：{related or "可按主题继续阅读"}</p><details class="term-sources"><summary>查看定义来源</summary><p>{sources}</p><p>核查：{H(term.get("checked_on","2026-12-08"))}；例子为课程自拟。</p></details></section>')
+                rows.append(f'<section class="term-entry" id="{H(term["id"])}" data-category="{H(category["id"])}" data-search="{H(search,quote=True)}">{old}<div class="term-title"><h3>{H(term["title"])}</h3><span class="tag">{H(term.get("level","基础"))}</span></div><p class="term-aliases">{H(aliases)}</p><p class="term-brief">{H(term["brief"])}</p><p>{H(term["explanation"])}</p><dl><dt>放到一件事里</dt><dd>{H(term["example"])}</dd><dt>会影响什么</dt><dd>{H(term["impact"])}</dd><dt>容易混淆</dt><dd>{H(term["confusion"])}</dd></dl><p class="term-related">相关概念：{related or "可按主题继续阅读"}</p><details class="term-sources"><summary>查看定义来源</summary><p>{sources}</p><p>核查：{H(term.get("checked_on") or "日期未记录")}；例子为课程自拟。</p></details></section>')
             body+=f'<section class="term-group" id="category-{H(category["id"])}"><h2>{H(category["title"])}</h2><p>{H(category.get("summary",""))}</p>'+''.join(rows)+'</section>'
         return body
 
 class TermLinks(HTMLParser):
     """Annotate eligible text once per concept, preserving author links and code."""
-    blocked={'a','pre','code','script','style','button','summary','h1','h2','h3','h4','h5','h6','textarea'}
+    blocked={'a','pre','code','script','style','button','summary','h1','h2','h3','h4','h5','h6','textarea','select','option','optgroup','label','datalist','output'}
+    interactive_roles={'button','link','textbox','combobox','listbox','option','checkbox','radio','switch','slider','spinbutton','searchbox','menuitem','tab'}
     def __init__(self,terms,current):
         super().__init__(convert_charrefs=False)
         self.terms,self.current=terms,current;self.output=[];self.stack=[];self.seen=set()
     def handle_starttag(self,tag,attrs):
         self.output.append(self.get_starttag_text())
-        if tag not in {'img','br','hr','input','meta','link','source','wbr'}:self.stack.append(tag)
+        attributes=dict(attrs)
+        editable='contenteditable' in attributes and attributes['contenteditable']!='false'
+        excluded=tag in self.blocked or editable or attributes.get('role') in self.interactive_roles
+        if tag not in {'img','br','hr','input','meta','link','source','wbr'}:self.stack.append((tag,excluded))
     def handle_startendtag(self,tag,attrs):self.output.append(self.get_starttag_text())
     def handle_endtag(self,tag):
         self.output.append('</'+tag+'>')
-        if tag in self.stack:
-            while self.stack.pop()!=tag:pass
+        for index in range(len(self.stack)-1,-1,-1):
+            if self.stack[index][0]==tag:
+                del self.stack[index:];break
     def handle_entityref(self,name):self.output.append('&'+name+';')
     def handle_charref(self,name):self.output.append('&#'+name+';')
     def handle_comment(self,data):self.output.append('<!--'+data+'-->')
     def handle_data(self,text):
-        if any(tag in self.blocked for tag in self.stack) or self.terms.pattern is None:self.output.append(text);return
+        if any(excluded for _,excluded in self.stack) or self.terms.pattern is None:self.output.append(text);return
         def link(match):
             term=self.terms.by_alias.get(match[0].casefold())
             if term is None:return match[0]

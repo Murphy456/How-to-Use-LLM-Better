@@ -3,9 +3,54 @@
   "name": "AI协同",
   "base_path": "/How-to-Use-LLM-Better/",
   "courses": [
+    "courses/ai-foundations/course.json",
     "courses/ai-collaboration-basics/course.json"
   ],
   "compatibility": "docs/migrations/series-baseline.json",
   "legacy_course_slug": "ai-collaboration-basics",
-  "featured_course": "ai-collaboration-basics"
+  "featured_course": "ai-collaboration-basics",
+  "foundation_course": "ai-foundations",
+  "glossary": "shared/glossary.json",
+  "concept_guide": "shared/concepts/guide.md",
+  "redirects": [
+    {
+      "from": "learn/start.html",
+      "to": "courses/ai-foundations/index.html",
+      "source": "courses/ai-collaboration-basics/lessons/G00_按需导学.md",
+      "anchors": {
+        "开始与输入": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html",
+        "复制上传与资料": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html",
+        "保存与重新打开": "courses/ai-foundations/lessons/files-and-checks/index.html",
+        "私人信息": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html#哪些资料可以交出去",
+        "先知道这次要交什么": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html#先给一份够用的任务说明",
+        "模型和你打开的产品要一起看": "courses/ai-foundations/lessons/models-and-tools/index.html#你打开的界面不等于模型本身",
+        "资料怎样交结果怎样查": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html#资料交进去以后先确认看到了什么",
+        "碰到陌生词查到够用就继续": "glossary/guide/index.html",
+        "保存html代码文件": "help/index.html#保存html代码文件"
+      }
+    },
+    {
+      "from": "slides/start.html",
+      "to": "courses/ai-foundations/slides/how-ai-works/index.html"
+    },
+    {
+      "from": "courses/ai-collaboration-basics/lessons/start/index.html",
+      "to": "courses/ai-foundations/index.html",
+      "anchors": {
+        "开始与输入": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html",
+        "复制上传与资料": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html",
+        "保存与重新打开": "courses/ai-foundations/lessons/files-and-checks/index.html",
+        "私人信息": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html#哪些资料可以交出去",
+        "先知道这次要交什么": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html#先给一份够用的任务说明",
+        "模型和你打开的产品要一起看": "courses/ai-foundations/lessons/models-and-tools/index.html#你打开的界面不等于模型本身",
+        "资料怎样交结果怎样查": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html#资料交进去以后先确认看到了什么",
+        "碰到陌生词查到够用就继续": "glossary/guide/index.html",
+        "保存html代码文件": "help/index.html#保存html代码文件"
+      }
+    },
+    {
+      "from": "courses/ai-collaboration-basics/slides/start/index.html",
+      "to": "courses/ai-foundations/slides/how-ai-works/index.html"
+    }
+  ]
 }

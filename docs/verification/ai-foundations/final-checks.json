@@ -1,0 +1,37 @@
+{
+  "checked_on": "2026-12-09",
+  "checks": [
+    {
+      "command": "node --check site/series.js",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "python -m py_compile scripts/build_series.py scripts/terminology.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/build_series.py",
+      "exit_code": 0,
+      "stdout": "{\"courses\": 2, \"chapters\": 18, \"pages\": 368}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python scripts/check_series.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"courses\": 2,\n  \"chapters\": 18,\n  \"html_pages\": 390,\n  \"links_checked\": 6080,\n  \"anchors_checked\": 759,\n  \"legacy_anchors_checked\": 359,\n  \"unchanged_binary_files\": 67,\n  \"errors\": [],\n  \"scope\": \"站点、资源与迁移检查；不代替真人学习效果验证\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m unittest discover -s tests",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 16.197s\n\nOK\n"
+    }
+  ],
+  "scope": "本地构建与实质回归，浏览器行为另行记录",
+  "note": "包含复核后新增的完整term目标、交互子树及迁移片段回归。"
+}

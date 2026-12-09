@@ -1,6 +1,7 @@
 """Build a registered series from explicit sources; no network or model calls."""
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+from html.parser import HTMLParser
 import html
 import hashlib
 import json
@@ -13,6 +14,15 @@ from terminology import Terminology
 
 ROOT=Path(__file__).resolve().parents[1]
 H=html.escape
+
+def html_ids(markup):
+    class IDs(HTMLParser):
+        def __init__(self):super().__init__();self.ids=set()
+        def handle_starttag(self,tag,attrs):
+            value=dict(attrs).get('id')
+            if value:self.ids.add(value)
+    parser=IDs();parser.feed(markup)
+    return parser.ids
 
 def old_heading(text):
     clean=visible_names(text).strip()
@@ -149,6 +159,7 @@ def validate_output_routes(root,series,courses):
         for target in [redirect['to']]+list(redirect.get('anchors',{}).values()):
             if target.split('#')[0] not in destinations or not target.split('#')[0].endswith('.html'):
                 raise ValueError('迁移目标未发布：'+target)
+            if target.split('#')[0] in seen|legacy:raise ValueError('迁移目标必须直接指向当前内容：'+target)
     if legacy:
         owner=legacy_owner(series,courses)
         known={unit['slug'] for unit in owner['modules']}
@@ -221,6 +232,32 @@ class Renderer:
         text=re.sub(r'\[([^\]]*)\]\(([^\n)]+)\)',lambda m:'['+m[1]+']('+self.resolve(m[2],source,output)+')',text)
         result=render(text)
         return self.glossary.annotate(result,output) if self.glossary else result
+    def validate_redirect_fragments(self):
+        sources={};decks=set();cache={}
+        for course in self.courses:
+            for unit in course['modules']:
+                for deck in (False,True):
+                    route=lesson_route(course,unit,deck);sources[route]=inside(self.root,unit['source'])
+                    if deck:decks.add(route)
+            for resource in course['resources_data']:sources[resource['route']]=inside(self.root,resource['source'])
+        if self.series.get('concept_guide'):sources['glossary/guide/index.html']=inside(self.root,self.series['concept_guide'])
+        for redirect in self.series.get('redirects',[]):
+            for target in [redirect['to']]+list(redirect.get('anchors',{}).values()):
+                route,_,fragment=target.partition('#')
+                if not fragment:continue
+                if route not in cache:
+                    ids={'main'}
+                    if route in sources:
+                        source=sources[route];markup=self.markdown(source,route) if source.suffix=='.md' else source.read_text(encoding='utf-8')
+                        if route in decks:
+                            ids.update('slide-'+str(i+1) for i,_ in enumerate([p for p in re.split(r'(?=<h2\b)',markup) if p.strip()]))
+                            ids.update(('previous','next','counter'))
+                        elif '/lessons/' in route:markup=re.sub(r'^<h1[^>]*>.*?</h1>','',markup,count=1,flags=re.S)
+                        ids.update(html_ids(markup))
+                    elif route=='glossary/index.html' and self.glossary:ids.update(html_ids(self.glossary.index_html()))
+                    elif any(route==f"courses/{course['slug']}/index.html" for course in self.courses):ids.add('curriculum')
+                    cache[route]=ids
+                if unquote(fragment) not in cache[route]:raise ValueError('迁移目标锚点不存在：'+target)
     def layout(self,title,body,route,course=None,unit=None,deck=False):
         url=lambda r:H(relative(r,route),quote=True)
         sidebar='';toc=''
@@ -330,7 +367,7 @@ class Renderer:
     def redirect(self,old,target,items=None,anchor_map=None):
         items=items or [];anchor_map=anchor_map or {}
         dest=inside(self.out,target.split('#')[0]).read_text()
-        ids=set(re.findall(r'\bid="([^"]+)"',dest))
+        ids=html_ids(dest)
         def link(target):
             path,separator,fragment=target.partition('#')
             return relative(path,old)+(('#'+fragment) if separator else '')
@@ -420,6 +457,7 @@ def build(root=ROOT,output=None):
     if out==root or root.is_relative_to(out) or (out.is_relative_to(root) and out!=root/'dist'):raise ValueError('输出必须为仓库dist或仓库外独立目录')
     series,courses=load_series(root)
     renderer=Renderer(root,out,series,courses)
+    renderer.validate_redirect_fragments()
     if out.exists() and any(out.iterdir()) and not (out/'build-manifest.json').is_file():
         raise ValueError('非空输出目录缺少构建标记，请使用独立输出目录')
     if out.exists():shutil.rmtree(out)

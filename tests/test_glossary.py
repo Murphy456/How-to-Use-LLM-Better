@@ -41,5 +41,29 @@ class SharedTerminology(unittest.TestCase):
         self.assertIn('id="旧标题"',alias)
         self.assertIn('courses/course/lessons/one/index.html#新起点',alias)
         self.assertIn('location.replace',alias)
+    def test_invalid_term_identifier_preserves_the_previous_complete_build(self):
+        out=self.root/'dist'
+        for invalid in ['missing_id','Missing','missing "link title"']:
+            with self.subTest(target=invalid):
+                (self.root/'course/one.md').write_text('# 第一章\n\n有效正文。\n')
+                build(self.root,out);previous=(out/'index.html').read_bytes()
+                (self.root/'course/one.md').write_text('# 第一章\n\n[不应丢失旧构建](term:'+invalid+')\n')
+                with self.assertRaises(ValueError):build(self.root,out)
+                self.assertTrue((out/'index.html').is_file(),'无效术语引用不得清空上次可用构建')
+                self.assertEqual((out/'index.html').read_bytes(),previous)
+    def test_inline_explanations_leave_form_and_editable_content_untouched(self):
+        (self.root/'course/one.md').write_text('# 第一章\n\n<select><option>上下文</option></select>\n\n<div contenteditable="true"><p>上下文</p></div>\n\n普通正文：上下文。\n')
+        out=self.root/'dist';build(self.root,out)
+        lesson=(out/'courses/course/lessons/one/index.html').read_text()
+        self.assertIn('<option>上下文</option>',lesson)
+        self.assertIn('<div contenteditable="true"><p>上下文</p></div>',lesson)
+        self.assertIn('普通正文：<a class="term-ref"',lesson)
+    def test_missing_redirect_fragment_is_rejected_before_cleaning_output(self):
+        out=self.root/'dist';build(self.root,out);previous=(out/'index.html').read_bytes()
+        path=self.root/'series.json';series=json.loads(path.read_text())
+        series['redirects']=[{'from':'retired.html','to':'courses/course/lessons/one/index.html#does-not-exist'}]
+        path.write_text(json.dumps(series))
+        with self.assertRaisesRegex(ValueError,'迁移目标锚点不存在'):build(self.root,out)
+        self.assertEqual((out/'index.html').read_bytes(),previous)
 
 if __name__=='__main__':unittest.main()

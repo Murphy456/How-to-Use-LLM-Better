@@ -53,8 +53,8 @@ if(slides.length){
       for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.termCategory===category));
       status.textContent=shown?`显示 ${shown} / ${entries.length} 个词条`:'没有找到匹配词条，可以换个名称或清空查找。';
     }
-    function revealFragment(){
-      let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+    function revealFragment(fragment=location.hash){
+      let id;try{id=decodeURIComponent(fragment.slice(1));}catch{return;}
       const target=document.getElementById(id);
       if(target&&(target.hidden||target.closest('.term-entry')?.hidden||target.closest('.term-group')?.hidden)){
         query.value='';category='';apply();target.scrollIntoView();
@@ -63,7 +63,12 @@ if(slides.length){
     query.addEventListener('input',apply);
     for(const button of buttons)button.addEventListener('click',()=>{category=button.dataset.termCategory;apply();});
     document.getElementById('clear-terms').addEventListener('click',()=>{query.value='';category='';apply();query.focus();});
-    window.addEventListener('hashchange',revealFragment);
+    window.addEventListener('hashchange',()=>revealFragment());
+    document.addEventListener('click',event=>{
+      if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      const anchor=event.target.closest('a[href^="#"]');
+      if(anchor)revealFragment(anchor.getAttribute('href'));
+    });
     controls.hidden=false;revealFragment();
   }
 }
@@ -84,7 +89,8 @@ if(slides.length){
       const width=Math.min(340,window.innerWidth-24);popup.style.width=width+'px';
       const left=Math.max(12,Math.min(rect.left,window.innerWidth-width-12));
       const height=popup.getBoundingClientRect().height;
-      const top=rect.bottom+height+12<=window.innerHeight?rect.bottom+6:Math.max(12,rect.top-height-6);
+      const preferred=rect.bottom+height+12<=window.innerHeight?rect.bottom+6:rect.top-height-6;
+      const top=Math.max(12,Math.min(preferred,window.innerHeight-height-12));
       popup.style.left=left+'px';popup.style.top=top+'px';
     }
     function close(restore=false,remember=false){
