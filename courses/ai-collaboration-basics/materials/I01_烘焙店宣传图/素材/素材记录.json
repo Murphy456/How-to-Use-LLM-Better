@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "origin": "本次工作会话内置图像工具，实际模型名未披露",
+  "original_size": [
+    1254,
+    1254
+  ],
+  "assets": [
+    {
+      "name": "候选A_暖色含杯",
+      "original_png_sha256": "def834a86e2259a21909e4370366b9d07964f888daaf8f28e5f6bb9ab7e69fc3",
+      "packaged_jpeg_sha256": "7bdb7a68198ac71e6dc619c1b06416f79ab7df509d9fa33edb9a11772b52ecf6",
+      "packaged_bytes": 575109,
+      "conversion": "PNG转存JPEG，不裁切、不改尺寸；图像生成与局部移除由内置图像工具完成"
+    },
+    {
+      "name": "候选B_冷色俯拍",
+      "original_png_sha256": "231e128be88be0904c416abf8ad463f684d3678e1011c67ae572f2517283bbb8",
+      "packaged_jpeg_sha256": "7d48c435ab4f3dcd381f2f06a632df84c8f154693da41d2b190fc1012b0de069",
+      "packaged_bytes": 498756,
+      "conversion": "PNG转存JPEG，不裁切、不改尺寸；图像生成与局部移除由内置图像工具完成"
+    },
+    {
+      "name": "选定素材_移除杯子",
+      "original_png_sha256": "6e511177b6dc0a9b2eaf7109745aa735228364b4ca4096f39bf3346b04294691",
+      "packaged_jpeg_sha256": "9c726034ec5b014e61d5fc098fdd094124025fb013369d8bf21acd299a4671c1",
+      "packaged_bytes": 518072,
+      "conversion": "PNG转存JPEG，不裁切、不改尺寸；图像生成与局部移除由内置图像工具完成"
+    }
+  ]
+}

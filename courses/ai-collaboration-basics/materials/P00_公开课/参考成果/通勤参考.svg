@@ -1,0 +1,12 @@
+<svg id="poster" xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img" aria-label="帆布袋宣传产品海报">
+<rect width="1080" height="1440" fill="#f5f0e3"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,sans-serif" fill="#173f35">
+<text x="88" y="91" font-size="25" letter-spacing="5">青禾 · 自制产品示意</text><path d="M88 121H992" stroke="#173f35" stroke-width="2"/>
+<text id="s-title1" x="82" y="252" font-size="90" font-weight="800" letter-spacing="-2">把日常</text>
+<text id="s-title2" x="82" y="367" font-size="90" font-weight="800" letter-spacing="-2">装进这一袋</text>
+<text id="s-subtitle" x="88" y="441" font-size="32">给日常通勤的你</text>
+<g transform="translate(300 480)"><path d="M110 120V55C110 -35 310 -35 310 55V120" fill="none" stroke="#b9a788" stroke-width="32"/><path d="M30 110H390L420 400Q420 435 385 435H35Q0 435 0 400Z" fill="#e0d1b7" stroke="#b9a788" stroke-width="5"/><path d="M65 135L50 395M355 135L370 395" stroke="#c8b89b" stroke-width="3"/><text x="210" y="290" text-anchor="middle" font-size="48" fill="#466651">青禾</text><text x="210" y="339" text-anchor="middle" font-size="23" fill="#6d7667">教学示意绘图</text></g><text id="s-rule" x="88" y="982" font-size="32" font-weight="600">浅米色 · 38×34厘米</text>
+<rect id="info" x="76" y="1016" width="928" height="254" rx="20" fill="#1e5648"/>
+<g id="facts" fill="#fff9e8"><text id="s-date" x="116" y="1080" font-size="37">青禾帆布袋</text><text id="s-time" x="116" y="1162" font-size="58" font-weight="750">39元</text><text id="s-place" x="116" y="1224" font-size="33">购买入口（教学占位）</text></g>
+<text id="s-entry" x="88" y="1340" font-size="29">教学示意产品，不用于真实购买</text><text x="88" y="1402" font-size="19" fill="#63766b">产品、品牌与价格为教学设定，不提供真实购买入口</text>
+</g></svg>

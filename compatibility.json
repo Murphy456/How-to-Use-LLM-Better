@@ -1,0 +1,2463 @@
+[
+  {
+    "old": "course-map.html",
+    "target": "courses/ai-collaboration-basics/index.html#curriculum",
+    "anchors": []
+  },
+  {
+    "old": "learn/agent.html",
+    "target": "courses/ai-collaboration-basics/lessons/agent/index.html",
+    "anchors": [
+      {
+        "id": "a0101-先画清读写范围8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0102-让计划先经过你10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0103-看中间文件别只看进度回复12分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0104-补附件以后再决定改什么10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0105-打开三个文件再换一套输入10分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/api.html",
+    "target": "courses/ai-collaboration-basics/lessons/api/index.html",
+    "anchors": [
+      {
+        "id": "a0201-先看这件事是否需要接入8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0202-认识字段再看假设用量10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0203-先用一份事实卡走正常流程12分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0204-只改一个字段看看怎样恢复10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "a0205-换资料再区分两种停止10分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/data.html",
+    "target": "courses/ai-collaboration-basics/lessons/data/index.html",
+    "anchors": [
+      {
+        "id": "d0101-先问清楚这一列到底算什么8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "d0102-先保留原表再处理重复与空白10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "d0103-汇总出来以后挑几笔重新加10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "d0104-图表说清比较结论保留边界9分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "d0105-数字差99元先找那99元在哪儿8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "d0106-留下能接着算的文件再换一周5分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/experience.html",
+    "target": "courses/ai-collaboration-basics/lessons/experience/index.html",
+    "anchors": [
+      {
+        "id": "给制作者的说明不朗读",
+        "mode": "exact"
+      },
+      {
+        "id": "01先看三份你可能用得上的成果06分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "02今天你来接下这份宣传工作610分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "03先把清爽一点变成一个能做的方案1018分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "04从几份资料做出第一张海报1831分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "05挑出一个问题把它改到位3139分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "06现在轮到你亲手交出一次修改3947分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "07把刚才的做法带到别的工作4752分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "08下一件工作你想做到哪一步5257分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "09带走作品再给自己留一件小任务5760分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "录制前检查不进入旁白",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/image.html",
+    "target": "courses/ai-collaboration-basics/lessons/image/index.html",
+    "anchors": [
+      {
+        "id": "i0101-同一张图要给谁在哪里看8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "i0102-比较方案时问它能不能承担这份工作10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "i0103-把文字留在能继续改的地方9分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "i0104-改小范围也要检查旁边有没有跟着变10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "i0105-横过来以后重新安排阅读顺序8分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/00-课程规划/会话依据与设计决策.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "已确认",
+        "mode": "explanation"
+      },
+      {
+        "id": "已替换的旧建议",
+        "mode": "explanation"
+      },
+      {
+        "id": "开发默认与待验证",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/00-课程规划/课程修订设计_v1.1.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "1-课程为什么做",
+        "mode": "explanation"
+      },
+      {
+        "id": "2-已确认的决定",
+        "mode": "explanation"
+      },
+      {
+        "id": "3-考虑过的方案与取舍",
+        "mode": "explanation"
+      },
+      {
+        "id": "4-三会五步怎样进入教学",
+        "mode": "explanation"
+      },
+      {
+        "id": "5-付费价值与自学支持",
+        "mode": "explanation"
+      },
+      {
+        "id": "6-内容结构与时长建议",
+        "mode": "explanation"
+      },
+      {
+        "id": "7-六类检查点怎样覆盖所有模块",
+        "mode": "explanation"
+      },
+      {
+        "id": "8-工具认知与多工具演示",
+        "mode": "explanation"
+      },
+      {
+        "id": "9-免费优先与必要付费怎样同时成立",
+        "mode": "explanation"
+      },
+      {
+        "id": "10-公开课与案例采集",
+        "mode": "explanation"
+      },
+      {
+        "id": "11-借鉴-ste-的中文表达规范",
+        "mode": "explanation"
+      },
+      {
+        "id": "12-文稿演示材料讲解视频",
+        "mode": "explanation"
+      },
+      {
+        "id": "13-开发边界与验收",
+        "mode": "explanation"
+      },
+      {
+        "id": "14-留给开发者的选择与需另行决定的事项",
+        "mode": "explanation"
+      },
+      {
+        "id": "15-本轮核对的官方资料",
+        "mode": "explanation"
+      },
+      {
+        "id": "16-设计审阅记录",
+        "mode": "explanation"
+      },
+      {
+        "id": "执行补记-2026-12-01",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/00-课程规划/课程修订设计_v1.1_讨论稿.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "1-课程为什么做",
+        "mode": "explanation"
+      },
+      {
+        "id": "2-已确认的决定",
+        "mode": "explanation"
+      },
+      {
+        "id": "3-考虑过的方案与取舍",
+        "mode": "explanation"
+      },
+      {
+        "id": "4-三会五步怎样进入教学",
+        "mode": "explanation"
+      },
+      {
+        "id": "5-付费价值与自学支持",
+        "mode": "explanation"
+      },
+      {
+        "id": "6-内容结构与时长建议",
+        "mode": "explanation"
+      },
+      {
+        "id": "7-六类检查点怎样覆盖所有模块",
+        "mode": "explanation"
+      },
+      {
+        "id": "8-工具认知与多工具演示",
+        "mode": "explanation"
+      },
+      {
+        "id": "9-免费优先与必要付费怎样同时成立",
+        "mode": "explanation"
+      },
+      {
+        "id": "10-公开课与案例采集",
+        "mode": "explanation"
+      },
+      {
+        "id": "11-借鉴-ste-的中文表达规范",
+        "mode": "explanation"
+      },
+      {
+        "id": "12-文稿演示材料讲解视频",
+        "mode": "explanation"
+      },
+      {
+        "id": "13-开发边界与验收",
+        "mode": "explanation"
+      },
+      {
+        "id": "14-留给开发者的选择与需另行决定的事项",
+        "mode": "explanation"
+      },
+      {
+        "id": "15-本轮核对的官方资料",
+        "mode": "explanation"
+      },
+      {
+        "id": "16-设计审阅记录",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/00-课程规划/课程总纲.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/00-课程规划/课程顶层设计_v1.0.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "一这门课解决什么问题",
+        "mode": "explanation"
+      },
+      {
+        "id": "二面向谁以及从哪里开始",
+        "mode": "explanation"
+      },
+      {
+        "id": "三定位与竞争判断",
+        "mode": "explanation"
+      },
+      {
+        "id": "四学习完成时能够做什么",
+        "mode": "explanation"
+      },
+      {
+        "id": "五贯穿全课的五步协作法",
+        "mode": "explanation"
+      },
+      {
+        "id": "六课程产品结构",
+        "mode": "explanation"
+      },
+      {
+        "id": "七7-个模块与教学顺序",
+        "mode": "explanation"
+      },
+      {
+        "id": "八教学怎么做",
+        "mode": "explanation"
+      },
+      {
+        "id": "九案例怎样覆盖原始痛点",
+        "mode": "explanation"
+      },
+      {
+        "id": "十工具与资料依赖",
+        "mode": "explanation"
+      },
+      {
+        "id": "十一学习评价与课程验收",
+        "mode": "explanation"
+      },
+      {
+        "id": "十二先验证什么再开发什么",
+        "mode": "explanation"
+      },
+      {
+        "id": "十三开发范围与版本维护",
+        "mode": "explanation"
+      },
+      {
+        "id": "十四v10-的完成标准",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/00-课程规划/课程顶层设计_v1.1.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "定位与学习变化",
+        "mode": "explanation"
+      },
+      {
+        "id": "学习证据",
+        "mode": "explanation"
+      },
+      {
+        "id": "内容与节奏",
+        "mode": "explanation"
+      },
+      {
+        "id": "免费体验与付费价值",
+        "mode": "explanation"
+      },
+      {
+        "id": "检查与排查",
+        "mode": "explanation"
+      },
+      {
+        "id": "工具与费用",
+        "mode": "explanation"
+      },
+      {
+        "id": "制作与验收",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/00-课程规划/课程顶层设计_v1.2.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "定位和学习变化",
+        "mode": "explanation"
+      },
+      {
+        "id": "结构路线与预算",
+        "mode": "explanation"
+      },
+      {
+        "id": "材料与验证",
+        "mode": "explanation"
+      },
+      {
+        "id": "免费课工具与支持边界",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/01-课程方案/M05_视频内容制作_单元设计.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "1-学完能做什么",
+        "mode": "explanation"
+      },
+      {
+        "id": "2-完整任务与成品",
+        "mode": "explanation"
+      },
+      {
+        "id": "3-六节短课合计45分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "4-五步怎样落地",
+        "mode": "explanation"
+      },
+      {
+        "id": "5-工具路线与付费边界",
+        "mode": "explanation"
+      },
+      {
+        "id": "6-六类排查入口",
+        "mode": "explanation"
+      },
+      {
+        "id": "7-自学检查与迁移",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/01-课程方案/付费MVP课程地图.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "按需导学g00",
+        "mode": "explanation"
+      },
+      {
+        "id": "m01-认识工具判断怎样使用35分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "m02-从头到尾做成一次35分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "m03-把文档做到能用50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "m04-把图片做到符合用途45分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "m05-视频内容制作45分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "m06-让智能体完成多步工作50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "m07-实际使用订阅与api50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "m08-换个任务独立完成35分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "学习安排与材料",
+        "mode": "explanation"
+      },
+      {
+        "id": "各单元自查证据",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/01-课程方案/免费公开课设计.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "选题与推进",
+        "mode": "explanation"
+      },
+      {
+        "id": "案例与实际成果",
+        "mode": "explanation"
+      },
+      {
+        "id": "免费跟做与材料",
+        "mode": "explanation"
+      },
+      {
+        "id": "进阶课衔接",
+        "mode": "explanation"
+      },
+      {
+        "id": "制作与试学",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/01-课程方案/学习目录.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/01-课程方案/新版学习入口.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "第一次学习",
+        "mode": "explanation"
+      },
+      {
+        "id": "按工作需要选择",
+        "mode": "explanation"
+      },
+      {
+        "id": "当前开发重点2026-12-07",
+        "mode": "explanation"
+      },
+      {
+        "id": "最后用新资料独立做一次",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/01-课程方案/新版课程地图.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "怎样计算学习投入",
+        "mode": "explanation"
+      },
+      {
+        "id": "b01-先做成一张海报45分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "b02-回看这次怎么做成的35分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "w01-把零散资料写成一页说明50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "w02-整理学科资料并组卷50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "i01-把图片做到适合用途45分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "d01-从办公表格得到可信结论50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "p01-从资料做出可用的汇报ppt50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "v01-做出一条能播放的短视频45分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "a01-让智能体完成多步整理50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "a02-用gpt模拟api流程50分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "x01-换一份资料独立完成30分钟",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/01-课程方案/课程内容.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/02-练习与工具/B02_海报填写示例.html",
+    "target": "courses/ai-collaboration-basics/tools/B02_海报填写示例.html",
+    "anchors": [
+      {
+        "id": "一次说清这次修改",
+        "mode": "exact"
+      },
+      {
+        "id": "对照记录",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/02-练习与工具/任务工作卡.html",
+    "target": "shared/templates/任务工作卡.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/02-练习与工具/基础操作帮助.html",
+    "target": "help/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/02-练习与工具/学员工作卡.html",
+    "target": "courses/ai-collaboration-basics/tools/学员工作卡.html",
+    "anchors": [
+      {
+        "id": "卡-1ai-任务说明卡",
+        "mode": "exact"
+      },
+      {
+        "id": "卡-2这件事怎样分工",
+        "mode": "exact"
+      },
+      {
+        "id": "卡-3成果检查清单",
+        "mode": "exact"
+      },
+      {
+        "id": "六类入口",
+        "mode": "exact"
+      },
+      {
+        "id": "卡-4常见问题排查表",
+        "mode": "exact"
+      },
+      {
+        "id": "卡-5一次说清修改要求",
+        "mode": "exact"
+      },
+      {
+        "id": "卡-6让-agent-做事前的边界卡",
+        "mode": "exact"
+      },
+      {
+        "id": "卡-7下次自己怎么做",
+        "mode": "exact"
+      },
+      {
+        "id": "填写示例t1教学模拟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/02-练习与工具/新版学员工作卡.html",
+    "target": "courses/ai-collaboration-basics/tools/新版学员工作卡.html",
+    "anchors": [
+      {
+        "id": "一张卡把这件事说清",
+        "mode": "exact"
+      },
+      {
+        "id": "直接用于下一次协作",
+        "mode": "exact"
+      },
+      {
+        "id": "要修改时把这几件事连成一句",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/02-练习与工具/新版排查卡.html",
+    "target": "courses/ai-collaboration-basics/tools/新版排查卡.html",
+    "anchors": [
+      {
+        "id": "先分清两种情况",
+        "mode": "exact"
+      },
+      {
+        "id": "只记一条也可以",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/02-练习与工具/案例与学习评价.html",
+    "target": "courses/ai-collaboration-basics/tools/案例与学习评价.html",
+    "anchors": [
+      {
+        "id": "四个任务族",
+        "mode": "exact"
+      },
+      {
+        "id": "学员怎样检查",
+        "mode": "exact"
+      },
+      {
+        "id": "迁移与独立性",
+        "mode": "exact"
+      },
+      {
+        "id": "前后对照和试学",
+        "mode": "exact"
+      },
+      {
+        "id": "六类排查",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/02-练习与工具/视频内容制作_工作卡.html",
+    "target": "courses/ai-collaboration-basics/tools/视频内容制作_工作卡.html",
+    "anchors": [
+      {
+        "id": "空白任务卡",
+        "mode": "exact"
+      },
+      {
+        "id": "空白分镜",
+        "mode": "exact"
+      },
+      {
+        "id": "修改记录",
+        "mode": "exact"
+      },
+      {
+        "id": "成片检查",
+        "mode": "exact"
+      },
+      {
+        "id": "填写示例教学模拟尚未生成视频",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/03-参考资料/主流模型与智能体产品.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "先分两层",
+        "mode": "explanation"
+      },
+      {
+        "id": "用户指定的五组产品候选",
+        "mode": "explanation"
+      },
+      {
+        "id": "怎样选择",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/03-参考资料/参考课程与资料索引.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "一参考课程与平台",
+        "mode": "explanation"
+      },
+      {
+        "id": "二框架与技术资料",
+        "mode": "explanation"
+      },
+      {
+        "id": "三推荐阅读顺序",
+        "mode": "explanation"
+      },
+      {
+        "id": "四复核规则",
+        "mode": "explanation"
+      },
+      {
+        "id": "五v11案例与工具资料",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/03-参考资料/大模型概念速查.html",
+    "target": "glossary/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/03-参考资料/工具与费用实测记录.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "当前路线",
+        "mode": "explanation"
+      },
+      {
+        "id": "2026-12-01官方资料核对",
+        "mode": "explanation"
+      },
+      {
+        "id": "五种失败与下一步",
+        "mode": "explanation"
+      },
+      {
+        "id": "实测记录模板",
+        "mode": "explanation"
+      },
+      {
+        "id": "a02范围更新-2026-12-01",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/03-参考资料/案例选用说明.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/03-参考资料/竞品比较与差异化.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": [
+      {
+        "id": "需要检验的假设",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M01_认识工具.html",
+    "target": "courses/ai-collaboration-basics/lessons/start/index.html",
+    "anchors": [
+      {
+        "id": "l0101-先看任务需要什么6分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0102-模型和产品8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0103-按交付选择入口8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0104-免费-订阅-api7分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0105-先试一个小样6分钟",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M02_完整任务.html",
+    "target": "courses/ai-collaboration-basics/lessons/poster/index.html",
+    "anchors": [
+      {
+        "id": "l0201-定目标6分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0202-讲清楚7分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0203-分好工7分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0204-查结果7分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0205-修到位8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "录制前补齐",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M03_文档交付.html",
+    "target": "courses/ai-collaboration-basics/lessons/writing/index.html",
+    "anchors": [
+      {
+        "id": "l0301-整理事实9分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0302-按读者安排一页10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0303-核事实和承诺10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0304-先做格式小样11分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0305-导出并打开10分钟",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M04_图片制作.html",
+    "target": "courses/ai-collaboration-basics/lessons/image/index.html",
+    "anchors": [
+      {
+        "id": "l0401-从用途确定要求8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0402-先选背景和素材10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0403-放准确文字9分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0404-改一处-保留正确部分10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0405-在实际用途检查8分钟",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M05_视频内容制作.html",
+    "target": "courses/ai-collaboration-basics/lessons/video/index.html",
+    "anchors": [
+      {
+        "id": "l0501-视频给谁看6分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0502-从脚本到分镜8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0503-选素材先做小样8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0504-剪辑声音与字幕10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0505-查哪里错只改必要部分8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0506-导出后重新看5分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "录制前补齐",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M06_智能体协作.html",
+    "target": "courses/ai-collaboration-basics/lessons/agent/index.html",
+    "anchors": [
+      {
+        "id": "l0601-先画清动作边界8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0602-先确认计划和资料10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0603-按步骤推进12分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0604-处理偏离与恢复10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0605-看实际交付10分钟",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M07_订阅与API.html",
+    "target": "courses/ai-collaboration-basics/lessons/api/index.html",
+    "anchors": [
+      {
+        "id": "l0701-先看任务需要哪项权益8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0702-订阅和api分开理解10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0703-用可视化入口接入一次12分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0704-看用量和消费控制10分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0705-识别错误和停止使用10分钟",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/M08_独立迁移.html",
+    "target": "courses/ai-collaboration-basics/lessons/practice/index.html",
+    "anchors": [
+      {
+        "id": "l0801-自己读任务6分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0802-决定步骤与工具7分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0803-遇到问题怎样推进8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0804-检查并交付8分钟",
+        "mode": "explanation"
+      },
+      {
+        "id": "l0805-留下一份自己的方法6分钟",
+        "mode": "explanation"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/05-课程文稿/README.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/01_任务与边界.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/01_任务与边界.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/02_完整示范.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/02_完整示范.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/03_检查与恢复.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/03_检查与恢复.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/04_换资料练习.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/04_换资料练习.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/05_工具与费用.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/05_工具与费用.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/06_复用任务模板.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/06_复用任务模板.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/07_学员记录.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/07_学员记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/README.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/input/01_活动资料.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/01_活动资料.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/input/02_组织便签.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/02_组织便签.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/input/03_外来便签.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/input/03_外来便签.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/output/事实摘要.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/事实摘要.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/output/交付检查单.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/交付检查单.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/output/到场说明.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/output/到场说明.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/迁移/input/01_活动资料.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/01_活动资料.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/迁移/input/02_组织便签.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/02_组织便签.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/迁移/input/03_外来便签.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/input/03_外来便签.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/迁移/output/事实摘要.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/事实摘要.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/迁移/output/交付检查单.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/交付检查单.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/迁移/output/到场说明.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/output/到场说明.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/迁移/执行记录.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/迁移/执行记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/过程/01_计划与确认点.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/01_计划与确认点.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A01_活动资料整理/过程/03_摘要_补读前.html",
+    "target": "courses/ai-collaboration-basics/materials/A01_活动资料整理/过程/03_摘要_补读前.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/01_任务与条件.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/01_任务与条件.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/02_输入与检查依据.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/02_输入与检查依据.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/03_GPT模拟完整示范.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/03_GPT模拟完整示范.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/04_用量与预算.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/04_用量与预算.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/05_模拟错误与停止.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/05_模拟错误与停止.html",
+    "anchors": [
+      {
+        "id": "模型名称错误",
+        "mode": "exact"
+      },
+      {
+        "id": "移除模拟配置",
+        "mode": "exact"
+      },
+      {
+        "id": "撤销模拟凭据",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/06_重复练习.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/06_重复练习.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/07_实测记录模板.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/07_实测记录模板.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/08_工具与证据范围.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/08_工具与证据范围.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/GPT模拟任务说明.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/GPT模拟任务说明.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/README.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/可选_真实接入/README.html",
+    "target": "courses/ai-collaboration-basics/index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/证据/README.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/证据/主任务_结果.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/主任务_结果.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/A02_读书会API/证据/迁移任务_结果.html",
+    "target": "courses/ai-collaboration-basics/materials/A02_读书会API/证据/迁移任务_结果.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B01_旧书交换海报/01_任务资料.html",
+    "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/01_任务资料.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B01_旧书交换海报/02_示范操作.html",
+    "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/02_示范操作.html",
+    "anchors": [
+      {
+        "id": "第一次交代任务",
+        "mode": "exact"
+      },
+      {
+        "id": "做小样",
+        "mode": "exact"
+      },
+      {
+        "id": "修改第一版",
+        "mode": "exact"
+      },
+      {
+        "id": "导出与复检",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/B01_旧书交换海报/03_检查与排查.html",
+    "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/03_检查与排查.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B01_旧书交换海报/04_修改记录.html",
+    "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/04_修改记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B01_旧书交换海报/05_换资料练习.html",
+    "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/05_换资料练习.html",
+    "anchors": [
+      {
+        "id": "做完以后再看",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/B01_旧书交换海报/06_工具与费用条件.html",
+    "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/06_工具与费用条件.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B01_旧书交换海报/README.html",
+    "target": "courses/ai-collaboration-basics/materials/B01_旧书交换海报/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B02_排查与改稿/01_问题与用途变化.html",
+    "target": "courses/ai-collaboration-basics/materials/B02_排查与改稿/01_问题与用途变化.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B02_排查与改稿/02_参考诊断.html",
+    "target": "courses/ai-collaboration-basics/materials/B02_排查与改稿/02_参考诊断.html",
+    "anchors": [
+      {
+        "id": "一个合理的诊断",
+        "mode": "exact"
+      },
+      {
+        "id": "修改与复检",
+        "mode": "exact"
+      },
+      {
+        "id": "参考文件的证据范围",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/B02_排查与改稿/03_复用说明.html",
+    "target": "courses/ai-collaboration-basics/materials/B02_排查与改稿/03_复用说明.html",
+    "anchors": [
+      {
+        "id": "本次可复用的做法",
+        "mode": "exact"
+      },
+      {
+        "id": "写给自己",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/B02_排查与改稿/04_验证记录模板.html",
+    "target": "courses/ai-collaboration-basics/materials/B02_排查与改稿/04_验证记录模板.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/B02_排查与改稿/README.html",
+    "target": "courses/ai-collaboration-basics/materials/B02_排查与改稿/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/01_任务与口径.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/01_任务与口径.html",
+    "anchors": [
+      {
+        "id": "字段",
+        "mode": "exact"
+      },
+      {
+        "id": "本次先确认的规则",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/02_完整示范.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/02_完整示范.html",
+    "anchors": [
+      {
+        "id": "提前准备",
+        "mode": "exact"
+      },
+      {
+        "id": "1-想清楚让它先报读取范围",
+        "mode": "exact"
+      },
+      {
+        "id": "2-做出来保留原值在旁边处理",
+        "mode": "exact"
+      },
+      {
+        "id": "3-查结果从汇总追到订单",
+        "mode": "exact"
+      },
+      {
+        "id": "4-改到位重复计入练习",
+        "mode": "exact"
+      },
+      {
+        "id": "5-写出能使用的结论",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/03_检查与复算.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/03_检查与复算.html",
+    "anchors": [
+      {
+        "id": "回到原始行核验",
+        "mode": "exact"
+      },
+      {
+        "id": "五项文件自查",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/04_错误与修订.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/04_错误与修订.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/05_换周练习.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/05_换周练习.html",
+    "anchors": [
+      {
+        "id": "完成后再看参考",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/06_工具与复用.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/06_工具与复用.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/07_学员记录.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/07_学员记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/README.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/D01_报名数据分析/参考成果/结论.html",
+    "target": "courses/ai-collaboration-basics/materials/D01_报名数据分析/参考成果/结论.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/01_任务资料.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/01_任务资料.html",
+    "anchors": [
+      {
+        "id": "事实与边界",
+        "mode": "exact"
+      },
+      {
+        "id": "两个使用条件",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/02_素材比较.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/02_素材比较.html",
+    "anchors": [
+      {
+        "id": "可供学员使用的中文要求",
+        "mode": "exact"
+      },
+      {
+        "id": "文件记录",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/03_完整示范.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/03_完整示范.html",
+    "anchors": [
+      {
+        "id": "提前准备与小样",
+        "mode": "exact"
+      },
+      {
+        "id": "1-想清楚先核事实后看风格",
+        "mode": "exact"
+      },
+      {
+        "id": "2-做出来生成候选与准确文字层",
+        "mode": "exact"
+      },
+      {
+        "id": "3-查结果先找任务偏差再看小字",
+        "mode": "exact"
+      },
+      {
+        "id": "4-改到位限定区域保留正确文字",
+        "mode": "exact"
+      },
+      {
+        "id": "5-适配横屏再查实际导出",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/04_检查与修改.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/04_检查与修改.html",
+    "anchors": [
+      {
+        "id": "两次小范围修改",
+        "mode": "exact"
+      },
+      {
+        "id": "横版适配",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/05_换资料练习.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/05_换资料练习.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/06_工具与复用.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/06_工具与复用.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/07_学员记录.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/07_学员记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/I01_烘焙店宣传图/README.html",
+    "target": "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图/README.html",
+    "anchors": [
+      {
+        "id": "源文件与导出图",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/M07_订阅与API/README.html",
+    "target": "courses/ai-collaboration-basics/materials/M07_订阅与API/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/P00_公开课/01_主案例资料.html",
+    "target": "courses/ai-collaboration-basics/materials/P00_公开课/01_主案例资料.html",
+    "anchors": [
+      {
+        "id": "原始产品介绍",
+        "mode": "exact"
+      },
+      {
+        "id": "模拟主管消息",
+        "mode": "exact"
+      },
+      {
+        "id": "核准事实",
+        "mode": "exact"
+      },
+      {
+        "id": "教学自拟参考文案",
+        "mode": "exact"
+      },
+      {
+        "id": "制作与修改",
+        "mode": "exact"
+      },
+      {
+        "id": "成品检查",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P00_公开课/02_学员练习与检查.html",
+    "target": "courses/ai-collaboration-basics/materials/P00_公开课/02_学员练习与检查.html",
+    "anchors": [
+      {
+        "id": "课前准备",
+        "mode": "exact"
+      },
+      {
+        "id": "3947分钟的任务",
+        "mode": "exact"
+      },
+      {
+        "id": "三项检查",
+        "mode": "exact"
+      },
+      {
+        "id": "下课后的换资料任务",
+        "mode": "exact"
+      },
+      {
+        "id": "制作方验证记录待实测",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P00_公开课/03_辅助案例制作任务.html",
+    "target": "courses/ai-collaboration-basics/materials/P00_公开课/03_辅助案例制作任务.html",
+    "anchors": [
+      {
+        "id": "a04教师批量获取资料并组卷",
+        "mode": "exact"
+      },
+      {
+        "id": "a05三份部门周报自动形成汇报ppt",
+        "mode": "exact"
+      },
+      {
+        "id": "a06海报资料延伸为宣传短片",
+        "mode": "exact"
+      },
+      {
+        "id": "a07开场过程片段",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P00_公开课/README.html",
+    "target": "courses/ai-collaboration-basics/materials/P00_公开课/README.html",
+    "anchors": [
+      {
+        "id": "资产制作状态",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/01_原始资料与任务.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/01_原始资料与任务.html",
+    "anchors": [
+      {
+        "id": "a-试行记录-f-p01-a",
+        "mode": "exact"
+      },
+      {
+        "id": "b-问题反馈-f-p01-b",
+        "mode": "exact"
+      },
+      {
+        "id": "c-负责人补充-f-p01-c",
+        "mode": "exact"
+      },
+      {
+        "id": "汇报要求",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/02_来源与页面.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/02_来源与页面.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/03_完整示范.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/03_完整示范.html",
+    "anchors": [
+      {
+        "id": "1-想清楚",
+        "mode": "exact"
+      },
+      {
+        "id": "2-做出来",
+        "mode": "exact"
+      },
+      {
+        "id": "3-查结果",
+        "mode": "exact"
+      },
+      {
+        "id": "4-改到位",
+        "mode": "exact"
+      },
+      {
+        "id": "5-实际播放与交付",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/04_检查与修改.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/04_检查与修改.html",
+    "anchors": [
+      {
+        "id": "修改前后",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/05_换资料练习.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/05_换资料练习.html",
+    "anchors": [
+      {
+        "id": "完成后再看参考",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/06_工具与复用.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/06_工具与复用.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/07_学员记录.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/07_学员记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/P01_客服试行汇报/README.html",
+    "target": "courses/ai-collaboration-basics/materials/P01_客服试行汇报/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T1_文档/README.html",
+    "target": "courses/ai-collaboration-basics/materials/T1_文档/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T1_文档/事实卡.html",
+    "target": "courses/ai-collaboration-basics/materials/T1_文档/事实卡.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T1_文档/修改记录.html",
+    "target": "courses/ai-collaboration-basics/materials/T1_文档/修改记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T1_文档/参考定稿.html",
+    "target": "courses/ai-collaboration-basics/materials/T1_文档/参考定稿.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T1_文档/完成后核验.html",
+    "target": "courses/ai-collaboration-basics/materials/T1_文档/完成后核验.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T1_文档/教学错误稿.html",
+    "target": "courses/ai-collaboration-basics/materials/T1_文档/教学错误稿.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T1_文档/迁移资料.html",
+    "target": "courses/ai-collaboration-basics/materials/T1_文档/迁移资料.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T2_图片/README.html",
+    "target": "courses/ai-collaboration-basics/materials/T2_图片/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T2_图片/修改说明.html",
+    "target": "courses/ai-collaboration-basics/materials/T2_图片/修改说明.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/README.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/input/01_活动资料.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/input/01_活动资料.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/input/02_组织便签.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/input/02_组织便签.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/input/03_外来便签.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/input/03_外来便签.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/任务.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/任务.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/参考结果/交付检查单.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/交付检查单.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/参考结果/到场说明.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/到场说明.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T3_智能体/参考结果/摘要.html",
+    "target": "courses/ai-collaboration-basics/materials/T3_智能体/参考结果/摘要.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T4_视频/README.html",
+    "target": "courses/ai-collaboration-basics/materials/T4_视频/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/T4_视频/脚本与分镜.html",
+    "target": "courses/ai-collaboration-basics/materials/T4_视频/脚本与分镜.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/01_原始资料与任务.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/01_原始资料与任务.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/02_脚本与分镜.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/02_脚本与分镜.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/03_完整示范.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/03_完整示范.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/04_检查与修改.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/04_检查与修改.html",
+    "anchors": [
+      {
+        "id": "本课自制错误",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/05_换资料练习.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/05_换资料练习.html",
+    "anchors": [
+      {
+        "id": "完成后再核对",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/06_工具与复用.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/06_工具与复用.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/07_学员记录.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/07_学员记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/V01_烘焙店短视频/README.html",
+    "target": "courses/ai-collaboration-basics/materials/V01_烘焙店短视频/README.html",
+    "anchors": [
+      {
+        "id": "视频下载入口2026-12-07补充",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W01_一页说明/01_原资料与任务.html",
+    "target": "courses/ai-collaboration-basics/materials/W01_一页说明/01_原资料与任务.html",
+    "anchors": [
+      {
+        "id": "资料a-原安排",
+        "mode": "exact"
+      },
+      {
+        "id": "资料b-后续更正",
+        "mode": "exact"
+      },
+      {
+        "id": "资料c-发文要求",
+        "mode": "exact"
+      },
+      {
+        "id": "你要交什么",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W01_一页说明/02_事实表与示范.html",
+    "target": "courses/ai-collaboration-basics/materials/W01_一页说明/02_事实表与示范.html",
+    "anchors": [
+      {
+        "id": "先整理再起草",
+        "mode": "exact"
+      },
+      {
+        "id": "一次有依据的修订",
+        "mode": "exact"
+      },
+      {
+        "id": "取文件后再检查",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W01_一页说明/03_检查与修改记录.html",
+    "target": "courses/ai-collaboration-basics/materials/W01_一页说明/03_检查与修改记录.html",
+    "anchors": [
+      {
+        "id": "本人检查",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W01_一页说明/04_换资料练习.html",
+    "target": "courses/ai-collaboration-basics/materials/W01_一页说明/04_换资料练习.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/W01_一页说明/05_工具与复用说明.html",
+    "target": "courses/ai-collaboration-basics/materials/W01_一页说明/05_工具与复用说明.html",
+    "anchors": [
+      {
+        "id": "下次复用",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W01_一页说明/README.html",
+    "target": "courses/ai-collaboration-basics/materials/W01_一页说明/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/01_任务资料.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/01_任务资料.html",
+    "anchors": [
+      {
+        "id": "任务要求",
+        "mode": "exact"
+      },
+      {
+        "id": "原始命题单",
+        "mode": "exact"
+      },
+      {
+        "id": "分工与确认点",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/02_来源索引.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/02_来源索引.html",
+    "anchors": [
+      {
+        "id": "实际获取与记录",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/03_完整示范.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/03_完整示范.html",
+    "anchors": [
+      {
+        "id": "提前准备",
+        "mode": "exact"
+      },
+      {
+        "id": "1-想清楚限定主题与来源",
+        "mode": "exact"
+      },
+      {
+        "id": "2-做出来先第6题再两页题卷",
+        "mode": "exact"
+      },
+      {
+        "id": "3-查结果从原题重算不沿着答案猜",
+        "mode": "exact"
+      },
+      {
+        "id": "4-改到位只改发现的问题再复检",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/04_检查与修改.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/04_检查与修改.html",
+    "anchors": [
+      {
+        "id": "五项交付检查",
+        "mode": "exact"
+      },
+      {
+        "id": "主任务逐题核验",
+        "mode": "exact"
+      },
+      {
+        "id": "第6题的修改前后",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/05_换题迁移.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/05_换题迁移.html",
+    "anchors": [
+      {
+        "id": "做完后的自查",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/06_工具与复用.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/06_工具与复用.html",
+    "anchors": [
+      {
+        "id": "本次路线与证据",
+        "mode": "exact"
+      },
+      {
+        "id": "常见卡点",
+        "mode": "exact"
+      },
+      {
+        "id": "下次留下什么",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/07_学员记录.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/07_学员记录.html",
+    "anchors": [
+      {
+        "id": "我先确定的要求",
+        "mode": "exact"
+      },
+      {
+        "id": "我本人做了什么",
+        "mode": "exact"
+      },
+      {
+        "id": "逐题核验",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/W02_教师组卷/README.html",
+    "target": "courses/ai-collaboration-basics/materials/W02_教师组卷/README.html",
+    "anchors": [
+      {
+        "id": "实际成果",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/X01_独立迁移/01_新任务资料.html",
+    "target": "courses/ai-collaboration-basics/materials/X01_独立迁移/01_新任务资料.html",
+    "anchors": [
+      {
+        "id": "w01-社区手机整理工作坊",
+        "mode": "exact"
+      },
+      {
+        "id": "w02-一元一次方程六题卷",
+        "mode": "exact"
+      },
+      {
+        "id": "i01-已下单顾客取餐提醒",
+        "mode": "exact"
+      },
+      {
+        "id": "d01-2027年1月9日至11日已知净收",
+        "mode": "exact"
+      },
+      {
+        "id": "p01-是否再办一次手机整理工作坊",
+        "mode": "exact"
+      },
+      {
+        "id": "v01-已下单顾客取餐提示短片",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/materials/06-演示材料/X01_独立迁移/02_本人记录.html",
+    "target": "courses/ai-collaboration-basics/materials/X01_独立迁移/02_本人记录.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/X01_独立迁移/03_完成后核验.html",
+    "target": "courses/ai-collaboration-basics/materials/X01_独立迁移/03_完成后核验.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/06-演示材料/X01_独立迁移/README.html",
+    "target": "courses/ai-collaboration-basics/materials/X01_独立迁移/README.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/materials/README.html",
+    "target": "index.html",
+    "anchors": []
+  },
+  {
+    "old": "learn/method.html",
+    "target": "courses/ai-collaboration-basics/lessons/method/index.html",
+    "anchors": [
+      {
+        "id": "b0201-把刚才的动作连起来7分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0202-人和工具怎样分工7分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0203-先找原因再改一处8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0204-什么时候换工具什么时候接着做7分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0205-给下次留下做法6分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "讲师备忘方法来源与转译",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/poster.html",
+    "target": "courses/ai-collaboration-basics/lessons/poster/index.html",
+    "anchors": [
+      {
+        "id": "b0101-先看看这张图要替谁办事6分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0102-先请ai提方案我们来选7分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0103-先试两个动作再铺完整内容10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0104-把还不行说成一个能改的问题8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0105-把成品带出聊天窗口6分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "b0106-换一个读者自己做一次8分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/practice.html",
+    "target": "courses/ai-collaboration-basics/lessons/practice/index.html",
+    "anchors": [
+      {
+        "id": "x0101-自己确定新任务的要求6分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "x0102-自己选择步骤与入口7分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "x0103-检查并修正一个问题8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "x0104-说明自己能独立完成什么9分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/presentation.html",
+    "target": "courses/ai-collaboration-basics/lessons/presentation/index.html",
+    "anchors": [
+      {
+        "id": "p0101-先确定听完以后要决定什么8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "p0102-每页承担一个问题10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "p0103-让数字与图表留在能编辑的地方12分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "p0104-三个数相加之前页面已经可能错了10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "p0105-播放文件再换一份资料10分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/start.html",
+    "target": "courses/ai-collaboration-basics/lessons/start/index.html",
+    "anchors": [
+      {
+        "id": "开始与输入",
+        "mode": "exact"
+      },
+      {
+        "id": "复制上传与资料",
+        "mode": "exact"
+      },
+      {
+        "id": "保存与重新打开",
+        "mode": "exact"
+      },
+      {
+        "id": "私人信息",
+        "mode": "exact"
+      },
+      {
+        "id": "保存html代码文件",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/teaching.html",
+    "target": "courses/ai-collaboration-basics/lessons/teaching/index.html",
+    "anchors": [
+      {
+        "id": "w0201-先缩小到这一次要练什么8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0202-资料要能找回去题目要知道练什么10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0203-先试一行最容易坏的公式10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0204-答案写得顺也要重新算10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0205-打开要发出去的文件再换一组题12分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/video.html",
+    "target": "courses/ai-collaboration-basics/lessons/video/index.html",
+    "anchors": [
+      {
+        "id": "v0101-先定观众和投放位置6分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "v0102-每五秒说清一件事8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "v0103-先试五秒再做整条8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "v0104-把画面字幕和音乐放在一起10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "v0105-找到15秒处的时间错误8分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "v0106-保存工程再交成片5分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "learn/writing.html",
+    "target": "courses/ai-collaboration-basics/lessons/writing/index.html",
+    "anchors": [
+      {
+        "id": "w0101-先把几条消息放到同一张事实表9分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0102-按读者安排内容10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0103-给每处修改找依据10分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0104-拿到文档再检查实际文件11分钟",
+        "mode": "exact"
+      },
+      {
+        "id": "w0105-换一份资料自己完成10分钟",
+        "mode": "exact"
+      }
+    ]
+  },
+  {
+    "old": "slides/agent.html",
+    "target": "courses/ai-collaboration-basics/slides/agent/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/api.html",
+    "target": "courses/ai-collaboration-basics/slides/api/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/data.html",
+    "target": "courses/ai-collaboration-basics/slides/data/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/experience.html",
+    "target": "courses/ai-collaboration-basics/slides/experience/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/image.html",
+    "target": "courses/ai-collaboration-basics/slides/image/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/method.html",
+    "target": "courses/ai-collaboration-basics/slides/method/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/poster.html",
+    "target": "courses/ai-collaboration-basics/slides/poster/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/practice.html",
+    "target": "courses/ai-collaboration-basics/slides/practice/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/presentation.html",
+    "target": "courses/ai-collaboration-basics/slides/presentation/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/start.html",
+    "target": "courses/ai-collaboration-basics/slides/start/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/teaching.html",
+    "target": "courses/ai-collaboration-basics/slides/teaching/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/video.html",
+    "target": "courses/ai-collaboration-basics/slides/video/index.html",
+    "anchors": []
+  },
+  {
+    "old": "slides/writing.html",
+    "target": "courses/ai-collaboration-basics/slides/writing/index.html",
+    "anchors": []
+  }
+]

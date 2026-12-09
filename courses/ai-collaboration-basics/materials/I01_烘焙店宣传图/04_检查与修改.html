@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="从一张活动海报开始，练习提供资料、选择方案和检查成果。再按工作需要学习文字、图片、数据、PPT或视频，把方法带到下一件事。"><title>检查、修改与适配依据｜AI协同</title><link rel="stylesheet" href="../../../../assets/series.css"><script defer src="../../../../assets/series.js"></script></head><body class="page"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">协</span>AI协同</a><nav aria-label="主导航"><a href="../../../index.html">全部课程</a><a href="../../../../about/index.html">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置"><a href="../../../../index.html">首页</a> / <a href="../../../index.html">课程</a> / <a href="../../index.html">AI 协同快速入门实战课</a></div><div class="content-layout"><main id="main"><article class="prose"><h1 id="检查修改与适配依据">检查、修改与适配依据</h1>
+<p>记录ID：图片制作-CHECK。教学任务与事实自编；照片生成、编辑和文件导出为本次实际操作。</p>
+<table>
+<thead>
+<tr class="header">
+<th>要求</th>
+<th>参考文件检查结果</th>
+<th>检查边界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>关键事实准确</td>
+<td>店名、标题、产品、日期、13:00、门店自提、到店咨询、示意标记均与任务数据一致</td>
+<td>SVG逐字段比对，导出图逐字查看；不增加未知价格与优惠</td>
+</tr>
+<tr class="even">
+<td>两种面包可辨</td>
+<td>编辑后保留两枚肉桂卷、两枚司康，两版都可辨</td>
+<td>合成照片不是实物外观证明</td>
+</tr>
+<tr class="odd">
+<td>局部编辑符合用途</td>
+<td>杯子已移除，主要构图大致保留</td>
+<td>纹理有重绘，不宣称其他像素不变</td>
+</tr>
+<tr class="even">
+<td>比例与阅读大小合用</td>
+<td>竖版1080×1440，横版1920×1080；在桌面360宽和960宽分别查看</td>
+<td>真实群聊压缩、手机及门店屏幕仍待测</td>
+</tr>
+<tr class="odd">
+<td>源文件可继续改</td>
+<td>独立文字节点、按比例照片层；修改时间字号后经Inkscape打开导出</td>
+<td>修改为程序改SVG再渲染，编辑器界面动作由本人复测</td>
+</tr>
+</tbody>
+</table>
+<h2 id="两次小范围修改">两次小范围修改</h2>
+<table>
+<thead>
+<tr class="header">
+<th>字段</th>
+<th>照片修改</th>
+<th>字号修改</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>修改前</td>
+<td>A素材右上角有咖啡杯，原提示主动加入</td>
+<td>竖版时间字号30，按360宽显示约10像素</td>
+</tr>
+<tr class="even">
+<td>问题依据</td>
+<td>本次只宣传两种面包，杯子可能暗示饮品套餐</td>
+<td>时间是关键事实，正常阅读大小偏小</td>
+</tr>
+<tr class="odd">
+<td>修改目标</td>
+<td>移除杯子及杯影，补木桌</td>
+<td>时间字号改为52，缩览约17像素</td>
+</tr>
+<tr class="even">
+<td>不变项</td>
+<td>文字层完全不动；照片主体尽量保留，实际结果另查</td>
+<td>日期、产品、文字内容、其他位置与照片不变</td>
+</tr>
+<tr class="odd">
+<td>实际结果</td>
+<td>杯子消失，四个面包仍在，纹理存在重绘</td>
+<td>时间更清楚，字段文字与其他节点保持一致</td>
+</tr>
+<tr class="even">
+<td>再检查</td>
+<td>对照主体、盘子、布、光线与边缘</td>
+<td>重开导出图，核对13:00未变，未压住其他字</td>
+</tr>
+</tbody>
+</table>
+<p>初稿与定稿图分别保留。两次修改均有明确范围，不把生成工具遵循原提示画杯子写成模型失误。</p>
+<h2 id="横版适配">横版适配</h2>
+<p>竖版从上到下阅读，横版改为左文右图。横版不是从竖图截取一块，也不是拉宽竖图；文字重新排位，照片按比例显示。两版逐字段核对同一组事实，再检查四个面包没有被裁切到缺失。源文件照片采用等比填充，超出照片框的部分裁去，主体仍完整。</p>
+<p>若自己的导出图缺照片，先查引用文件是否随包保存；若只在某台设备错字，先查字体和实际导出版本；若内容没错但看不清，先试字号、底色和留白。定位后再决定要不要换入口或模型。</p>
+</article></main></div></div><footer><div class="container"><strong>AI协同</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="../../../index.html">全部课程</a> · <a href="../../../../help/index.html">操作帮助</a> · <a href="../../../../glossary/index.html">概念速查</a></div></footer></body></html>
