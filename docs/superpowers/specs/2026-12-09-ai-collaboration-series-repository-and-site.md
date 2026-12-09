@@ -3,7 +3,9 @@
 日期：2026-12-09（北京时间）  
 版本：1.0  
 仓库：Murphy456/How-to-Use-LLM-Better  
-状态：需求已确认，方案待实施。本文落库不代表目录迁移或网站改版已经完成。
+状态：需求已确认，已拆分11项实施任务，全部待实施。Spec及任务落库不代表目录迁移或网站改版已经完成。
+
+[实施任务索引与需求覆盖](../plans/2026-12-09-ai-collaboration-series-issues.md)
 
 ## 1. 要解决的问题
 
@@ -277,7 +279,7 @@ GitHub Pages下采用静态兼容页或发布别名。页面兼容保留fragment
 
 本Spec承接12月8日的统一整合成果，并以本轮确认替代上一轮针对当时范围的“只做单课、不扩展平台结构”限制。此前关于中文名称、统一内容、模拟属性、费用和证据真实性的决定继续有效。
 
-现有[内容深化任务#13](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/13)与[真人试学任务#12](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/12)不因本轮结构改版自动完成或关闭。新增实施任务时引用本Spec并区分结构改版与教学深化，避免重复立项；本次交付仅形成Spec，不创建或执行实施Issue。
+现有[内容深化任务#13](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/13)与[真人试学任务#12](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/12)不因本轮结构改版自动完成或关闭。本轮已创建11项实施Issue（#29—#39），均引用本Spec并区分结构改版与教学深化，避免重复立项。任务、依赖和验收覆盖见[实施任务索引](../plans/2026-12-09-ai-collaboration-series-issues.md)；创建任务不代表已开始或完成实施。
 
 ## 11. 范围外与依据
 
