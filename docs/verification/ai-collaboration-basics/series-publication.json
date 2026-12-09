@@ -7,8 +7,35 @@
   "status": "deployed_success",
   "deployment_run": "https://github.com/Murphy456/How-to-Use-LLM-Better/actions/runs/48243210106",
   "site": "https://murphy456.github.io/How-to-Use-LLM-Better/",
-  "pending": [
-    "360px/768px/1280px browser walkthrough",
-    "JavaScript-disabled browser walkthrough"
+  "pending": [],
+  "acceptance_status": "completed",
+  "acceptance_completed_on": "2026-12-09",
+  "acceptance_evidence": [
+    {
+      "check": "360px/768px/1280px display",
+      "result": "passed",
+      "evidence_type": "user_report",
+      "original_reply": "我看了下360／768／1280像素展示没啥问题"
+    },
+    {
+      "check": "JavaScript-disabled basic browsing",
+      "result": "passed",
+      "evidence_type": "user_report",
+      "original_reply": "同样可以",
+      "scope": "Reply to instructions covering course listing, introduction, reading, native directories, chapter links and resource downloads."
+    },
+    {
+      "check": "directory keyboard operation",
+      "result": "passed",
+      "evidence_type": "assistant_browser_observation",
+      "actions": [
+        "Enter collapse and expand for course and chapter directories",
+        "Tab to directory links",
+        "visible focus",
+        "Enter activates chapter anchor"
+      ],
+      "target_top_px": 100.1875,
+      "header_bottom_px": 71
+    }
   ]
 }
