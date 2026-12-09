@@ -18,13 +18,13 @@
 | [#32](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/32) | 完整迁移文档、教师组卷与数据分析路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
 | [#33](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/33) | 完整迁移图片、PPT与视频制作路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
 | [#34](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/34) | 完整迁移智能体、API模拟与独立练习路径 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
-| [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35) | 完成系列选课首页、标签筛选与课程介绍 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
-| [#36](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/36) | 完成章节导航、配套资料与手机阅读体验 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已完成 |
+| [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35) | 完成系列选课首页、标签筛选与课程介绍 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已上线，待浏览器专项验收 |
+| [#36](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/36) | 完成章节导航、配套资料与手机阅读体验 | [#30](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/30) | 已上线，待浏览器专项验收 |
 | [#37](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/37) | 保留旧收藏、章节锚点与资料直链 | [#31](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/31)、[#32](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/32)、[#33](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/33)、[#34](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/34)、[#36](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/36) | 已完成 |
 | [#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38) | 收敛仓库来源并构建完整、可重复发布的站点 | [#37](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/37) | 已完成 |
-| [#39](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/39) | 完成全站回归、发布与线上验收 | [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35)、[#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38) | 已上线，待三类视口验收 |
+| [#39](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/39) | 完成全站回归、发布与线上验收 | [#35](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/35)、[#38](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/38) | 已上线，待浏览器专项验收 |
 
-全部任务使用已有的`ready-for-agent`标签；它表示任务适合由Agent接手，不表示阻塞项已完成。盘点任务另标记`documentation`，其余标记`enhancement`。各Issue按真实证据回填验收项；#35、#36和#39的未验证项保留未勾选。
+`ready-for-agent`标签仅用于提示可接手任务，不作为验收或阻塞解除依据；任务以正文和实际状态为准。各Issue按真实证据回填验收项；#35、#36和#39的未验证项保留未勾选。
 
 ## 执行顺序与依赖
 
