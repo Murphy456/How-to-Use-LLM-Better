@@ -1,4 +1,5 @@
 """核对P01原资料、实际PPTX原生对象和PDF；实际播放单独保留待验状态。"""
+from course_checks import verify_unit
 from pathlib import Path
 import collections
 import csv
@@ -89,9 +90,7 @@ def check():
     state = json.loads((ROOT / "04-开发与验证/Issue07_验证状态.json").read_text())
     if hashlib.sha256(filename.read_bytes()).hexdigest() != state["pptx_sha256"]:
         errors.append("验证状态对应的PPTX版本不同")
-    codes = re.findall(r"^## (P01\.\d{2}) ", (ROOT / "05-课程文稿/P01_汇报PPT.md").read_text(), re.M)
-    if codes != [f"P01.{n:02}" for n in range(1, 6)]:
-        errors.append("P01课号不完整")
+    codes = verify_unit("P01", (ROOT / "05-课程文稿/P01_汇报PPT.md").read_text(), errors)
     report = {"date": "2026-12-01", "scope": "实际资料、PPTX原生对象及PDF内容；播放状态单列", "source_calculations": calculations, "slides": len(slides), "native_chart_values": values, "embedded_workbook_values": embedded_values, "native_table_slide": 3, "lesson_codes": codes, "edit_roundtrip": state["edit_roundtrip"], "playback": state["playback"], "errors": errors, "issue_acceptance_complete": not errors and state["playback"]["status"] == "passed", "limits": ["编辑重开为文件API操作，不冒充学员界面操作", "原生演示引擎转换预览不代替实际幻灯片播放", "所有业务资料与封面均为教学模拟"]}
     (ROOT / "04-开发与验证/Issue07_演示文件检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))

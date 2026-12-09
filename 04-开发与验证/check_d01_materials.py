@@ -1,4 +1,5 @@
 """用原始记录独立复算，再检查实际XLSX数值、公式、图表绑定与原始字段。"""
+from course_checks import verify_unit
 from pathlib import Path
 import argparse
 import csv
@@ -132,9 +133,7 @@ def check(native_workbook=None):
         native = {"method": "LibreOffice无界面重开并重算的独立副本", "totals": values, "passed": values == totals}
         if not native["passed"]:
             errors.append("本机表格引擎重算结果不符")
-    codes = re.findall(r"^## (D01\.\d{2}) ", (ROOT / "05-课程文稿/D01_数据分析.md").read_text(), re.M)
-    if codes != [f"D01.{i:02}" for i in range(1, 7)]:
-        errors.append("D01课号不完整")
+    codes = verify_unit("D01", (ROOT / "05-课程文稿/D01_数据分析.md").read_text(), errors)
     report = {"date": "2026-12-01", "source_recalculation": reports, "intentional_duplicate_error_net": incorrect["totals"]["net"], "saved_xlsx_totals": totals, "source_fields_preserved": not any(e.startswith("原始字段") for e in errors), "row_formula_results_match": formula_results, "native_chart": {"bindings": bindings, "values": chart_values, "series_color": series_color}, "native_engine": native, "lesson_codes": codes, "errors": errors, "limits": ["全部数据为自制模拟，不是运营实绩", "原生文件与计算引擎重算不代表学员Excel或WPS界面已验证", "视觉检查另记，真人学习效果与教学计时待验"]}
     (ROOT / "04-开发与验证/Issue06_数据与工作簿检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))

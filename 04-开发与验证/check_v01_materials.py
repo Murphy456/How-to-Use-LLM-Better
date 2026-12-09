@@ -1,4 +1,5 @@
 """检查实际视频、工程媒体、字幕时间和信号；不声称已经人工试听。"""
+from course_checks import verify_unit
 from pathlib import Path
 import hashlib
 import json
@@ -28,8 +29,7 @@ def frames(value):
 def check():
     errors = []
     script = (ROOT / "05-课程文稿/V01_短视频制作.md").read_text()
-    if re.findall(r"^## V01\.\d{2} .*?｜(\d+)分钟", script, re.M) != ["6", "8", "8", "10", "8", "5"]:
-        errors.append("课号或45分钟预算不符")
+    verify_unit("V01", script, errors)
     tree = ET.parse(CASE / "bakery.kdenlive").getroot()
     profile = tree.find("profile")
     if tuple(profile.get(k) for k in ("width", "height", "frame_rate_num", "frame_rate_den")) != ("720", "1280", "25", "1"):

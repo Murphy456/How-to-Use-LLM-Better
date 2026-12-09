@@ -1,0 +1,27 @@
+{
+  "description": "自制教学示意；非模型或账号实测",
+  "size": [
+    720,
+    1280
+  ],
+  "fps": 25,
+  "scenes": [
+    {
+      "seconds": 5,
+      "caption": "把日常，装进这一袋"
+    },
+    {
+      "seconds": 5,
+      "caption": "青禾帆布袋 · 浅米色"
+    },
+    {
+      "seconds": 5,
+      "caption": "38×34厘米 · 39元"
+    },
+    {
+      "seconds": 5,
+      "caption": "购买入口为教学占位"
+    }
+  ],
+  "music": "../V01_烘焙店短视频/素材/轻音乐.ogg"
+}

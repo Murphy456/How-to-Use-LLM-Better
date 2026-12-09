@@ -1,4 +1,5 @@
 """课程结构、可访问文件和实际媒体规格检查；不是学习效果测试。"""
+from course_checks import verify_all, modules
 from pathlib import Path
 import csv, json, re, subprocess
 from urllib.parse import unquote
@@ -17,17 +18,9 @@ for f in ROOT.rglob('*.md'):
         if not target: continue
         links+=1
         if not (f.parent/target).exists(): errors.append(f'{f.relative_to(ROOT)}: broken link {target}')
-maptext=(ROOT/'01-课程方案/付费MVP课程地图.md').read_text()
-rows=re.findall(r'^\| (L\d{2}\.\d{2}) \| (\d+) \|',maptext,re.M)
-expected=[35,35,50,45,45,50,50,35]
-actual=[sum(int(n) for code,n in rows if code.startswith(f'L{i:02}.')) for i in range(1,9)]
-if actual!=expected or len(set(code for code,_ in rows))!=41: errors.append(f'course map {actual}, lessons {len(rows)}')
-scripts={}
-for f in (ROOT/'05-课程文稿').glob('M*.md'):
-    codes=re.findall(r'^## (L\d{2}\.\d{2}) ',f.read_text(),re.M)
-    scripts[f.name]=codes
-script_codes=[code for codes in scripts.values() for code in codes]
-if sorted(script_codes)!=sorted(code for code,_ in rows): errors.append('script coverage does not match map')
+rows=verify_all(errors)
+actual=[m['planned_minutes'] for m in modules() if m['id'] not in ('G00','P00')]
+script_codes=[code for code,minutes in rows]
 with (ROOT/'03-参考资料/热点案例台账.csv').open() as f: cases=list(csv.DictReader(f))
 if len(cases)!=21 or len({x['id'] for x in cases})!=21: errors.append('case id count')
 pdf=fitz.open(ROOT/'06-演示材料/T1_文档/到场说明.pdf')

@@ -1,4 +1,5 @@
 """核对W02原式、实际DOCX原生公式、答案等价性与PDF分页。"""
+from course_checks import verify_unit
 from pathlib import Path
 import json
 import re
@@ -117,9 +118,7 @@ def check():
             errors.append("错误与修订PDF页数或标记不符")
         files.append({"name": corrected.name, "pdf_pages": len(pdf), "native_math": len(actual), "intentional_error_checked": intentional_error_checked})
     lecture = (ROOT / "05-课程文稿/W02_教师组卷.md").read_text()
-    codes = re.findall(r"^## (W02\.\d{2}) ", lecture, re.M)
-    if codes != [f"W02.{n:02}" for n in range(1, 6)]:
-        errors.append("W02课号不完整")
+    codes = verify_unit("W02", lecture, errors)
     report = {"date": "2026-12-01", "scope": "实际DOCX公式独立求解与编辑重开、PDF内容与分页", "questions": results, "files": files, "lesson_codes": codes, "errors": errors, "limits": ["符号求解用于本组自编方程，不替代教师判断实际教学适用性", "DOCX修改重开为程序操作，编辑器界面由学员自行实测", "视觉QA另记；纸张试打、网页录屏与真人教学未做"]}
     (ROOT / "04-开发与验证/Issue04_公式与文档检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))

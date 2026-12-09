@@ -1,4 +1,5 @@
 """W01实际DOCX和PDF文件验收，不代表网页端录屏或真人试学。"""
+from course_checks import verify_unit
 from pathlib import Path
 import datetime
 import json
@@ -51,9 +52,7 @@ def check():
                 errors.append(name + "修改后重新读取失败")
         files.append({"name": name, "pdf_pages": page_count, "key_text": "matched", "docx_roundtrip": "python-docx passed"})
     lecture = (ROOT / "05-课程文稿/W01_文档交付.md").read_text()
-    codes = re.findall(r"^## (W01\.\d{2}) ", lecture, re.M)
-    if codes != ["W01.01", "W01.02", "W01.03", "W01.04", "W01.05"]:
-        errors.append("W01讲稿课号不完整")
+    codes = verify_unit("W01", lecture, errors)
     if any(datetime.date(2026, 12, day).weekday() != 5 for day in (19, 26)):
         errors.append("模拟活动日期与周六不符")
     report = {"date": "2026-12-01", "scope": "实际DOCX重开修改与PDF内容规格", "files": files, "lesson_codes": codes, "errors": errors, "limits": ["DOCX修改重开为python-docx操作，不等于Word界面实测", "PDF由对应DOCX转换；视觉QA另见执行记录", "未验证其他产品账号能力、课堂录屏或新手学习效果"]}

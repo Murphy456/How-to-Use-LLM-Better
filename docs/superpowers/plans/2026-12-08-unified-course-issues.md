@@ -1,7 +1,7 @@
 # 全课程统一优化：实施任务与需求覆盖
 
 日期：2026-12-08（北京时间）  
-状态：Spec及14项实施任务已建立；全部实施任务待开始。  
+状态：全量内容实现与静态检查已完成；在线交互核验记录见本轮实施报告。
 [需求Spec](../specs/2026-12-08-unified-course-reading-and-onboarding.md) · [Spec跟踪Issue #14](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/14)
 
 ## 执行原则
@@ -14,20 +14,20 @@
 
 | Issue | 可验证交付 | 真正前置任务 | 创建时状态 |
 | --- | --- | --- | --- |
-| [#15 建立全量整合清单，打通统一目录与旧入口兼容](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15) | 全量去向、中文目录、兼容入口和课件来源定位 | 无，可立即开始 | 待实施 |
-| [#16 重写新手导学，提供概念速查与可跳过的操作帮助](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/16) | 简短导读、概念速查及可跳过的操作帮助 | [#15](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15) | 待实施 |
-| [#17 整合海报入门与方法回看，讲清完整AI协作过程](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 海报任务、连续协作、方法回看和工作卡 | [#15](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15)、[#16](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/16) | 待实施 |
-| [#18 整合普通文档课程，交付从零散资料到一页说明的完整路径](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/18) | 原资料到可编辑与可分发一页说明 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#19 优化教师组卷路径，统一来源、公式、题卷与答案](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/19) | 资料来源、公式、题卷、答案与换题练习 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#20 整合图片课程，讲清素材、版式、局部修改与尺寸选择](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/20) | 素材、版式、局部修改、尺寸与实际图片 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#21 优化数据分析路径，让处理口径、计算与结论可回查](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/21) | 原数据、处理口径、公式图表与可信结论 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#22 优化汇报PPT路径，统一听众、内容取舍与可播放成果](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/22) | 听众、资料取舍、页面表达与可编辑汇报 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#23 整合视频课程与早期分镜资料，统一脚本到成片的教学](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/23) | 早期分镜资料并入脚本、工程和有声成片教学 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#24 整合智能体课程，讲清多步整理、确认点与失败恢复](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/24) | 多份资料整理、确认点、漏读恢复及实际交付 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#25 整合API与费用课程，保持GPT模拟且说明真实接入区别](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/25) | 订阅与用量说明、GPT模拟及错误停止演练 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#26 整合独立练习与工作卡，验证换资料后的判断和交付](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/26) | 统一工作卡、职业新资料和完成后核验 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#27 优化公开体验课，衔接职业案例、完整海报体验与正式学习](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/27) | 三个职业展示、海报体验与正式学习衔接 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 待实施 |
-| [#28 收敛全部入口与课件，完成统一候选版本的全量验收](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/28) | 全课程入口、课件、生成来源与候选版本验收 | [#15](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15)、[#16](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/16)、[#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17)、[#18](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/18)、[#19](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/19)、[#20](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/20)、[#21](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/21)、[#22](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/22)、[#23](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/23)、[#24](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/24)、[#25](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/25)、[#26](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/26)、[#27](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/27) | 待实施 |
+| [#15 建立全量整合清单，打通统一目录与旧入口兼容](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15) | 全量去向、中文目录、兼容入口和课件来源定位 | 无，可立即开始 | 材料与代码验收通过 |
+| [#16 重写新手导学，提供概念速查与可跳过的操作帮助](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/16) | 简短导读、概念速查及可跳过的操作帮助 | [#15](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15) | 材料与代码验收通过 |
+| [#17 整合海报入门与方法回看，讲清完整AI协作过程](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 海报任务、连续协作、方法回看和工作卡 | [#15](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15)、[#16](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/16) | 材料与代码验收通过 |
+| [#18 整合普通文档课程，交付从零散资料到一页说明的完整路径](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/18) | 原资料到可编辑与可分发一页说明 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#19 优化教师组卷路径，统一来源、公式、题卷与答案](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/19) | 资料来源、公式、题卷、答案与换题练习 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#20 整合图片课程，讲清素材、版式、局部修改与尺寸选择](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/20) | 素材、版式、局部修改、尺寸与实际图片 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#21 优化数据分析路径，让处理口径、计算与结论可回查](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/21) | 原数据、处理口径、公式图表与可信结论 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#22 优化汇报PPT路径，统一听众、内容取舍与可播放成果](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/22) | 听众、资料取舍、页面表达与可编辑汇报 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#23 整合视频课程与早期分镜资料，统一脚本到成片的教学](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/23) | 早期分镜资料并入脚本、工程和有声成片教学 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#24 整合智能体课程，讲清多步整理、确认点与失败恢复](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/24) | 多份资料整理、确认点、漏读恢复及实际交付 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#25 整合API与费用课程，保持GPT模拟且说明真实接入区别](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/25) | 订阅与用量说明、GPT模拟及错误停止演练 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#26 整合独立练习与工作卡，验证换资料后的判断和交付](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/26) | 统一工作卡、职业新资料和完成后核验 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#27 优化公开体验课，衔接职业案例、完整海报体验与正式学习](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/27) | 三个职业展示、海报体验与正式学习衔接 | [#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17) | 材料与代码验收通过 |
+| [#28 收敛全部入口与课件，完成统一候选版本的全量验收](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/28) | 全课程入口、课件、生成来源与候选版本验收 | [#15](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15)、[#16](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/16)、[#17](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/17)、[#18](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/18)、[#19](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/19)、[#20](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/20)、[#21](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/21)、[#22](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/22)、[#23](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/23)、[#24](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/24)、[#25](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/25)、[#26](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/26)、[#27](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/27) | 在线核验中 |
 
 所有实施任务已设置ready-for-agent；该标签表示可以由助手实施，不表示阻塞任务已经可开始。先读取Blocked by并只执行前置已完成的任务。
 
@@ -100,3 +100,7 @@
 当前默认分支未检出既往记录提及的完整“71节HTML课件”。[#15](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/15)负责定位与分配补齐归属，各路径处理所需课件，[#28](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/28)负责全量收敛。缺失资料不是跳过课件优化的理由，也不能写成已确认存在或已迁移。
 
 所有复核基于课程内容、实际文件和明确的证据范围。API保持GPT模拟，单次操作不补计时；真人学习效果尚未验证。本任务索引仅记录计划与真实Issue，不把规划交付表述成改稿完成。
+
+## 本轮交付与复核
+
+[实施与复核记录](../../../04-开发与验证/2026-12-09_统一课程实施与复核.md)记录实际改动、两轴审查修复和验证边界。360余项基线资源已逐项映射；旧课号只保留在维护数据、路径和锚点。真人试学继续后移。

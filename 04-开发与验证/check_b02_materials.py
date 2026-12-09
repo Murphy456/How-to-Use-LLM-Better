@@ -1,4 +1,5 @@
 """B02素材的验收检查；不执行浏览器或替代真人试学。"""
+from course_checks import verify_unit
 from pathlib import Path
 import json
 import re
@@ -12,9 +13,7 @@ CASE = ROOT / "06-演示材料/B02_排查与改稿"
 def check():
     errors = []
     lecture = (ROOT / "05-课程文稿/B02_方法回看.md").read_text()
-    codes = re.findall(r"^## (B02\.\d{2}) ", lecture, re.M)
-    if codes != ["B02.01", "B02.02", "B02.03", "B02.04", "B02.05"]:
-        errors.append("B02讲稿课节不完整")
+    codes = verify_unit("B02", lecture, errors)
     before = ET.fromstring((ROOT / "06-演示材料/B01_旧书交换海报/参考成果/参考定稿.svg").read_text())
     after = ET.fromstring((CASE / "调整后.svg").read_text())
     original_time = before.find(".//*[@id='s-time']")

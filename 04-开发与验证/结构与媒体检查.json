@@ -1,19 +1,22 @@
 {
   "date": "2026-12-01",
-  "local_links_checked": 400,
-  "lessons": 41,
+  "local_links_checked": 593,
+  "lessons": 57,
   "module_minutes": [
+    45,
     35,
-    35,
+    50,
     50,
     45,
+    50,
+    50,
     45,
     50,
     50,
-    35
+    30
   ],
-  "total_minutes": 345,
-  "script_lesson_coverage": 41,
+  "total_minutes": 500,
+  "script_lesson_coverage": 57,
   "case_records": 21,
   "pdf_pages": 1,
   "png_size": [

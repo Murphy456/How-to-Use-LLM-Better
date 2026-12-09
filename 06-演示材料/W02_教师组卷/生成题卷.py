@@ -59,7 +59,7 @@ def new_document(title):
     doc.styles["Heading 1"].paragraph_format.space_before = Pt(9)
     doc.styles["Heading 1"].paragraph_format.space_after = Pt(5)
     footer = section.footer.paragraphs[0]
-    footer.add_run("W02 教学自编题 · 参考资料与核验记录见任务包")
+    footer.add_run("教师组卷 · 教学自编题 · 参考资料与核验记录见任务包")
     for run in footer.runs:
         run.font.size = Pt(8)
     doc.core_properties.title = title

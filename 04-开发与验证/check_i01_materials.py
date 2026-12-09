@@ -1,4 +1,5 @@
 """检查I01实际SVG、照片引用、导出尺寸及一次局部修改复现。"""
+from course_checks import verify_unit
 from pathlib import Path
 import hashlib
 import json
@@ -86,9 +87,7 @@ def check():
             errors.append("局部修改重开渲染未复现参考定稿或改变了文字")
     lecture = (ROOT / "05-课程文稿/I01_图片制作.md").read_text()
     import re
-    codes = re.findall(r"^## (I01\.\d{2}) ", lecture, re.M)
-    if codes != [f"I01.{n:02}" for n in range(1, 6)]:
-        errors.append("I01课号不完整")
+    codes = verify_unit("I01", (ROOT / "05-课程文稿/I01_图片制作.md").read_text(), errors)
     report = {"date": "2026-12-01", "scope": "实际SVG/JPG、素材与局部源文件修改复现", "files": files, "local_edit": {"copy_preserved": text_preserved, "render_matches_final": same, "method": "程序修改SVG、保存重读、Inkscape打开渲染"}, "reading_sizes": {"portrait": [360, 480], "landscape": [960, 540]}, "lesson_codes": codes, "errors": errors, "limits": ["杯子移除与纹理变化通过人工查看照片判定，非像素不变证明", "桌面阅读大小视觉QA另记，不代表真实手机平台或门店屏幕", "学员编辑器GUI与账号套餐未实测"]}
     (ROOT / "04-开发与验证/Issue05_图片检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))

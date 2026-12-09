@@ -1,4 +1,5 @@
 """核对实际生成的模拟文件、状态边界和假设算术，不执行外部API。"""
+from course_checks import verify_unit, modules
 from pathlib import Path
 from decimal import Decimal
 import json
@@ -73,9 +74,9 @@ def check():
     if re.search(r'\bfetch\s*\(|node:https?\b|XMLHttpRequest|\bWebSocket\b', script):
         errors.append('固定样例回放脚本含网络入口')
     lecture = (ROOT / '05-课程文稿/A02_API接入.md').read_text()
-    minutes = [int(n) for n in re.findall(r'^## A02\.\d{2} .*?｜(\d+)分钟', lecture, re.M)]
-    if minutes != [8, 10, 12, 10, 10]:
-        errors.append('A02课号或50分钟预算不符')
+    verify_unit("A02", lecture, errors)
+    unit = next(m for m in modules() if m["id"] == "A02")
+    minutes = [s["minutes"] for s in unit["sections"]]
     report = {
         'date': '2026-12-01',
         'scope': 'GPT编写正文＋本地固定样例回放；仅模拟验收',

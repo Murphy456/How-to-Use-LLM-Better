@@ -1,4 +1,5 @@
 """检查新版目录与参考素材；不执行浏览器，不验证真人学习效果。"""
+from course_checks import verify_all, modules
 from pathlib import Path
 from urllib.parse import unquote
 import datetime
@@ -27,23 +28,10 @@ def check():
                 local_links += 1
                 if not (source.parent / target).exists():
                     errors.append(f"{source.relative_to(ROOT)}: broken link {target}")
-    course = (ROOT / "01-课程方案/新版课程地图.md").read_text(encoding="utf-8")
-    lessons = re.findall(r"^\| ([BWDIPVAX]\d{2}\.\d{2}) \| (\d+) \|", course, re.M)
-    totals = {}
-    for code, minutes in lessons:
-        totals[code.split(".")[0]] = totals.get(code.split(".")[0], 0) + int(minutes)
-    if len(lessons) != 57 or len({code for code, _ in lessons}) != 57:
-        errors.append("新版课节数量或课号唯一性不符")
-    planned = {code: int(minutes) for code, minutes in re.findall(r"^\| ([BWDIPVAX]\d{2}) [^|]+ \| (\d+) \|", course, re.M)}
-    if planned != totals:
-        errors.append("单元预算与逐节合计不符")
-    common = sum(totals.get(code, 0) for code in ("B01", "B02", "X01"))
-    core = common + sum(totals.get(code, 0) for code in ("W01", "I01", "D01", "P01", "V01"))
-    if common != 110 or core != 350 or sum(totals.values()) != 500:
-        errors.append("学习路线的预算口径不符")
-    script = (ROOT / "05-课程文稿/B01_海报入门.md").read_text(encoding="utf-8")
-    if re.findall(r"^## (B01\.\d{2}) ", script, re.M) != [code for code, _ in lessons if code.startswith("B01.")]:
-        errors.append("B01讲稿课节与地图不符")
+    lessons = verify_all(errors)
+    totals = {m['id']: m['planned_minutes'] for m in modules() if m['id'] not in ('G00', 'P00')}
+    common = sum(totals.get(code, 0) for code in ('B01', 'B02', 'X01'))
+    core = common + sum(totals.get(code, 0) for code in ('W01', 'I01', 'D01', 'P01', 'V01'))
     html = (CASE / "海报工作台.html").read_text(encoding="utf-8")
     data = json.loads(re.search(r'<script id="task-data" type="application/json">([\s\S]*?)</script>', html)[1])["cases"]
     if datetime.date(2026, 12, 12).weekday() != 5:
