@@ -1,4 +1,6 @@
 """用原始记录独立复算，再检查实际XLSX数值、公式、图表绑定与原始字段。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_unit
 from pathlib import Path
 import argparse
@@ -10,6 +12,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 CASE = ROOT / "courses/ai-collaboration-basics/materials/D01_报名数据分析"
 S = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 C = "http://schemas.openxmlformats.org/drawingml/2006/chart"
@@ -134,8 +138,8 @@ def check(native_workbook=None):
         if not native["passed"]:
             errors.append("本机表格引擎重算结果不符")
     codes = verify_unit("D01", (ROOT / "courses/ai-collaboration-basics/lessons/D01_数据分析.md").read_text(), errors)
-    report = {"date": "2026-12-01", "source_recalculation": reports, "intentional_duplicate_error_net": incorrect["totals"]["net"], "saved_xlsx_totals": totals, "source_fields_preserved": not any(e.startswith("原始字段") for e in errors), "row_formula_results_match": formula_results, "native_chart": {"bindings": bindings, "values": chart_values, "series_color": series_color}, "native_engine": native, "lesson_codes": codes, "errors": errors, "limits": ["全部数据为自制模拟，不是运营实绩", "原生文件与计算引擎重算不代表学员Excel或WPS界面已验证", "视觉检查另记，真人学习效果与教学计时待验"]}
-    (ROOT / "docs/verification/ai-collaboration-basics/Issue06_数据与工作簿检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    report = {"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),"date": "2026-12-01", "source_recalculation": reports, "intentional_duplicate_error_net": incorrect["totals"]["net"], "saved_xlsx_totals": totals, "source_fields_preserved": not any(e.startswith("原始字段") for e in errors), "row_formula_results_match": formula_results, "native_chart": {"bindings": bindings, "values": chart_values, "series_color": series_color}, "native_engine": native, "lesson_codes": codes, "errors": errors, "limits": ["全部数据为自制模拟，不是运营实绩", "原生文件与计算引擎重算不代表学员Excel或WPS界面已验证", "视觉检查另记，真人学习效果与教学计时待验"]}
+    (REPORT_DIR / 'Issue06_数据与工作簿检查.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return bool(errors)
 

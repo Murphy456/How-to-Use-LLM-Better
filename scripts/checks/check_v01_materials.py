@@ -1,4 +1,6 @@
 """检查实际视频、工程媒体、字幕时间和信号；不声称已经人工试听。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_unit
 from pathlib import Path
 import hashlib
@@ -11,6 +13,8 @@ import numpy as np
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 CASE = ROOT / "courses/ai-collaboration-basics/materials/V01_烘焙店短视频"
 EXPECTED = ["南风烘焙，冬日上新", "肉桂卷与原味司康", "12月5日至12月13日", "每日13:00后出炉", "门店自提", "详情请到店咨询"]
 
@@ -87,8 +91,8 @@ def check():
             image.load()
             if image.size != (720,1280): errors.append(f"{name}尺寸错误")
     state = json.loads((ROOT / "docs/verification/ai-collaboration-basics/Issue08_验证状态.json").read_text())
-    report = {"date":"2026-12-08", "errors":errors, "media":media, "editable_scenes":len(entries), "independent_music_track":True, "caption_count":len(dialogues), "spoken_narration":"none by design", "human_listening":state["human_listening"], "issue_acceptance_complete":not errors and state["human_listening"]["status"] == "passed"}
-    (ROOT / "docs/verification/ai-collaboration-basics/Issue08_视频与工程检查.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+    report = {"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),"date":"2026-12-08", "errors":errors, "media":media, "editable_scenes":len(entries), "independent_music_track":True, "caption_count":len(dialogues), "spoken_narration":"none by design", "human_listening":state["human_listening"], "issue_acceptance_complete":not errors and state["human_listening"]["status"] == "passed"}
+    (REPORT_DIR / 'Issue08_视频与工程检查.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     return report
 
 

@@ -12,7 +12,7 @@ import subprocess
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGET = ROOT / '06-演示材料/P00_公开课'
+TARGET = ROOT / 'courses/ai-collaboration-basics/materials/P00_公开课'
 
 
 def validate_timeline(timeline):
@@ -33,7 +33,7 @@ def build():
     validate_timeline(timeline)
     target = TARGET / '参考成果'
     target.mkdir(exist_ok=True)
-    template = (ROOT / '06-演示材料/B01_旧书交换海报/海报工作台.html').read_text()
+    template = (ROOT / 'courses/ai-collaboration-basics/materials/B01_旧书交换海报/海报工作台.html').read_text()
     template = template.replace('旧书交换', '帆布袋宣传').replace('活动海报', '产品海报')
     template = template.replace('教学用虚构活动。', '产品为教学示意绘图，不代表真实商品。')
     template = template.replace('松果社区 · 周末帆布袋宣传', '青禾 · 自制产品示意')

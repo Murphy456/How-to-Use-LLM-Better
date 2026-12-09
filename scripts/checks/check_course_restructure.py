@@ -1,4 +1,6 @@
 """检查新版目录与参考素材；不执行浏览器，不验证真人学习效果。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_all, modules
 from pathlib import Path
 from urllib.parse import unquote
@@ -11,6 +13,8 @@ import xml.etree.ElementTree as ET
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 CASE = ROOT / "courses/ai-collaboration-basics/materials/B01_旧书交换海报"
 
 
@@ -18,7 +22,7 @@ def check():
     errors = []
     local_links = 0
     for source in ROOT.rglob("*.md"):
-        if ".git" in source.parts:
+        if ".git" in source.parts or "dist" in source.parts:
             continue
         for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", source.read_text(encoding="utf-8")):
             if re.match(r"^[a-zA-Z][a-zA-Z\d+.-]*:", target) or target.startswith("#"):
@@ -65,7 +69,7 @@ def check():
     result = subprocess.run(["node", "--check"], input=javascript, capture_output=True, text=True)
     if result.returncode:
         errors.append("JavaScript语法：" + result.stderr)
-    report = {
+    report = {"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),
         "date": "2026-12-01",
         "scope": "课程结构、源图与静态参考成果；不含浏览器交互",
         "lessons": len(lessons),
@@ -85,7 +89,7 @@ def check():
         "operation_timing_required": False,
         "decision_date": "2026-12-07",
     }
-    target = ROOT / "docs/verification/ai-collaboration-basics/Issue01_结构与参考素材检查.json"
+    target = REPORT_DIR / 'Issue01_结构与参考素材检查.json'
     target.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return bool(errors)

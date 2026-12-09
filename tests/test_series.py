@@ -35,6 +35,56 @@ class SeriesBuild(unittest.TestCase):
         build(self.root,out);first={p.relative_to(out):p.read_bytes() for p in out.rglob('*') if p.is_file()}
         build(self.root,out);second={p.relative_to(out):p.read_bytes() for p in out.rglob('*') if p.is_file()}
         self.assertEqual(first,second);self.assertEqual(source.read_bytes(),before)
+    def test_courses_can_share_one_public_help_source(self):
+        shared=self.root/'shared';shared.mkdir();(shared/'help.md').write_text('# 操作帮助\n\n按需查阅。')
+        for slug in ('first','second'):
+            path=self.root/'courses'/slug/'resources.json'
+            path.write_text(json.dumps({'resources':[{'source':'shared/help.md','route':'help/index.html','index':True}]}))
+        out=self.root/'dist';build(self.root,out)
+        self.assertIn('按需查阅',(out/'help/index.html').read_text())
+        self.assertIn('help/index.html',(out/'courses/second/materials/index.html').read_text())
+    def test_legacy_owner_does_not_change_when_courses_are_reordered(self):
+        path=self.root/'series.json';data=json.loads(path.read_text())
+        data.update({'courses':['courses/second/course.json','courses/first/course.json'],'compatibility':'legacy.json','legacy_course_slug':'first'})
+        path.write_text(json.dumps(data))
+        (self.root/'legacy.json').write_text(json.dumps({'entries':[],'old_generated':['learn/task.html','slides/task.html'],'legacy_anchors':{}}))
+        out=self.root/'dist';build(self.root,out)
+        entries=json.loads((out/'compatibility.json').read_text())
+        self.assertEqual(next(x['target'] for x in entries if x['old']=='learn/task.html'),'courses/first/lessons/task/index.html')
+    def test_conflicting_resource_route_preserves_previous_build(self):
+        out=self.root/'dist';build(self.root,out);before=(out/'index.html').read_bytes()
+        path=self.root/'courses/first/resources.json'
+        path.write_text(json.dumps({'resources':[{'source':'courses/first/lesson.md','route':'index.html'}]}))
+        with self.assertRaises(ValueError):build(self.root,out)
+        self.assertEqual((out/'index.html').read_bytes(),before)
+    def test_required_task_cannot_silently_disappear(self):
+        out=self.root/'dist';build(self.root,out);before=(out/'index.html').read_bytes()
+        path=self.root/'courses/first/catalog.json';data=json.loads(path.read_text())
+        data['modules'][0]['task']='courses/first/missing-task.md';path.write_text(json.dumps(data))
+        with self.assertRaises(ValueError):build(self.root,out)
+        self.assertEqual((out/'index.html').read_bytes(),before)
+    def test_compatibility_changes_require_regeneration(self):
+        from check_series import check
+        path=self.root/'series.json';data=json.loads(path.read_text())
+        data.update({'compatibility':'legacy.json','legacy_course_slug':'first'});path.write_text(json.dumps(data))
+        legacy=self.root/'legacy.json';legacy.write_text(json.dumps({'entries':[],'old_generated':[],'legacy_anchors':{}}))
+        out=self.root/'dist';build(self.root,out)
+        changed=json.loads(legacy.read_text());changed['description']='updated mapping';legacy.write_text(json.dumps(changed))
+        self.assertTrue(any('来源修改后尚未重建' in error for error in check(self.root,out)['errors']))
+    def test_each_course_uses_its_own_learning_path_and_entry(self):
+        path=self.root/'courses/second/course.json';data=json.loads(path.read_text())
+        data.update({'learning_path':'先比较两种数据口径，再交付自己的分析。','start_unit':'task','format':['图文']})
+        path.write_text(json.dumps(data));out=self.root/'dist';build(self.root,out)
+        intro=(out/'courses/second/index.html').read_text()
+        self.assertIn('先比较两种数据口径',intro)
+        self.assertNotIn('先做一项共同基础任务',intro)
+        self.assertNotIn('先看简短导读',intro)
+    def test_changed_catalog_requires_regeneration(self):
+        from check_series import check
+        out=self.root/'dist';build(self.root,out)
+        path=self.root/'courses/first/catalog.json';data=json.loads(path.read_text())
+        data['modules'][0]['stage']='阶段变更';path.write_text(json.dumps(data))
+        self.assertTrue(any('来源修改后尚未重建' in error for error in check(self.root,out)['errors']))
     def test_invalid_catalog_references_are_rejected_before_cleaning_output(self):
         out=self.root/'dist';out.mkdir();(out/'keep.txt').write_text('last good build')
         path=self.root/'courses/first/catalog.json';d=json.loads(path.read_text());d['modules'][0]['prerequisites']=['missing'];path.write_text(json.dumps(d))

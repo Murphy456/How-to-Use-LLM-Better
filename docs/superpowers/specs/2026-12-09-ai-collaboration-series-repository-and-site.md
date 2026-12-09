@@ -296,7 +296,7 @@ GitHub Pages下采用静态兼容页或发布别名。页面兼容保留fragment
 
 - [仓库基线](https://github.com/Murphy456/How-to-Use-LLM-Better/tree/b41ee3a44be145e52b4a1400c8fab5e37604bdf1)
 - [现有目录数据](https://github.com/Murphy456/How-to-Use-LLM-Better/blob/b41ee3a44be145e52b4a1400c8fab5e37604bdf1/course/catalog.json)、[构建器](https://github.com/Murphy456/How-to-Use-LLM-Better/blob/b41ee3a44be145e52b4a1400c8fab5e37604bdf1/scripts/build_course.py)、[资源整合清单](https://github.com/Murphy456/How-to-Use-LLM-Better/blob/b41ee3a44be145e52b4a1400c8fab5e37604bdf1/course/inventory.json)、[旧锚点](https://github.com/Murphy456/How-to-Use-LLM-Better/blob/b41ee3a44be145e52b4a1400c8fab5e37604bdf1/course/legacy-anchors.json)
-- [统一课程整合Spec](2026-12-08-unified-course-reading-and-onboarding.md)、[既有实施与上线记录](../../../04-开发与验证/2026-12-09_统一课程实施与复核.md)
+- [统一课程整合Spec](2026-12-08-unified-course-reading-and-onboarding.md)、[既有实施与上线记录](../../verification/ai-collaboration-basics/2026-12-09_统一课程实施与复核.md)
 - [参考首页](https://tutorial.felixsh.com/)、[全部教程](https://tutorial.felixsh.com/tutorials/)、[课程介绍示例](https://tutorial.felixsh.com/tutorials/agent-from-scratch/)、[阅读页示例](https://tutorial.felixsh.com/tutorials/agent-from-scratch/1-the-agent-loop/)。2026-12-09已读取内容并查看首页、介绍页与阅读页的实际布局；这些页面用于组织和视觉参考，本文的课程分类与交互范围以用户选择为准。
 
 本轮需求已无必须等待的产品决策。目录细节、元数据字段和构建复用方式是依据上述目标提出的实现默认；实际Pages配置、资产依赖和后续提交差异属于实施前的事实核验，不作为要求用户重复决策的理由。

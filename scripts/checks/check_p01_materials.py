@@ -1,4 +1,6 @@
 """核对P01原资料、实际PPTX原生对象和PDF；实际播放单独保留待验状态。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_unit
 from pathlib import Path
 import collections
@@ -13,6 +15,8 @@ import zipfile
 import fitz
 
 ROOT = Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 CASE = ROOT / "courses/ai-collaboration-basics/materials/P01_客服试行汇报"
 A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 C = "{http://schemas.openxmlformats.org/drawingml/2006/chart}"
@@ -91,8 +95,8 @@ def check():
     if hashlib.sha256(filename.read_bytes()).hexdigest() != state["pptx_sha256"]:
         errors.append("验证状态对应的PPTX版本不同")
     codes = verify_unit("P01", (ROOT / "courses/ai-collaboration-basics/lessons/P01_汇报PPT.md").read_text(), errors)
-    report = {"date": "2026-12-01", "scope": "实际资料、PPTX原生对象及PDF内容；播放状态单列", "source_calculations": calculations, "slides": len(slides), "native_chart_values": values, "embedded_workbook_values": embedded_values, "native_table_slide": 3, "lesson_codes": codes, "edit_roundtrip": state["edit_roundtrip"], "playback": state["playback"], "errors": errors, "issue_acceptance_complete": not errors and state["playback"]["status"] == "passed", "limits": ["编辑重开为文件API操作，不冒充学员界面操作", "原生演示引擎转换预览不代替实际幻灯片播放", "所有业务资料与封面均为教学模拟"]}
-    (ROOT / "docs/verification/ai-collaboration-basics/Issue07_演示文件检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    report = {"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),"date": "2026-12-01", "scope": "实际资料、PPTX原生对象及PDF内容；播放状态单列", "source_calculations": calculations, "slides": len(slides), "native_chart_values": values, "embedded_workbook_values": embedded_values, "native_table_slide": 3, "lesson_codes": codes, "edit_roundtrip": state["edit_roundtrip"], "playback": state["playback"], "errors": errors, "issue_acceptance_complete": not errors and state["playback"]["status"] == "passed", "limits": ["编辑重开为文件API操作，不冒充学员界面操作", "原生演示引擎转换预览不代替实际幻灯片播放", "所有业务资料与封面均为教学模拟"]}
+    (REPORT_DIR / 'Issue07_演示文件检查.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return bool(errors)
 

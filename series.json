@@ -5,5 +5,7 @@
   "courses": [
     "courses/ai-collaboration-basics/course.json"
   ],
-  "compatibility": "docs/migrations/series-baseline.json"
+  "compatibility": "docs/migrations/series-baseline.json",
+  "legacy_course_slug": "ai-collaboration-basics",
+  "featured_course": "ai-collaboration-basics"
 }

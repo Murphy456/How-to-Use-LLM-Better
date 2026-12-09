@@ -9,17 +9,17 @@ class MediaWorkflow(unittest.TestCase):
     def setUpClass(cls):
         cls.temp=tempfile.TemporaryDirectory()
         cls.root=Path(cls.temp.name)
-        (cls.root/'07-视频生产').mkdir()
-        shutil.copy(ROOT/'07-视频生产/build_materials.py',cls.root/'07-视频生产/build_materials.py')
-        cls.target=cls.root/'06-演示材料/T4_视频'
+        (cls.root/'courses/ai-collaboration-basics/production').mkdir(parents=True)
+        shutil.copy(ROOT/'courses/ai-collaboration-basics/production/build_materials.py',cls.root/'courses/ai-collaboration-basics/production/build_materials.py')
+        cls.target=cls.root/'courses/ai-collaboration-basics/materials/T4_视频'
         cls.target.mkdir(parents=True)
-        project=json.loads((ROOT/'06-演示材料/T4_视频/timeline.json').read_text())
+        project=json.loads((ROOT/'courses/ai-collaboration-basics/materials/T4_视频/timeline.json').read_text())
         project['scenes'][0]['title']='编辑重建验证'
         project['scenes'][0]['caption']='这是编辑后的字幕。'
         project['scenes'][0]['duration']=9
         project['scenes'][1]['duration']=11
         (cls.target/'timeline.json').write_text(json.dumps(project,ensure_ascii=False))
-        subprocess.run([sys.executable,str(cls.root/'07-视频生产/build_materials.py')],check=True,capture_output=True)
+        subprocess.run([sys.executable,str(cls.root/'courses/ai-collaboration-basics/production/build_materials.py')],check=True,capture_output=True)
 
     @classmethod
     def tearDownClass(cls):
@@ -30,7 +30,7 @@ class MediaWorkflow(unittest.TestCase):
         self.assertEqual(project['scenes'][0]['title'],'编辑重建验证')
         self.assertIn('这是编辑后的字幕。',(self.target/'字幕.srt').read_text())
         self.assertIn('00:00:09,000',(self.target/'字幕.srt').read_text())
-        self.assertNotEqual((self.target/'镜头01.png').read_bytes(),(ROOT/'06-演示材料/T4_视频/镜头01.png').read_bytes())
+        self.assertNotEqual((self.target/'镜头01.png').read_bytes(),(ROOT/'courses/ai-collaboration-basics/materials/T4_视频/镜头01.png').read_bytes())
 
     def test_player_advances_at_60hz_pauses_seeks_and_finishes(self):
         js=r"""

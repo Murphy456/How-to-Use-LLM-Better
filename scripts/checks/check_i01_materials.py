@@ -1,4 +1,6 @@
 """检查I01实际SVG、照片引用、导出尺寸及一次局部修改复现。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_unit
 from pathlib import Path
 import hashlib
@@ -10,6 +12,8 @@ import xml.etree.ElementTree as ET
 from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 CASE = ROOT / "courses/ai-collaboration-basics/materials/I01_烘焙店宣传图"
 SVG = "http://www.w3.org/2000/svg"
 XLINK = "http://www.w3.org/1999/xlink"
@@ -88,8 +92,8 @@ def check():
     lecture = (ROOT / "courses/ai-collaboration-basics/lessons/I01_图片制作.md").read_text()
     import re
     codes = verify_unit("I01", (ROOT / "courses/ai-collaboration-basics/lessons/I01_图片制作.md").read_text(), errors)
-    report = {"date": "2026-12-01", "scope": "实际SVG/JPG、素材与局部源文件修改复现", "files": files, "local_edit": {"copy_preserved": text_preserved, "render_matches_final": same, "method": "程序修改SVG、保存重读、Inkscape打开渲染"}, "reading_sizes": {"portrait": [360, 480], "landscape": [960, 540]}, "lesson_codes": codes, "errors": errors, "limits": ["杯子移除与纹理变化通过人工查看照片判定，非像素不变证明", "桌面阅读大小视觉QA另记，不代表真实手机平台或门店屏幕", "学员编辑器GUI与账号套餐未实测"]}
-    (ROOT / "docs/verification/ai-collaboration-basics/Issue05_图片检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    report = {"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),"date": "2026-12-01", "scope": "实际SVG/JPG、素材与局部源文件修改复现", "files": files, "local_edit": {"copy_preserved": text_preserved, "render_matches_final": same, "method": "程序修改SVG、保存重读、Inkscape打开渲染"}, "reading_sizes": {"portrait": [360, 480], "landscape": [960, 540]}, "lesson_codes": codes, "errors": errors, "limits": ["杯子移除与纹理变化通过人工查看照片判定，非像素不变证明", "桌面阅读大小视觉QA另记，不代表真实手机平台或门店屏幕", "学员编辑器GUI与账号套餐未实测"]}
+    (REPORT_DIR / 'Issue05_图片检查.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return bool(errors)
 

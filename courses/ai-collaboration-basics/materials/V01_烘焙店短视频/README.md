@@ -21,7 +21,7 @@
 
 ## 视频下载入口（2026-12-07补充）
 
-- [在GitHub查看或下载成片](https://github.com/Murphy456/How-to-Use-LLM-Better/blob/main/06-%E6%BC%94%E7%A4%BA%E6%9D%90%E6%96%99/V01_%E7%83%98%E7%84%99%E5%BA%97%E7%9F%AD%E8%A7%86%E9%A2%91/%E5%8F%82%E8%80%83%E6%88%90%E6%9E%9C/bakery.mp4)，使用页面右上角下载原始文件按钮，约5.3 MB。
+- [在GitHub查看或下载成片](https://github.com/Murphy456/How-to-Use-LLM-Better/blob/main/courses/ai-collaboration-basics/materials/V01_烘焙店短视频/参考成果/bakery.mp4)，使用页面右上角下载原始文件按钮，约5.3 MB。
 - [直接获取MP4](https://github.com/Murphy456/How-to-Use-LLM-Better/raw/refs/heads/main/06-%E6%BC%94%E7%A4%BA%E6%9D%90%E6%96%99/V01_%E7%83%98%E7%84%99%E5%BA%97%E7%9F%AD%E8%A7%86%E9%A2%91/%E5%8F%82%E8%80%83%E6%88%90%E6%9E%9C/bakery.mp4)。
 
 旧聊天下载入口出现失败提示，截图不足以确定传输层原因，现补仓库文件入口。原成片仍在且完整解码通过；未收到用户成功下载或试听反馈，不宣称端到端操作通过。当前优先内容优化，不要求立即试听。

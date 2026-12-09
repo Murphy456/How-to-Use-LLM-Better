@@ -1,0 +1,18 @@
+{
+  "previous_site_commit": "b5bfb7a95248a65edbfc3d725266e5609737f4f5",
+  "release_tree": "f507871a745810a32f6a5db1bd804fe5f7f8123f",
+  "local_release_commit": "ae03f53a34dc436b4284f8aad6aff65ce4859e64",
+  "site": "https://murphy456.github.io/How-to-Use-LLM-Better/",
+  "status": "prepared_not_pushed",
+  "validation": {
+    "courses": 1,
+    "chapters": 13,
+    "html_pages": 374,
+    "links_checked": 5153,
+    "anchors_checked": 435,
+    "legacy_anchors_checked": 359,
+    "unchanged_binary_files": 67,
+    "errors": [],
+    "scope": "站点、资源与迁移检查；不代替真人学习效果验证"
+  }
+}

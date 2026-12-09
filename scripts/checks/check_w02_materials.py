@@ -1,4 +1,6 @@
 """核对W02原式、实际DOCX原生公式、答案等价性与PDF分页。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_unit
 from pathlib import Path
 import json
@@ -11,6 +13,8 @@ from docx import Document
 from docx.oxml.ns import qn
 
 ROOT = Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 CASE = ROOT / "courses/ai-collaboration-basics/materials/W02_教师组卷"
 X = sp.Symbol("x")
 TRANSFORM = standard_transformations + (implicit_multiplication_application, rationalize)
@@ -119,8 +123,8 @@ def check():
         files.append({"name": corrected.name, "pdf_pages": len(pdf), "native_math": len(actual), "intentional_error_checked": intentional_error_checked})
     lecture = (ROOT / "courses/ai-collaboration-basics/lessons/W02_教师组卷.md").read_text()
     codes = verify_unit("W02", lecture, errors)
-    report = {"date": "2026-12-01", "scope": "实际DOCX公式独立求解与编辑重开、PDF内容与分页", "questions": results, "files": files, "lesson_codes": codes, "errors": errors, "limits": ["符号求解用于本组自编方程，不替代教师判断实际教学适用性", "DOCX修改重开为程序操作，编辑器界面由学员自行实测", "视觉QA另记；纸张试打、网页录屏与真人教学未做"]}
-    (ROOT / "docs/verification/ai-collaboration-basics/Issue04_公式与文档检查.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    report = {"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),"date": "2026-12-01", "scope": "实际DOCX公式独立求解与编辑重开、PDF内容与分页", "questions": results, "files": files, "lesson_codes": codes, "errors": errors, "limits": ["符号求解用于本组自编方程，不替代教师判断实际教学适用性", "DOCX修改重开为程序操作，编辑器界面由学员自行实测", "视觉QA另记；纸张试打、网页录屏与真人教学未做"]}
+    (REPORT_DIR / 'Issue04_公式与文档检查.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return bool(errors)
 

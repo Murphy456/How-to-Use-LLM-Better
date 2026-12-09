@@ -1,6 +1,6 @@
 # 选择一件工作，开始学习
 
-课程全文与资料都从[学习目录](../planning/design/学习目录.md)进入；也可以使用[HTML阅读入口](../../../index.html)。
+课程全文与资料都从[学习目录](../planning/design/学习目录.md)进入；也可以使用[HTML阅读入口](https://murphy456.github.io/How-to-Use-LLM-Better/)。
 
 - **开始前**：[ 开始前：选对入口，准备好资料 ](G00_按需导学.md)
 

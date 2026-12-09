@@ -1,4 +1,6 @@
 """课程结构、可访问文件和实际媒体规格检查；不是学习效果测试。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_all, modules
 from pathlib import Path
 import csv, json, re, subprocess
@@ -7,10 +9,12 @@ import fitz
 from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 errors=[]
 links=0
 for f in ROOT.rglob('*.md'):
-    if '.git' in f.parts: continue
+    if '.git' in f.parts or 'dist' in f.parts: continue
     text=f.read_text()
     for target in re.findall(r'\[[^\]]*\]\(([^)]+)\)',text):
         if re.match(r'^[a-zA-Z][a-zA-Z\d+.-]*:',target) or target.startswith('#'): continue
@@ -41,7 +45,7 @@ timeline=json.loads((video.parent/'timeline.json').read_text())
 if sum(x['duration'] for x in timeline['scenes'])!=45: errors.append('timeline duration')
 srt=(video.parent/'字幕.srt').read_text()
 if len(re.findall(r' --> ',srt))!=5 or '00:00:45,000' not in srt: errors.append('subtitle coverage')
-report={'date':'2026-12-01','local_links_checked':links,'lessons':len(rows),'module_minutes':actual,'total_minutes':sum(actual),'script_lesson_coverage':len(script_codes),'case_records':len(cases),'pdf_pages':len(pdf),'png_size':png.size,'video':{'seconds':duration,'width':vs['width'],'height':vs['height'],'fps':vs['r_frame_rate'],'audio':False,'full_decode':'passed' if not decode.returncode and not decode.stderr else 'failed'},'errors':errors,'limits':['未检验真实模型账号或API调用','视频无声，仅分镜预览','HTML交互未完成浏览器运行测试','机器解码与抽帧不等于完整有声播放或真人试学']}
-(ROOT/'docs/verification/ai-collaboration-basics/结构与媒体检查.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+report={"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),'date':'2026-12-01','local_links_checked':links,'lessons':len(rows),'module_minutes':actual,'total_minutes':sum(actual),'script_lesson_coverage':len(script_codes),'case_records':len(cases),'pdf_pages':len(pdf),'png_size':png.size,'video':{'seconds':duration,'width':vs['width'],'height':vs['height'],'fps':vs['r_frame_rate'],'audio':False,'full_decode':'passed' if not decode.returncode and not decode.stderr else 'failed'},'errors':errors,'limits':['未检验真实模型账号或API调用','视频无声，仅分镜预览','HTML交互未完成浏览器运行测试','机器解码与抽帧不等于完整有声播放或真人试学']}
+(REPORT_DIR / '结构与媒体检查.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(report,ensure_ascii=False,indent=2))
 raise SystemExit(bool(errors))

@@ -41,7 +41,9 @@ def load_series(root):
             if not course.get(field):raise ValueError('课程缺少信息：'+field)
         catalog=read_json(inside(root,str(path.parent.relative_to(root)/course['catalog'])))
         if catalog.get('schema_version')!=2:raise ValueError('不支持的章节目录版本')
-        units=catalog['modules'];ids={u['id'] for u in units};unit_slugs=[u['slug'] for u in units]
+        units=catalog['modules']
+        if not units:raise ValueError('已发布课程没有章节')
+        ids={u['id'] for u in units};unit_slugs=[u['slug'] for u in units]
         if len(ids)!=len(units) or len(set(unit_slugs))!=len(units):raise ValueError('章节标识重复')
         for unit in units:
             if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',unit['slug']):raise ValueError('章节地址无效')
@@ -55,9 +57,18 @@ def load_series(root):
         for resource in resources:
             if not inside(root,resource['source']).is_file():raise ValueError('资料来源不存在：'+resource['source'])
             inside(root,resource['route'])
+        published_sources={inside(root,r['source']) for r in resources}
+        for unit in units:
+            required=([unit['task']] if unit.get('task') else [])+[item['source'] for item in unit.get('supplements',[])]
+            for source in required:
+                if not inside(root,source).is_file() or inside(root,source) not in published_sources:
+                    raise ValueError('必需任务或补充资料没有公开来源：'+source)
+        for field in ('start_unit','guide_unit'):
+            if course.get(field) and course[field] not in unit_slugs:raise ValueError('课程入口章节不存在：'+field)
         course={**course,'modules':units,'resources_data':resources,'root':path.parent}
         courses.append(course)
     if not courses:raise ValueError('至少需要一门已发布课程')
+    validate_output_routes(root,series,courses)
     return series,courses
 
 def relative(destination,current):
@@ -69,23 +80,62 @@ def render(markdown):
 def lesson_route(course,unit,deck=False):
     return f"courses/{course['slug']}/{'slides' if deck else 'lessons'}/{unit['slug']}/index.html"
 
+def legacy_owner(series,courses):
+    slug=series.get('legacy_course_slug')
+    owner=next((course for course in courses if course['slug']==slug),None)
+    if owner is None:raise ValueError('请明确旧入口所属的已发布课程')
+    return owner
+
+def validate_output_routes(root,series,courses):
+    destinations={}
+    def claim(route,source,shared=False):
+        if not route or Path(route).is_absolute() or '..' in Path(route).parts:
+            raise ValueError('发布地址必须是站点内相对路径：'+route)
+        for known,previous in destinations.items():
+            if route==known:
+                if shared and previous==source:return
+                raise ValueError('发布地址冲突：'+route)
+            if Path(route) in Path(known).parents or Path(known) in Path(route).parents:
+                raise ValueError('发布文件和目录冲突：'+route)
+        destinations[route]=source
+    for route in ('index.html','courses/index.html','about/index.html','sitemap.xml','build-manifest.json','compatibility.json','.nojekyll','assets/series.css','assets/series.js'):
+        claim(route,'generated:'+route)
+    for course in courses:
+        for route in (f"courses/{course['slug']}/index.html",f"courses/{course['slug']}/materials/index.html"):
+            claim(route,'generated:'+route)
+        for unit in course['modules']:
+            for deck in (False,True):
+                route=lesson_route(course,unit,deck);claim(route,'generated:'+route)
+    if series.get('compatibility'):
+        legacy_owner(series,courses)
+        baseline=read_json(inside(root,series['compatibility']))
+        for route in ['course-map.html']+baseline['old_generated']:
+            claim(route,'legacy:'+route)
+    source_routes={}
+    for course in courses:
+        for resource in course['resources_data']:
+            source=inside(root,resource['source']);route=resource['route']
+            if source in source_routes and source_routes[source]!=route:
+                raise ValueError('同一公共来源应使用一个公开地址：'+resource['source'])
+            claim(route,source,shared=True);source_routes[source]=route
+
 class Renderer:
     def __init__(self,root,out,series,courses):
         self.root,self.out,self.series,self.courses=root,out,series,courses
-        self.routes={};self.course_by_source={};self.pages=[]
-        self.baseline=read_json(root/series['compatibility']) if series.get('compatibility') else None
+        self.routes={};self.pages=[]
+        self.baseline=read_json(inside(root,series['compatibility'])) if series.get('compatibility') else None
         self.moves={e['source']:e['target'] for e in self.baseline['entries'] if e['target']} if self.baseline else {}
         for course in courses:
             for resource in course['resources_data']:
                 self.routes[inside(root,resource['source'])]=resource['route']
-                self.course_by_source[inside(root,resource['source'])]=course
+
             for unit in course['modules']:
                 self.routes[inside(root,unit['source'])]=lesson_route(course,unit)
-                self.course_by_source[inside(root,unit['source'])]=course
+
                 for old in unit.get('legacy_sources',[]):
                     self.routes[inside(root,old)]=lesson_route(course,unit)
         if self.baseline:
-            first=courses[0];intro=f"courses/{first['slug']}/index.html"
+            first=legacy_owner(series,courses);intro=f"courses/{first['slug']}/index.html"
             for old,new in self.moves.items():
                 new_source=inside(root,new)
                 known=self.routes.get(new_source) or self.routes.get(inside(root,old))
@@ -139,7 +189,7 @@ class Renderer:
         tags=''.join('<span class="tag">'+H(t)+'</span>' for t in course['topics'][:3])+f'<span class="tag">{H(course["level"])}</span>'
         return f'<article class="course-card" data-topics="{H(json.dumps(course["topics"],ensure_ascii=False),quote=True)}"><a href="{H(target)}"><div class="course-cover" aria-hidden="true"><span>想清楚</span><i>→</i><span>做出来</span><i>→</i><span>查结果</span></div><div class="card-body"><div class="tags">{tags}</div><h2>{H(course["title"])}</h2><p>{H(course["summary"])}</p><div class="card-meta">{len(course["modules"])} 个教学部分 <span>更新 {H(course["updated_at"])}</span></div></div></a></article>'
     def discovery(self):
-        route='index.html';course=self.courses[0];intro=f"courses/{course['slug']}/index.html"
+        route='index.html';course=next((c for c in self.courses if c['slug']==self.series.get('featured_course')),self.courses[0]);intro=f"courses/{course['slug']}/index.html"
         body=f'<section class="hero"><p class="eyebrow">真实任务 · 方法与实践</p><h1>和 AI 一起，<br>把事做成。</h1><p class="lead">从提供资料、选择方案到检查成果，学会做出自己的判断。先完成一件具体工作，再把方法带到下一件事。</p><div class="actions"><a class="button" href="{H(intro)}">从入门课开始 →</a><a class="button secondary" href="courses/index.html">浏览全部课程</a></div></section><section><div class="section-heading"><h2>课程</h2><a href="courses/index.html">全部课程 →</a></div><div class="course-grid">'+''.join(self.card(c,route) for c in self.courses)+'</div></section>'
         self.write(route,self.layout(self.series['name'],body,route))
         route='courses/index.html';topics=sorted({t for c in self.courses for t in c['topics']})
@@ -154,8 +204,12 @@ class Renderer:
         groups={}
         for u in units:groups.setdefault(u['stage'],[]).append(u)
         directory=''.join(f'<section class="chapter-group"><h3>{H(stage)}</h3>'+''.join(f'<a class="chapter-row" href="{H(relative(lesson_route(c,u),route))}"><span>{H(u["title"])}</span><small>{H(u.get("scenario","进入正文"))} →</small></a>' for u in us)+'</section>' for stage,us in groups.items())
-        first=next((u for u in units if u['slug']=='poster'),units[0]);start=relative(lesson_route(c,first),route)
-        body=f'<div class="course-intro"><article><p class="eyebrow">AI协同 · {H(c["level"])}</p><h1>{H(c["title"])}</h1><div class="metadata"><span>难度<strong>{H(c["level"])}</strong></span><span>教学部分<strong>{len(units)}</strong></span><span>内容更新<strong>{H(c["updated_at"])}</strong></span></div><p class="lead">{H(c["summary"])}</p><div class="callout"><h2>适合谁</h2><p>{H(c["audience"])}</p><h3>开始前需要什么</h3><p>{H(c["prerequisites"])}</p></div><h2>学完之后，你能够</h2><ul>'+''.join('<li>'+H(x)+'</li>' for x in c['outcomes'])+f'</ul><h2>可以这样学</h2><p>先做一项共同基础任务，再回看方法。按工作需要选择专项，最后换一份资料自己完成。导学、操作帮助与进阶内容按需查阅；各专项不要求全部学完。</p><h2 id="curriculum">章节目录</h2>{directory}</article><aside class="start-card"><h2>开始学习</h2><p>电脑实操 · 图文、课件与配套资料</p><a class="button" href="{H(start)}">从第一项任务开始 →</a><a href="{H(relative(lesson_route(c,units[0]),route))}">先看简短导读</a><a href="materials/index.html">查看课程资料</a></aside></div>'
+        first=next((u for u in units if u['slug']==c.get('start_unit')),units[0]);start=relative(lesson_route(c,first),route)
+        guide=next((u for u in units if u['slug']==c.get('guide_unit')),None)
+        guide_link=('<a href="'+H(relative(lesson_route(c,guide),route))+'">先看简短导读</a>') if guide else ''
+        learning_path=H(c.get('learning_path','按章节目录阅读，根据任务与前置要求选择需要的部分。'))
+        formats=H(' · '.join(c.get('format',['图文'])))
+        body=f'<div class="course-intro"><article><p class="eyebrow">AI协同 · {H(c["level"])}</p><h1>{H(c["title"])}</h1><div class="metadata"><span>难度<strong>{H(c["level"])}</strong></span><span>教学部分<strong>{len(units)}</strong></span><span>内容更新<strong>{H(c["updated_at"])}</strong></span></div><p class="lead">{H(c["summary"])}</p><div class="callout"><h2>适合谁</h2><p>{H(c["audience"])}</p><h3>开始前需要什么</h3><p>{H(c["prerequisites"])}</p></div><h2>学完之后，你能够</h2><ul>'+''.join('<li>'+H(x)+'</li>' for x in c['outcomes'])+f'</ul><h2>可以这样学</h2><p>{learning_path}</p><h2 id="curriculum">章节目录</h2>{directory}</article><aside class="start-card"><h2>开始学习</h2><p>{formats}</p><a class="button" href="{H(start)}">从第一项任务开始 →</a>{guide_link}<a href="materials/index.html">查看课程资料</a></aside></div>'
         self.write(route,self.layout(c['title'],body,route,c))
     def lesson(self,c,u):
         route=lesson_route(c,u);content=self.markdown(inside(self.root,u['source']),route)
@@ -186,14 +240,15 @@ class Renderer:
             rows=[]
             for item in c['resources_data']:
                 source=inside(self.root,item['source']);route=item['route']
-                if route in done:raise ValueError('发布地址重复：'+route)
-                done.add(route)
-                if source.suffix=='.md':
-                    content=self.markdown(source,route);title=re.search(r'<h1[^>]*>(.*?)</h1>',content,re.S)
-                    title=re.sub('<[^>]+>','',title[1]) if title else visible_names(source.stem).strip()
-                    self.write(route,self.layout(title,'<article class="prose">'+content+'</article>',route,c))
-                else:
-                    output=inside(self.out,route);output.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,output)
+                if route not in done:
+                    done.add(route)
+                    if source.suffix=='.md':
+                        content=self.markdown(source,route);title=re.search(r'<h1[^>]*>(.*?)</h1>',content,re.S)
+                        title=re.sub('<[^>]+>','',title[1]) if title else visible_names(source.stem).strip()
+                        owner=c if route.startswith(f"courses/{c['slug']}/") else None
+                        self.write(route,self.layout(title,'<article class="prose">'+content+'</article>',route,owner))
+                    else:
+                        output=inside(self.out,route);output.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,output)
                 if item.get('index'):
                     label=item.get('title') or visible_names(source.parent.name).strip()
                     rows.append('<li><a href="'+H(relative(route,f"courses/{c['slug']}/materials/index.html"))+'">'+H(label)+'</a></li>')
@@ -205,7 +260,7 @@ class Renderer:
             if route not in done:self.write(route,self.layout(title,f'<h1>{title}</h1><p>请从课程相关任务查阅所需帮助。</p>',route))
     def aliases(self):
         if not self.baseline:return
-        c=self.courses[0];intro=f"courses/{c['slug']}/index.html"
+        c=legacy_owner(self.series,self.courses);intro=f"courses/{c['slug']}/index.html"
         mapping={'course-map.html':intro+'#curriculum'}
         units={u['slug']:u for u in c['modules']}
         for old in self.baseline['old_generated']:
@@ -256,6 +311,7 @@ class Renderer:
         self.write('.nojekyll','')
         sources={self.root/'series.json',Path(__file__).resolve(),Path(__file__).with_name('course_text.py').resolve()}
         sources.update(self.root/'site'/name for name in ('series.css','series.js') if (self.root/'site'/name).exists())
+        if self.series.get('compatibility'):sources.add(inside(self.root,self.series['compatibility']))
         for course in self.courses:
             sources.update(course['root']/name for name in ('course.json',course['catalog'],course['resources']))
             sources.update(inside(self.root,u['source']) for u in course['modules'])
@@ -271,6 +327,8 @@ def build(root=ROOT,output=None):
     if out==root or root.is_relative_to(out) or (out.is_relative_to(root) and out!=root/'dist'):raise ValueError('输出必须为仓库dist或仓库外独立目录')
     series,courses=load_series(root)
     renderer=Renderer(root,out,series,courses)
+    if out.exists() and any(out.iterdir()) and not (out/'build-manifest.json').is_file():
+        raise ValueError('非空输出目录缺少构建标记，请使用独立输出目录')
     if out.exists():shutil.rmtree(out)
     out.mkdir(parents=True)
     return renderer.run()

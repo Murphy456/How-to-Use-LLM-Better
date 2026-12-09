@@ -1,4 +1,6 @@
 """核对实际生成的模拟文件、状态边界和假设算术，不执行外部API。"""
+import datetime as _series_datetime
+from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_unit, modules
 from pathlib import Path
 from decimal import Decimal
@@ -6,6 +8,8 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[2]
+REPORT_DIR = ROOT / 'docs/verification/ai-collaboration-basics/series-regression'
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 CASE = ROOT / 'courses/ai-collaboration-basics/materials/A02_读书会API'
 
 
@@ -77,7 +81,7 @@ def check():
     verify_unit("A02", lecture, errors)
     unit = next(m for m in modules() if m["id"] == "A02")
     minutes = [s["minutes"] for s in unit["sections"]]
-    report = {
+    report = {"checked_on": _series_datetime.datetime.now(_SeriesZoneInfo("Asia/Shanghai")).date().isoformat(),
         'date': '2026-12-01',
         'scope': 'GPT编写正文＋本地固定样例回放；仅模拟验收',
         'errors': errors,
@@ -93,7 +97,7 @@ def check():
         'simulation_file_checks_passed': not errors,
         'limits': ['状态码、模型名、用量和单价均为教学设定', '不证明外部API连通或真实凭据撤销', '未记录目标学员独立模拟效果或实际课程时长'],
     }
-    (ROOT / 'docs/verification/ai-collaboration-basics/Issue10_准备材料检查.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+    (REPORT_DIR / 'Issue10_准备材料检查.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     return report
 
 
