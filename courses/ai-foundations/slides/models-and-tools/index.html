@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="从AI为什么会答错讲起，分清模型、产品与工具，再练选择入口、提供资料和交付文件。用六个问题建立能开始协作的基础。"><title>分清模型、产品、工具和智能体｜AI协同</title><link rel="stylesheet" href="../../../../assets/series.css"><script defer src="../../../../assets/series.js"></script></head><body class="deck"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">协</span>AI协同</a><nav aria-label="主导航"><a href="../../../index.html">全部课程</a><a href="../../../../glossary/index.html">术语库</a><a href="../../../../about/index.html">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置"><a href="../../../../index.html">首页</a> / <a href="../../../index.html">课程</a> / <a href="../../index.html">AI 协同先导课</a></div><div class="content-layout"><main id="main"><div class="deck-controls"><a href="../../lessons/models-and-tools/index.html">返回连续阅读</a><button id="previous">上一节</button><span id="counter" aria-live="polite"></span><button id="next">下一节</button></div><section class="slide" id="slide-1"><h1 id="分清模型产品工具和智能体">分清模型、产品、工具和智能体</h1>
+<p>“我已经选了一个很强的模型，为什么还是不能导出PPT？”这个问题常常与模型能力无关：你打开的产品有没有制作、编辑和导出文件的<a class="term-ref" data-term="tool" data-title="工具" data-brief="执行搜索、读取、计算或文件处理等具体操作的能力。" href="../../../../glossary/index.html#tool" aria-label="工具：执行搜索、读取、计算或文件处理等具体操作的能力。 查看完整词条">工具</a>，也会决定结果。</p>
+<p>我们继续用读书交流通知做例子，把几层关系分开。先看谁负责什么，再决定要换哪一部分。</p>
+</section><section class="slide" id="slide-2"><h2 id="你打开的界面不等于模型本身">你打开的界面，不等于模型本身</h2>
+<p>模型是提供内容处理能力的核心；<a class="term-ref" data-term="product" data-title="产品入口" data-brief="你实际打开并操作的产品。" href="../../../../glossary/index.html#product" aria-label="产品入口：你实际打开并操作的产品。 查看完整词条">产品入口</a>把这种能力变成可以操作的界面，并安排上传、历史记录、工具和文件交付等功能。例如GPT是模型系列，ChatGPT是使用模型的产品。其他产品也可能接入模型，但按钮、权限和文件能力不一定相同。</p>
+<table>
+<thead>
+<tr class="header">
+<th>这一层</th>
+<th>在通知任务中承担什么</th>
+<th>你要观察什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>模型</td>
+<td>依据材料组织文字、比较写法、分析问题</td>
+<td>表达是否合适，事实是否忠实，分析有没有依据</td>
+</tr>
+<tr class="even">
+<td>产品入口</td>
+<td>接收消息或附件，展示结果，提供具体操作</td>
+<td>能否上传、调用工具、下载文件，当前账号是否支持</td>
+</tr>
+<tr class="odd">
+<td>工具</td>
+<td>搜索资料、读取文件、计算、编辑或导出等</td>
+<td>是否真的执行，拿到了什么返回或文件</td>
+</tr>
+<tr class="even">
+<td>人</td>
+<td>提供和核准资料，决定用途、选择方案、检查成果</td>
+<td>哪些事实确定，什么结果才能发出去</td>
+</tr>
+</tbody>
+</table>
+<p>假如AI已经写出正确通知，界面却只能复制文字，这时可以复制到文档工具完成排版。若任务必须自动生成可编辑文档，则应确认当前入口有对应能力，而不是只要求模型“再认真一点”。</p>
+</section><section class="slide" id="slide-3"><h2 id="会回答与会调用工具也要分开">会回答，与会调用工具，也要分开</h2>
+<p>“帮我找最新公告”可能只得到一段文字，也可能触发搜索。要判断发生了哪一种，看看本次有没有工具执行记录、来源链接或其他可核对结果，再打开实际来源。模型提到工具名称，不证明工具已经运行。</p>
+<p><a class="term-ref" data-term="tool-use" data-title="工具调用" data-brief="按规定方式请求执行工具，并取得返回结果的过程。" href="../../../../glossary/index.html#tool-use" aria-label="工具调用：按规定方式请求执行工具，并取得返回结果的过程。 查看完整词条">工具调用</a>可以理解为：模型或系统提出一个规定格式的操作请求，产品或运行环境执行它，再把结果交回来。例如先读取附件，再基于读取结果起草通知。读取失败时，继续润色标题不能补上丢失的资料。</p>
+<p>把问题放回对应一层，下一步会更明确：时间写错，先查资料；没有看见附件内容，查读取过程；缺少导出功能，查产品和工具。并不是每次出错都需要换模型。</p>
+</section><section class="slide" id="slide-4"><h2 id="智能体怎样把几步动作接起来">智能体怎样把几步动作接起来</h2>
+<p>如果任务变成“读取几份活动资料，找到冲突，整理成通知并保存”，系统需要在多个动作之间推进。<a class="term-ref" data-term="agent" data-title="智能体" data-brief="围绕任务安排并执行动作的系统，通常结合模型、可用工具和反馈来决定下一步。" href="../../../../glossary/index.html#agent" aria-label="智能体：围绕任务安排并执行动作的系统，通常结合模型、可用工具和反馈来决定下一步。 查看完整词条">智能体</a>通常结合模型、工具和执行反馈，决定下一步做什么。</p>
+<p>预先规定“先读文件，再套模板，再保存”是一种<a class="term-ref" data-term="workflow" data-title="工作流" data-brief="按事先规定的路径组织多个处理步骤。" href="../../../../glossary/index.html#workflow" aria-label="工作流：按事先规定的路径组织多个处理步骤。 查看完整词条">工作流</a>。让模型依据中间结果决定补读哪份资料、是否需要重试，则增加了动态安排。现实产品可能混合两种方式；看到“智能体”三个字，仍要检查它究竟能做什么。</p>
+<p>能力更完整，也需要更清楚的范围。起草通知和把通知发到居民群，是两种动作。先核对草稿，再决定是否发送，比把“整理并发送”一次性含糊交出去更容易控制结果。这里讲的是分工判断，不要求你现在搭建智能体。</p>
+</section><section class="slide" id="slide-5"><h2 id="api技能和运行环境放在哪一层">API、技能和运行环境，放在哪一层</h2>
+<p><a class="term-ref" data-term="api" data-title="API" data-brief="软件之间按约定请求功能、传递数据的接口。" href="../../../../glossary/index.html#api" aria-label="API：软件之间按约定请求功能、传递数据的接口。 查看完整词条">API</a>是软件按约定请求服务、传递数据的接口。它是接入方式，不是另一种更聪明的模型。一些可视化客户端也使用API，并非只有自己写程序才会遇到它。本课程无需真实<a class="term-ref" data-term="api-key" data-title="API密钥" data-brief="某些服务用来识别调用身份、授予调用权限的凭据。" href="../../../../glossary/index.html#api-key" aria-label="API密钥：某些服务用来识别调用身份、授予调用权限的凭据。 查看完整词条">API密钥</a>或充值。</p>
+<p><a class="term-ref" data-term="skill" data-title="智能体技能" data-brief="供智能体发现和使用的任务说明及配套资源包。" href="../../../../glossary/index.html#skill" aria-label="智能体技能：供智能体发现和使用的任务说明及配套资源包。 查看完整词条">智能体技能</a>可以包含某类任务的操作说明和配套资源，帮助系统按特定做法工作；它不是换了一套模型参数。<a class="term-ref" data-term="harness" data-title="智能体运行环境" data-brief="围绕模型组织上下文、工具和执行过程的运行框架。" href="../../../../glossary/index.html#harness" aria-label="Harness：围绕模型组织上下文、工具和执行过程的运行框架。 查看完整词条">Harness</a>通常指围绕模型组织工具、<a class="term-ref" data-term="context" data-title="上下文" data-brief="模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。" href="../../../../glossary/index.html#context" aria-label="上下文：模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。 查看完整词条">上下文</a>和执行过程的运行框架。普通使用者先知道这些东西会影响“能怎样做事”即可，技术细节放在术语库的进阶条目中。</p>
+<p>现在判断：某个入口能写通知，但不能读取扫描件。换一个文案<a class="term-ref" data-term="prompt" data-title="提示词" data-brief="提供给模型的任务说明及相关输入，常包含要求、资料、示例或需要回答的问题。" href="../../../../glossary/index.html#prompt" aria-label="提示词：提供给模型的任务说明及相关输入，常包含要求、资料、示例或需要回答的问题。 查看完整词条">提示词</a>，是否已经解决问题？没有。你需要可用的图像识别或文件处理路径，或者先把关键文字整理出来。<strong>先定位缺的是哪项能力，再决定换什么。</strong></p>
+<p>关系继续看：<a href="../../../../glossary/guide/index.html">概念导读</a>。术语依据：<a href="https://www.anthropic.com/research/building-effective-agents">Anthropic对工作流与智能体的区分</a>。</p>
+</section></main></div></div><footer><div class="container"><strong>AI协同</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="../../../index.html">全部课程</a> · <a href="../../../../help/index.html">操作帮助</a> · <a href="../../../../glossary/index.html">概念速查</a></div></footer></body></html>

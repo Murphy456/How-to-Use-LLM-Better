@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="学习与AI协作，把方法用在真实任务中。"><title>概念导读｜AI协同</title><link rel="stylesheet" href="../../assets/series.css"><script defer src="../../assets/series.js"></script></head><body class="page"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">协</span>AI协同</a><nav aria-label="主导航"><a href="../../courses/index.html">全部课程</a><a href="../index.html">术语库</a><a href="../../about/index.html">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置"><a href="../../index.html">首页</a></div><div class="content-layout"><main id="main"><article class="prose"><h1 id="先把概念连起来再按需要查词">先把概念连起来，再按需要查词</h1>
+<p>这份导读不要求你从头背名词。先用下面五个问题建立关系，遇到具体词再进入完整条目。希望从例子和操作开始，可以阅读<a href="../../courses/ai-foundations/index.html">AI 协同先导课</a>。</p>
+<h2 id="回答从哪里来">回答从哪里来</h2>
+<p>先区分<a href="../index.html#training">训练</a>与<a href="../index.html#inference">模型运行</a>：前者形成或调整能力，后者使用已有模型处理本次输入。<a href="../index.html#llm">大语言模型</a>生成回答时，会利用本次能够参考的信息；它的流畅表达可能包含<a href="../index.html#hallucination">幻觉</a>，所以具体事实仍需要核对。</p>
+<p>这一组概念回答的是“能力怎样形成、这次怎样使用”。它不能单独解释账号能不能上传和导出文件，那是下一组的事。</p>
+<h2 id="为什么同一个模型在不同入口能做的事不同">为什么同一个模型，在不同入口能做的事不同</h2>
+<p><a href="../index.html#product">产品入口</a>把<a href="../index.html#llm">模型</a>、<a href="../index.html#tool">工具</a>和具体操作组织起来。模型写出搜索请求，与<a href="../index.html#tool-use">工具调用</a>实际取得搜索结果，是不同环节。<a href="../index.html#multimodal">多模态</a>说明涉及多种信息类型，仍需分开核对能看图、生成图还是编辑图。</p>
+<p>一份工作可能需要多个动作。<a href="../index.html#workflow">工作流</a>按预定路径组织步骤；<a href="../index.html#agent">智能体</a>可以根据中间结果动态安排动作。需要深入时，再看<a href="../index.html#skill">智能体技能</a>和<a href="../index.html#harness">运行环境</a>，不把它们当成更聪明的另一种模型。</p>
+<h2 id="怎样让这次输入更有用">怎样让这次输入更有用</h2>
+<p><a href="../index.html#prompt">提示词</a>说明这件事的要求和相关输入；<a href="../index.html#context">上下文</a>是这次能够参考的信息；<a href="../index.html#context-window">上下文窗口</a>说明容量限制，<a href="../index.html#token">Token</a>是相关计量单位。它们都不能保证输入的资料一定正确。</p>
+<p>长对话混乱时，先重新整理当前事实、已选方案和待办。不必先购买更大的窗口，也不要把聊天里改一句话称为<a href="../index.html#fine-tuning">微调</a>。</p>
+<h2 id="需要新资料时在哪一层补">需要新资料时，在哪一层补</h2>
+<p><a href="../index.html#web-search">联网搜索</a>从网上取得内容；<a href="../index.html#file-reading">资料读取</a>取得文件内容；<a href="../index.html#file-search">文件检索</a>从集合中寻找相关部分。<a href="../index.html#rag">检索增强生成</a>把检索结果用于生成，背后可能使用<a href="../index.html#embedding">嵌入</a>帮助匹配。</p>
+<p>它们带来了可用资料，也带来要核对的环节：是否找到正确来源、是否读取完整、是否用了有效版本。检索到片段与事实已经确认，不能画等号。</p>
+<h2 id="能接入已付费已交付是不同结论">能接入、已付费、已交付，是不同结论</h2>
+<p><a href="../index.html#api">API</a>是接入服务的方式，<a href="../index.html#api-key">API密钥</a>是某些服务识别调用身份的凭据；不要把两者与<a href="../index.html#billing">订阅和用量</a>混成一种产品。普通网页练习无需因此先配置真实接口。</p>
+<p>最后还有一组朴素的区别：文字与文件、图片与可编辑工程、页面预览与导出成品。带着这些区别回到自己的任务，检查实际拿到的对象，比只记住术语名称更有用。</p>
+<p><a href="../index.html">进入全部词条，按名称或主题查阅</a> · <a href="../../help/index.html">遇到上传、下载或保存问题，查操作帮助</a></p>
+</article></main></div></div><footer><div class="container"><strong>AI协同</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="../../courses/index.html">全部课程</a> · <a href="../../help/index.html">操作帮助</a> · <a href="../index.html">概念速查</a></div></footer></body></html>

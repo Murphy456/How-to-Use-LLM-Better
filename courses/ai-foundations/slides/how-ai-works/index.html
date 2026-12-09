@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="从AI为什么会答错讲起，分清模型、产品与工具，再练选择入口、提供资料和交付文件。用六个问题建立能开始协作的基础。"><title>AI 为什么能回答，也为什么会答错｜AI协同</title><link rel="stylesheet" href="../../../../assets/series.css"><script defer src="../../../../assets/series.js"></script></head><body class="deck"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">协</span>AI协同</a><nav aria-label="主导航"><a href="../../../index.html">全部课程</a><a href="../../../../glossary/index.html">术语库</a><a href="../../../../about/index.html">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置"><a href="../../../../index.html">首页</a> / <a href="../../../index.html">课程</a> / <a href="../../index.html">AI 协同先导课</a></div><div class="content-layout"><main id="main"><div class="deck-controls"><a href="../../lessons/how-ai-works/index.html">返回连续阅读</a><button id="previous">上一节</button><span id="counter" aria-live="polite"></span><button id="next">下一节</button></div><section class="slide" id="slide-1"><h1 id="ai-为什么能回答也为什么会答错">AI 为什么能回答，也为什么会答错</h1>
+<p>你给AI一页便签，它几秒钟就能写成一份像样的通知。问题是：通知里多出来的联系电话，是它查到的，还是它顺手补上的？理解这一点，比先背十几个名词更有用。</p>
+<p>这一课先建立一个够用的认识：模型怎样形成回答，哪些能力可以用，哪些结论还得由人核对。不会编程、不懂数学公式，也可以跟着看。</p>
+</section><section class="slide" id="slide-2"><h2 id="一段回答是怎样接出来的">一段回答是怎样接出来的</h2>
+<p>以常见的文字生成为例，输入会被处理为模型可计算的表示，其中的文字用<a class="term-ref" data-term="token" data-title="Token" data-brief="模型处理内容时使用的计量单位。" href="../../../../glossary/index.html#token" aria-label="Token：模型处理内容时使用的计量单位。 查看完整词条">Token</a>这样的单位表示。模型结合本次能看到的信息，计算接下来可能出现的内容，逐步生成回答。它不是从固定答案柜里抽出一整篇通知。</p>
+<p>你可以先把它理解为一位练过大量表达、能够根据眼前材料组织内容的助手。这个比方只帮助理解使用方式：模型并不是一个有亲身经历、会替承诺负责的人。</p>
+<p>如果只给“请写一份活动通知”，它还不知道活动时间、地点和参加办法。它可能追问，也可能写一份通用模板；有时还会把常见但未经提供的细节填进去。文字完整，并不代表资料完整。</p>
+<p>下面是一份<strong>虚构教学便签</strong>，后面几章会继续用它：</p>
+<blockquote>
+<p>松果读书交流，2026年12月16日19:00—20:00，社区二楼阅览室。面向成年居民，每人可带一本最近读的书；免费参加，无需报名。希望写一段发在居民群里的通知。没有提供联系人和电话。</p>
+</blockquote>
+<p>把便签交过去，模型有了约束；只说“写得热情一些”，没有补上任何事实。两种输入可能都生成流畅文字，但你能核对的程度不同。</p>
+</section><section class="slide" id="slide-3"><h2 id="学过什么与这次看见什么是两件事">学过什么，与这次看见什么，是两件事</h2>
+<p>模型<a class="term-ref" data-term="training" data-title="训练" data-brief="用数据调整模型参数，形成或改变模型能力。" href="../../../../glossary/index.html#training" aria-label="训练：用数据调整模型参数，形成或改变模型能力。 查看完整词条">训练</a>会用数据调整模型参数，让它形成处理语言等任务的能力。日常发消息时，通常是在使用已经训练好的模型生成结果，这个运行过程也常叫<a class="term-ref" data-term="inference" data-title="模型运行（Inference）" data-brief="使用已经训练好的模型，根据输入产生输出。" href="../../../../glossary/index.html#inference" aria-label="Inference：使用已经训练好的模型，根据输入产生输出。 查看完整词条">Inference</a>。它不等于每发一条消息就重新训练模型。</p>
+<p>这一次的要求、便签、对话中被带入的内容和<a class="term-ref" data-term="tool" data-title="工具" data-brief="执行搜索、读取、计算或文件处理等具体操作的能力。" href="../../../../glossary/index.html#tool" aria-label="工具：执行搜索、读取、计算或文件处理等具体操作的能力。 查看完整词条">工具</a>结果，组成它本次可参考的<a class="term-ref" data-term="context" data-title="上下文" data-brief="模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。" href="../../../../glossary/index.html#context" aria-label="上下文：模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。 查看完整词条">上下文</a>。你把活动时间改为19:30，是在更新本次材料；不能因此说模型已经永久学会了这项社区活动。</p>
+<p>“模型见过很多资料”与“它现在查过这件事”也不同。通知需要核对最新场地安排时，要使用搜索或其他可靠资料来源，并核对本次实际取得的内容。模型训练时学到的模式、眼前的上下文和这次搜到的信息，分别有不同作用。</p>
+<p>现在看三件事：把更正消息放进对话；请产品搜索最新公告；用一批样例继续训练模型。它们都会影响结果，却不是同一种动作。日常工作通常先处理前两项，无需把训练模型作为起步门槛。</p>
+</section><section class="slide" id="slide-4"><h2 id="为什么说得肯定仍然可能说错">为什么说得肯定，仍然可能说错</h2>
+<p>假设草稿写成：“请于19:00到场，咨询电话138……”前半句可以回查便签，电话则没有来源。这个号码即使格式正确，也不能直接发送。模型生成看似可信却不真实的内容，常被称为<a class="term-ref" data-term="hallucination" data-title="幻觉" data-brief="模型生成了看似合理、实际上不真实的内容，例如不存在的出处、错误的日期或虚构的事实。" href="../../../../glossary/index.html#hallucination" aria-label="幻觉：模型生成了看似合理、实际上不真实的内容，例如不存在的出处、错误的日期或虚构的事实。 查看完整词条">幻觉</a>。</p>
+<p>不要只问“你确定吗”。没有新资料时，模型再说一遍“确定”，并没有形成另一份证据。更有用的动作是：让它指出依据，再回到便签或可靠原文逐项查看。</p>
+<p>同样的道理也适用于算数、引用、图片文字和文件。能给解释，不等于计算一定正确；能谈论一张图，不等于已经正确识别每个小字；说“已保存”，也不等于你拿到了文件。检查要落到实际对象上。</p>
+</section><section class="slide" id="slide-5"><h2 id="先做一个判断不急着学所有原理">先做一个判断，不急着学所有原理</h2>
+<p>请给下面三句草稿分别作判断：有资料支持、可以作为表达选择，还是必须删掉或补证据？</p>
+<ol type="1">
+<li>“12月16日晚上，在社区二楼阅览室见。”</li>
+<li>“带上最近读的一本书，来聊聊其中的一段。”</li>
+<li>“现场提供免费茶点，由王老师主持。”</li>
+</ol>
+<p>第一句有事实依据；第二句可以作为邀请表达，但仍需与组织者的要求一致；第三句加入了茶点和主持人，便签并未提供。你要练的是分开事实、表达和未知项，而不是把所有句子一律当成不可信。</p>
+<p>本章可以带走的一句话是：**AI能帮你处理和生成内容，依据与交付仍要查到具体地方。**下一章把模型、产品和工具分开看，你就能理解为什么有的入口会写文字，却拿不出想要的文件。</p>
+<p>概念继续查：<a href="../../../../glossary/index.html#llm">大语言模型</a>、<a href="../../../../glossary/index.html#training">训练</a>、<a href="../../../../glossary/index.html#context">上下文</a>、<a href="../../../../glossary/index.html#inference">模型运行</a>。原理依据：<a href="https://developers.google.com/machine-learning/crash-course/llm/transformers">Google机器学习课程</a>。</p>
+</section></main></div></div><footer><div class="container"><strong>AI协同</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="../../../index.html">全部课程</a> · <a href="../../../../help/index.html">操作帮助</a> · <a href="../../../../glossary/index.html">概念速查</a></div></footer></body></html>

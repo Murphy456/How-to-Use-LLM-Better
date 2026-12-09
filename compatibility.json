@@ -885,7 +885,7 @@
   },
   {
     "old": "learn/materials/05-课程文稿/M01_认识工具.html",
-    "target": "courses/ai-collaboration-basics/lessons/start/index.html",
+    "target": "courses/ai-collaboration-basics/index.html",
     "anchors": [
       {
         "id": "l0101-先看任务需要什么6分钟",
@@ -2289,27 +2289,27 @@
   },
   {
     "old": "learn/start.html",
-    "target": "courses/ai-collaboration-basics/lessons/start/index.html",
+    "target": "courses/ai-foundations/index.html",
     "anchors": [
       {
         "id": "开始与输入",
-        "mode": "exact"
+        "mode": "explanation"
       },
       {
         "id": "复制上传与资料",
-        "mode": "exact"
+        "mode": "explanation"
       },
       {
         "id": "保存与重新打开",
-        "mode": "exact"
+        "mode": "explanation"
       },
       {
         "id": "私人信息",
-        "mode": "exact"
+        "mode": "explanation"
       },
       {
         "id": "保存html代码文件",
-        "mode": "exact"
+        "mode": "explanation"
       }
     ]
   },
@@ -2442,7 +2442,7 @@
   },
   {
     "old": "slides/start.html",
-    "target": "courses/ai-collaboration-basics/slides/start/index.html",
+    "target": "courses/ai-foundations/slides/how-ai-works/index.html",
     "anchors": []
   },
   {
