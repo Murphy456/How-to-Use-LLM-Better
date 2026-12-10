@@ -1,39 +1,39 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="从一张活动海报开始，练习提供资料、选择方案和检查成果。再按工作需要学习文字、图片、数据、PPT或视频，把方法带到下一件事。"><title>用 GPT 模拟一次 API 流程｜AI协同</title><link rel="stylesheet" href="../../../../assets/series.css"><script defer src="../../../../assets/series.js"></script></head><body class="deck"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">协</span>AI协同</a><nav aria-label="主导航"><a href="../../../index.html">全部课程</a><a href="../../../../glossary/index.html">术语库</a><a href="../../../../about/index.html">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置"><a href="../../../../index.html">首页</a> / <a href="../../../index.html">课程</a> / <a href="../../index.html">AI 协同快速入门实战课</a></div><div class="content-layout"><main id="main"><div class="deck-controls"><a href="../../lessons/api/index.html">返回连续阅读</a><button id="previous">上一节</button><span id="counter" aria-live="polite"></span><button id="next">下一节</button></div><section class="slide" id="slide-1"><h1 id="用-gpt-模拟一次-api-流程">用 GPT 模拟一次 API 流程</h1>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="先用一张宣传图理解想清楚、做出来、查结果、改到位，再亲手完成活动海报。按工作需要学习文字、图片、数据、PPT或视频，把判断方法带到下一件事。"><title>用 GPT 模拟一次 API 流程｜AI协同</title><link rel="stylesheet" href="../../../../assets/series.css"><script defer src="../../../../assets/series.js"></script></head><body class="deck"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">协</span>AI协同</a><nav aria-label="主导航"><a href="../../../index.html">全部课程</a><a href="../../../../glossary/index.html">术语库</a><a href="../../../../about/index.html">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置"><a href="../../../../index.html">首页</a> / <a href="../../../index.html">课程</a> / <a href="../../index.html">AI 协同快速入门实战课</a></div><div class="content-layout"><main id="main"><div class="deck-controls"><a href="../../lessons/api/index.html">返回连续阅读</a><button id="previous">上一节</button><span id="counter" aria-live="polite"></span><button id="next">下一节</button></div><section class="slide" id="slide-1"><h1 id="用-gpt-模拟一次-api-流程">用 GPT 模拟一次 API 流程</h1>
 <p>阶段：按需进阶 · 完成共同基础后按需选学 · 讲解与演示预算约50分钟，练习按自己的进度进行。</p>
 <p>你不需要为了认识 <a class="term-ref" data-term="api" data-title="API" data-brief="软件之间按约定请求功能、传递数据的接口。" href="../../../../glossary/index.html#api" aria-label="API：软件之间按约定请求功能、传递数据的接口。 查看完整词条">API</a> 先充值或配置密钥。我们用熟悉的活动资料模拟请求、响应、用量和失败恢复，理解什么时候接入才有必要。</p>
 <p>API 是程序或客户端访问服务的接口。本节所有状态码、凭据、用量和单价都是教学设定；业务正文由 GPT 协助编写，练习没有真实外部调用或消费。</p>
 <p><a href="../../materials/A02_读书会API/README.html">本课资料与练习</a> · <a href="../../index.html">学习目录</a> · <a href="../../../../glossary/index.html">概念速查</a></p>
 <p><a id="a0201-先看这件事是否需要接入8分钟"></a></p>
-</section><section class="slide" id="slide-2"><h2 id="先看这件事是否需要接入">先看这件事是否需要接入</h2>
+</section><section class="slide" id="slide-2"><h2 id="先看这件事是否需要接入"><span class="section-number">11.1 </span>先看这件事是否需要接入</h2>
 <p>我们已经会把事实卡写成到场说明。偶尔写一次，用现成对话产品就可以。假设以后要把同样的整理接进已有表单流程，你才需要认识API：客户端或程序通过接口，把输入交给服务，再接回结果。</p>
 <p>这次先用GPT模拟请求、返回、报错和停止。没有开通API也能跟做；课后能看懂这条流程，不能因此自称已经接通真实服务。真正接入时的账号、网络、权限和计费另行核对。</p>
 <p>用一句话说将来哪项工作需要接入。眼前没有这类需求，可以先跳过本专项，不必为了认识一个名词去开户。</p>
 <p>把任务写成“每次活动都根据同样字段生成一份到场说明”，我们才看见重复结构。但重复不自动意味着必须用 API：现有产品的模板或批量功能可能已经够用。比较的是输入规模、现有功能、编辑要求和维护成本，而不是接入本身显得更专业。</p>
 <p><a id="a0202-认识字段再看假设用量10分钟"></a></p>
-</section><section class="slide" id="slide-3"><h2 id="认识字段再看假设用量">认识字段，再看假设用量</h2>
+</section><section class="slide" id="slide-3"><h2 id="认识字段再看假设用量"><span class="section-number">11.2 </span>认识字段，再看假设用量</h2>
 <p>模型ID是请求中指定模型的名称。本课用SIM-GPT-CURRENT作占位名，真实服务不能拿它直接调用。密钥是验证调用身份的凭据，这次只保留“已配置、未撤销”的模拟状态，不填写真实密钥。</p>
 <p>先读中文四项就够：给了什么输入、返回哪段正文、错误在哪一层、用量怎样记录。JSON是把这些内容放进字段的写法，不要求背语法。body里有返回内容，usage里有用量，_teaching提醒这是模拟。</p>
 <p><a class="term-ref" data-term="token" data-title="Token" data-brief="模型处理内容时使用的计量单位。" href="../../../../glossary/index.html#token" aria-label="Token：模型处理内容时使用的计量单位。 查看完整词条">Token</a>是文本计量单位，不能按中文字数直接换算。我们给主任务设320输入、110输出，共430；这些是假设数字，不是测出了当前GPT用了多少。再按假设单价算一次费用，练习单位换算，不当真实账单。</p>
 <p>订阅提供某个产品的权益，API按具体服务的条件与用量使用，两者要分别核对。本轮在已有GPT入口演练，无新增外部API消费，也不再等待原来1元调用方案的批准。</p>
 <p>指出哪些内容由当前GPT写出，哪些数字是课程设定，把两类来源写进记录。</p>
 <p><a id="a0203-先用一份事实卡走正常流程12分钟"></a></p>
-</section><section class="slide" id="slide-4"><h2 id="先用一份事实卡走正常流程">先用一份事实卡走正常流程</h2>
+</section><section class="slide" id="slide-4"><h2 id="先用一份事实卡走正常流程"><span class="section-number">11.3 </span>先用一份事实卡走正常流程</h2>
 <p>将任务包的GPT模拟任务说明放进自己的已有对话，再提供读书会事实。让它报告当前模拟状态，展示请求和模拟返回，然后停下来等你检查。</p>
 <p>当前GPT已编写参考正文：已报名的读书会参与者，12月12日15:00–16:00，二楼讨论室，最多12人，携带一本书和笔记本。费用、电话和再次报名方式没有资料，保持未知。</p>
 <p>自己的措辞可以不同，但这几项要对齐。收到带字段的返回，不代表正文必然正确。先查业务事实，再看教学状态200与假设用量；记录同时保留模拟标记。</p>
 <p>本包教师脚本只回放已经写好的例子，不会在运行时联网或再次请求GPT。它能复现文件和状态规则，不能证明真实接口连通。学员无需运行脚本，按对话说明跟做即可。</p>
 <p>自己查一遍事实，再保存本人的模拟结果。只读了参考，就记录观看示范。</p>
 <p><a id="a0204-只改一个字段看看怎样恢复10分钟"></a></p>
-</section><section class="slide" id="slide-5"><h2 id="只改一个字段看看怎样恢复">只改一个字段，看看怎样恢复</h2>
+</section><section class="slide" id="slide-5"><h2 id="只改一个字段看看怎样恢复"><span class="section-number">11.4 </span>只改一个字段，看看怎样恢复</h2>
 <p>现在只把模型占位名改成SIM-WRONG-MODEL。输入事实和模拟凭据不变，例子给出教学400与模型名错误。它不是某个服务商真实返回的错误记录。</p>
 <p>找到这一处以后，只恢复原模型占位名，第三条记录回到教学200。再查正文和原输入，确认没有顺手改掉日期、人数或携带物。错误恢复需要留下依据，不只写一句“重试成功”。</p>
 <p>三条成功示例合计假设输入1000、输出340、总量1340；按假设输入2元/百万、输出8元/百万，得到0.00472元。这个数只属于练习。错误和拦截没有设用量，用null表示未设，不能推出真实失败请求都免费。</p>
 <p>解释错误位置、只改了什么、恢复后怎样复查，再独立算一遍假设账本。</p>
 <p><a id="a0205-换资料再区分两种停止10分钟"></a></p>
-</section><section class="slide" id="slide-6"><h2 id="换资料再区分两种停止">换资料，再区分两种停止</h2>
+</section><section class="slide" id="slide-6"><h2 id="换资料再区分两种停止"><span class="section-number">11.5 </span>换资料，再区分两种停止</h2>
 <p>先换成手作课事实，完成第四条正常模拟。活动、日期时段、楼层房间、人数和携带物都变了，不能只改标题。正文查完以后，再演练停止。</p>
 <p>第五条把模拟客户端配置移除，尝试停在客户端，没有服务端状态码和响应体。它表示这个客户端没有配置，不表示凭据已经撤销。</p>
 <p>第六条先重新选择同一教学占位凭据，再把它设为已撤销，例子给出教学401。恢复客户端配置不能让同一份已撤销凭据变回有效。这里没有动任何真实账户，只是把两个概念演练清楚。</p>
 <p>最后保存本人请求、模拟结果、假设用量和一次判断依据，分清观看、本人模拟与本人真实调用。以后若确有真实接入需求，再另做实际配置和用量检查；本课已经完成的范围是流程模拟。</p>
 <p>解释05为何没有服务端响应、06为何被模拟拒绝。未做的动作留空，不用参考代填本人记录。</p>
-</section></main></div></div><footer><div class="container"><strong>AI协同</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="../../../index.html">全部课程</a> · <a href="../../../../help/index.html">操作帮助</a> · <a href="../../../../glossary/index.html">概念速查</a></div></footer></body></html>
+</section></main></div></div><footer><div class="container"><strong>AI协同</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="../../../index.html">全部课程</a> · <a href="../../../../help/index.html">操作帮助</a> · <a href="../../../../glossary/index.html">概念速查</a> · <a href="../../../../author/index.html">作者改稿</a></div></footer></body></html>
