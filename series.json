@@ -52,5 +52,7 @@
       "from": "courses/ai-collaboration-basics/slides/start/index.html",
       "to": "courses/ai-foundations/slides/how-ai-works/index.html"
     }
-  ]
+  ],
+  "source_repository": "https://github.com/Murphy456/How-to-Use-LLM-Better",
+  "source_branch": "main"
 }

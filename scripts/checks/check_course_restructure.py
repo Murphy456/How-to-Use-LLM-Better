@@ -2,6 +2,7 @@
 import datetime as _series_datetime
 from zoneinfo import ZoneInfo as _SeriesZoneInfo
 from course_checks import verify_all, modules
+from reading import link_targets
 from pathlib import Path
 from urllib.parse import unquote
 import datetime
@@ -24,7 +25,7 @@ def check():
     for source in ROOT.rglob("*.md"):
         if ".git" in source.parts or "dist" in source.parts:
             continue
-        for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", source.read_text(encoding="utf-8")):
+        for target in link_targets(source.read_text(encoding="utf-8")):
             if re.match(r"^[a-zA-Z][a-zA-Z\d+.-]*:", target) or target.startswith("#"):
                 continue
             target = unquote(target.split("#")[0])

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "check_a02_simulation.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_b02_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_course_restructure.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_d01_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_i01_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_p01_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_v01_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_w01_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  },
+  {
+    "name": "check_w02_materials.py",
+    "exit_code": 0,
+    "errors": [],
+    "stderr": ""
+  }
+]

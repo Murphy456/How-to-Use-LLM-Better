@@ -18,6 +18,7 @@
 
 ## 维护入口
 
+- [作者改稿、随文素材与本地预览](docs/authoring.md)
 - [构建、检查、发布与回退](docs/series-maintenance.md)
 - [先导课与术语库规格](docs/superpowers/specs/2026-12-09-foundations-and-glossary.md)
 - [系列结构规格](docs/superpowers/specs/2026-12-09-ai-collaboration-series-repository-and-site.md)

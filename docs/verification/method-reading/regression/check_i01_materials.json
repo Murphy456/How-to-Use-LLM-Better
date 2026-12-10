@@ -1,0 +1,89 @@
+{
+  "command": "python scripts/checks/check_i01_materials.py",
+  "exit_code": 0,
+  "result": {
+    "checked_on": "2026-12-10",
+    "date": "2026-12-01",
+    "scope": "实际SVG/JPG、素材与局部源文件修改复现",
+    "files": [
+      {
+        "name": "竖版_修改前",
+        "export_size": [
+          1080,
+          1440
+        ],
+        "copy_matches": true,
+        "photo_exists": true,
+        "copy_within_canvas": true
+      },
+      {
+        "name": "竖版_参考定稿",
+        "export_size": [
+          1080,
+          1440
+        ],
+        "copy_matches": true,
+        "photo_exists": true,
+        "copy_within_canvas": true
+      },
+      {
+        "name": "横版_门店屏",
+        "export_size": [
+          1920,
+          1080
+        ],
+        "copy_matches": true,
+        "photo_exists": true,
+        "copy_within_canvas": true
+      },
+      {
+        "name": "迁移_竖版参考",
+        "export_size": [
+          1080,
+          1440
+        ],
+        "copy_matches": true,
+        "photo_exists": true,
+        "copy_within_canvas": true
+      },
+      {
+        "name": "迁移_横版参考",
+        "export_size": [
+          1920,
+          1080
+        ],
+        "copy_matches": true,
+        "photo_exists": true,
+        "copy_within_canvas": true
+      }
+    ],
+    "local_edit": {
+      "copy_preserved": true,
+      "render_matches_final": true,
+      "method": "程序修改SVG、保存重读、Inkscape打开渲染"
+    },
+    "reading_sizes": {
+      "portrait": [
+        360,
+        480
+      ],
+      "landscape": [
+        960,
+        540
+      ]
+    },
+    "lesson_codes": [
+      "同一张图，要给谁在哪里看",
+      "比较方案时，问它能不能承担这份工作",
+      "把文字留在能继续改的地方",
+      "改小范围，也要检查旁边有没有跟着变",
+      "横过来以后，重新安排阅读顺序"
+    ],
+    "errors": [],
+    "limits": [
+      "杯子移除与纹理变化通过人工查看照片判定，非像素不变证明",
+      "桌面阅读大小视觉QA另记，不代表真实手机平台或门店屏幕",
+      "学员编辑器GUI与账号套餐未实测"
+    ]
+  }
+}

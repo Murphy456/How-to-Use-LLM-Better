@@ -1,0 +1,31 @@
+{
+  "command": "python scripts/checks/check_b02_materials.py",
+  "exit_code": 0,
+  "result": {
+    "checked_on": "2026-12-10",
+    "date": "2026-12-01",
+    "scope": "B02讲稿与静态参考文件",
+    "lesson_codes": [
+      "把刚才的动作连起来",
+      "人和工具怎样分工",
+      "先找原因，再改一处",
+      "什么时候换工具，什么时候接着做",
+      "给下次留下做法"
+    ],
+    "reference_change": {
+      "from": "14:00—16:00",
+      "to": "15:00—17:00",
+      "other_svg_content_unchanged": true
+    },
+    "png_dimensions": [
+      1080,
+      1440
+    ],
+    "errors": [],
+    "limits": [
+      "参考PNG由Inkscape从SVG构建",
+      "未执行浏览器新时间练习",
+      "未验证零基础学员独立完成或讲课实际时长"
+    ]
+  }
+}

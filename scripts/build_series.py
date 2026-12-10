@@ -1,6 +1,6 @@
 """Build a registered series from explicit sources; no network or model calls."""
 from pathlib import Path
-from urllib.parse import urlsplit, unquote
+from urllib.parse import urlsplit, unquote, quote
 from html.parser import HTMLParser
 import html
 import hashlib
@@ -11,6 +11,8 @@ import shutil
 import subprocess
 from course_text import visible_names
 from terminology import Terminology
+from reading import outline, number_headings
+from materials import Materials
 
 ROOT=Path(__file__).resolve().parents[1]
 H=html.escape
@@ -53,6 +55,17 @@ def load_series(root):
         catalog=read_json(inside(root,str(path.parent.relative_to(root)/course['catalog'])))
         if catalog.get('schema_version')!=2:raise ValueError('不支持的章节目录版本')
         units=catalog['modules']
+        if catalog.get('titles_from_source'):
+            for unit in units:
+                headings=outline(inside(root,unit['source']).read_text(encoding='utf-8'))
+                titles=[h['title'] for h in headings if h['level']==1]
+                if len(titles)!=1:raise ValueError('每章正文需要一个一级标题：'+unit['source'])
+                unit['title']=titles[0]
+                sections=[h['title'] for h in headings if h['level']==2]
+                budgets=unit.get('sections',[])
+                if budgets and len(budgets)!=len(sections):raise ValueError('小节数改变，请同步教学预算条目：'+unit['source'])
+                for budget,title in zip(budgets,sections):budget['title']=title
+        for number,unit in enumerate(units,1):unit['number']=number
         if not units:raise ValueError('已发布课程没有章节')
         ids={u['id'] for u in units};unit_slugs=[u['slug'] for u in units]
         if len(ids)!=len(units) or len(set(unit_slugs))!=len(units):raise ValueError('章节标识重复')
@@ -125,7 +138,7 @@ def validate_output_routes(root,series,courses):
             if Path(route) in Path(known).parents or Path(known) in Path(route).parents:
                 raise ValueError('发布文件和目录冲突：'+route)
         destinations[route]=source
-    for route in ('index.html','courses/index.html','about/index.html','sitemap.xml','build-manifest.json','compatibility.json','.nojekyll','assets/series.css','assets/series.js'):
+    for route in ('index.html','courses/index.html','about/index.html','author/index.html','sitemap.xml','build-manifest.json','compatibility.json','.nojekyll','assets/series.css','assets/series.js'):
         claim(route,'generated:'+route)
     if series.get('glossary'):claim('glossary/index.html','generated:glossary')
     if series.get('concept_guide'):claim('glossary/guide/index.html','generated:concept-guide')
@@ -200,6 +213,7 @@ class Renderer:
                     self.routes[inside(root,old)]=intro
                     self.routes[new_source]=intro
         self.routes[root/'README.md']='index.html'
+        self.materials=Materials(root,self.routes,self.resolve,self.render_markdown)
     def write(self,route,text):
         path=inside(self.out,route);path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text,encoding='utf-8')
         if path.suffix=='.html':self.pages.append(route)
@@ -227,11 +241,20 @@ class Renderer:
         if parsed.query:result+='?'+parsed.query
         if parsed.fragment:result+='#'+parsed.fragment
         return result
-    def markdown(self,source,output):
-        text=visible_names(source.read_text(encoding='utf-8'))
+    def render_markdown(self,text,source,output):
+        text=visible_names(text)
         text=re.sub(r'\[([^\]]*)\]\(([^\n)]+)\)',lambda m:'['+m[1]+']('+self.resolve(m[2],source,output)+')',text)
-        result=render(text)
+        return render(text)
+    def markdown(self,source,output):
+        text=self.materials.expand(source.read_text(encoding='utf-8'),source,output)
+        result=self.render_markdown(text,source,output)
         return self.glossary.annotate(result,output) if self.glossary else result
+    def validate_materials(self):
+        for course in self.courses:
+            sources=[(inside(self.root,u['source']),lesson_route(course,u)) for u in course['modules']]
+            sources += [(inside(self.root,r['source']),r['route']) for r in course['resources_data'] if r['source'].endswith('.md')]
+            for source,route in sources:
+                self.materials.expand(source.read_text(encoding='utf-8'),source,route)
     def validate_redirect_fragments(self):
         sources={};decks=set();cache={}
         for course in self.courses:
@@ -266,13 +289,13 @@ class Renderer:
             intro=f"courses/{course['slug']}/index.html"
             crumbs+=f' / <a href="{url("courses/index.html")}">课程</a> / <a href="{url(intro)}">{H(course["title"])}</a>'
         if unit:
-            crumbs+=' / '+H(unit['title'])
-            links=''.join(f'<a {"aria-current=page" if u["id"]==unit["id"] else ""} href="{url(lesson_route(course,u))}"><small>{H(u["stage"])}</small>{H(u["title"])}</a>' for u in course['modules'])
-            sidebar=f'<aside class="chapters"><details open><summary>课程目录</summary><nav aria-label="课程目录">{links}</nav></details></aside>'
+            crumbs+=f' / 第{unit["number"]}章 '+H(unit['title'])
+            links=''.join(f'<a {"aria-current=page" if u["id"]==unit["id"] else ""} href="{url(lesson_route(course,u))}"><span class="chapter-number">{u["number"]}</span><span><small>{H(u["stage"])}</small>{H(u["title"])}</span></a>' for u in course['modules'])
+            sidebar=f'<aside class="chapters"><details open><summary>课程目录 · 共{len(course["modules"])}章</summary><nav aria-label="课程目录">{links}</nav></details></aside>'
             headings=re.findall(r'<h([23]) id="([^"]+)"[^>]*>(.*?)</h[23]>',body,re.S)
             toc='<aside class="toc"><details open><summary>本章目录</summary><nav aria-label="本章目录">'+''.join(f'<a href="#{H(i)}">{re.sub("<[^>]+>","",t)}</a>' for _,i,t in headings)+'</nav></details></aside>'
         description=course['summary'] if course else '学习与AI协作，把方法用在真实任务中。'
-        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{H(description,quote=True)}"><title>{H(title)}｜{H(self.series['name'])}</title><link rel="stylesheet" href="{url('assets/series.css')}"><script defer src="{url('assets/series.js')}"></script></head><body class="{'deck' if deck else 'reader' if unit else 'page'}"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="{url('index.html')}"><span class="brand-mark" aria-hidden="true">协</span>{H(self.series['name'])}</a><nav aria-label="主导航"><a href="{url('courses/index.html')}">全部课程</a><a href="{url('glossary/index.html')}">术语库</a><a href="{url('about/index.html')}">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置">{crumbs}</div><div class="{'reading-layout' if unit else 'content-layout'}">{sidebar}<main id="main">{body}</main>{toc}</div></div><footer><div class="container"><strong>{H(self.series['name'])}</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="{url('courses/index.html')}">全部课程</a> · <a href="{url('help/index.html')}">操作帮助</a> · <a href="{url('glossary/index.html')}">概念速查</a></div></footer></body></html>'''
+        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{H(description,quote=True)}"><title>{H(title)}｜{H(self.series['name'])}</title><link rel="stylesheet" href="{url('assets/series.css')}"><script defer src="{url('assets/series.js')}"></script></head><body class="{'deck' if deck else 'reader' if unit else 'page'}"><a class="skip" href="#main">跳到正文</a><header class="site-header"><div class="header-inner"><a class="brand" href="{url('index.html')}"><span class="brand-mark" aria-hidden="true">协</span>{H(self.series['name'])}</a><nav aria-label="主导航"><a href="{url('courses/index.html')}">全部课程</a><a href="{url('glossary/index.html')}">术语库</a><a href="{url('about/index.html')}">关于</a></nav></div></header><div class="container"><div class="breadcrumbs" aria-label="当前位置">{crumbs}</div><div class="{'reading-layout' if unit else 'content-layout'}">{sidebar}<main id="main">{body}</main>{toc}</div></div><footer><div class="container"><strong>{H(self.series['name'])}</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="{url('courses/index.html')}">全部课程</a> · <a href="{url('help/index.html')}">操作帮助</a> · <a href="{url('glossary/index.html')}">概念速查</a> · <a href="{url('author/index.html')}">作者改稿</a></div></footer></body></html>'''
     def card(self,course,route):
         target=relative(f"courses/{course['slug']}/index.html",route)
         tags=''.join('<span class="tag">'+H(t)+'</span>' for t in course['topics'][:3])+f'<span class="tag">{H(course["level"])}</span>'
@@ -297,7 +320,7 @@ class Renderer:
         route=f"courses/{c['slug']}/index.html";units=c['modules']
         groups={}
         for u in units:groups.setdefault(u['stage'],[]).append(u)
-        directory=''.join(f'<section class="chapter-group"><h3>{H(stage)}</h3>'+''.join(f'<a class="chapter-row" href="{H(relative(lesson_route(c,u),route))}"><span>{H(u["title"])}</span><small>{H(u.get("scenario","进入正文"))} →</small></a>' for u in us)+'</section>' for stage,us in groups.items())
+        directory=''.join(f'<section class="chapter-group"><h3>{H(stage)}</h3>'+''.join(f'<a class="chapter-row" href="{H(relative(lesson_route(c,u),route))}"><span>第{u["number"]}章　{H(u["title"])}</span><small>{H(u.get("scenario","进入正文"))} →</small></a>' for u in us)+'</section>' for stage,us in groups.items())
         first=next((u for u in units if u['slug']==c.get('start_unit')),units[0]);start=relative(lesson_route(c,first),route)
         guide=next((u for u in units if u['slug']==c.get('guide_unit')),None)
         guide_link=('<a href="'+H(relative(lesson_route(c,guide),route))+'">先看简短导读</a>') if guide else ''
@@ -311,6 +334,7 @@ class Renderer:
     def lesson(self,c,u):
         route=lesson_route(c,u);content=self.markdown(inside(self.root,u['source']),route)
         content=re.sub(r'^<h1[^>]*>.*?</h1>','',content,count=1,flags=re.S)
+        content=number_headings(content,u['number'])
         deck=lesson_route(c,u,True)
         actions=f'<a href="{H(relative(deck,route))}">用课件方式阅读</a> · <a href="{H(relative(f"courses/{c["slug"]}/materials/index.html",route))}">课程资料</a>'
         if u.get('task'):
@@ -322,11 +346,12 @@ class Renderer:
         index=c['modules'].index(u);pager='<nav class="pager" aria-label="章节翻页">'
         for label,n in [('上一章',index-1),('下一章',index+1)]:
             if 0<=n<len(c['modules']):
-                other=c['modules'][n];pager+=f'<a href="{H(relative(lesson_route(c,other),route))}"><small>{label}</small>{H(other["title"])}</a>'
+                other=c['modules'][n];pager+=f'<a href="{H(relative(lesson_route(c,other),route))}"><small>{label} · 第{other["number"]}章</small>{H(other["title"])}</a>'
         pager+='</nav>'
-        body=f'<div class="lesson-heading"><p class="eyebrow">{H(u["stage"])}</p><h1>{H(u["title"])}</h1><div class="reader-actions">{actions}</div></div><article class="prose">{content}</article>{pager}'
+        author=relative('author/index.html',route)+'#'+c['slug']+'--'+u['slug']
+        body=f'<div class="lesson-heading"><p class="eyebrow">第{u["number"]}章 / 共{len(c["modules"])}章 · {H(u["stage"])}</p><h1>{H(u["title"])}</h1><div class="reader-actions">{actions}</div></div><article class="prose">{content}</article>{pager}<p class="author-link"><a href="{H(author)}">作者改稿：编辑本章</a></p>'
         self.write(route,self.layout(u['title'],body,route,c,u))
-        content=self.markdown(inside(self.root,u['source']),deck)
+        content=number_headings(self.markdown(inside(self.root,u['source']),deck),u['number'])
         chunks=[x for x in re.split(r'(?=<h2\b)',content) if x.strip()]
         slides=''.join(f'<section class="slide" id="slide-{i+1}">{part}</section>' for i,part in enumerate(chunks))
         controls=f'<div class="deck-controls"><a href="{H(relative(route,deck))}">返回连续阅读</a><button id="previous">上一节</button><span id="counter" aria-live="polite"></span><button id="next">下一节</button></div>'
@@ -364,6 +389,31 @@ class Renderer:
         for key,title in [('help','操作帮助'),('glossary','概念速查')]:
             route=key+'/index.html'
             if route not in done:self.write(route,self.layout(title,f'<h1>{title}</h1><p>请从课程相关任务查阅所需帮助。</p>',route))
+    def author_page(self):
+        route='author/index.html'
+        repository=self.series.get('source_repository','https://github.com/Murphy456/How-to-Use-LLM-Better')
+        branch=self.series.get('source_branch','main')
+        body='<h1>作者改稿</h1><p class="lead">找到课程和小节，修改原稿中的那一段，再预览和发布。阅读页与课件来自同一份正文。</p>'
+        body+='<p>改普通段落、章节标题或小节标题，只需修改正文；增删章节、调整顺序和阶段时再改课程目录。网页中的章号与小节号自动生成。</p>'
+        guide=repository+'/blob/'+quote(branch,safe='')+'/docs/authoring.md'
+        body+=f'<p><a href="{H(guide)}">查看完整改稿、预览与发布步骤</a>。在 GitHub 编辑时，建议先保存到新分支，检查预览后合并；保存原稿并不等于已更新线上页面。</p>'
+        for course in self.courses:
+            body+='<h2>'+H(course['title'])+'</h2>'
+            for unit in course['modules']:
+                source=inside(self.root,unit['source'])
+                file=quote(unit['source'],safe='/')
+                blob=repository+'/blob/'+quote(branch,safe='')+'/'+file
+                edit=repository+'/edit/'+quote(branch,safe='')+'/'+file
+                headings=outline(source.read_text(encoding='utf-8'))
+                section=subsection=0;rows=[]
+                for heading in headings:
+                    if heading['level']==1:continue
+                    if heading['level']==2:section+=1;subsection=0;label=f'{unit["number"]}.{section}'
+                    else:subsection+=1;label=f'{unit["number"]}.{section}.{subsection}'
+                    rows.append(f'<li><a href="{H(blob)}#L{heading["line"]}">{label} {H(heading["title"])}</a> <small>原稿第{heading["line"]}行</small></li>')
+                reader=H(relative(lesson_route(course,unit),route))
+                body+=f'<section class="author-chapter" id="{course["slug"]}--{unit["slug"]}"><h3>第{unit["number"]}章　{H(unit["title"])}</h3><p><a href="{reader}">阅读本章</a> · <a href="{H(edit)}">在 GitHub 编辑正文</a> · <a href="{H(blob)}">查看原稿</a></p><p><code>{H(unit["source"])}</code></p><details><summary>按小节定位原文</summary><ul>'+''.join(rows)+'</ul></details></section>'
+        self.write(route,self.layout('作者改稿','<article class="prose">'+body+'</article>',route))
     def redirect(self,old,target,items=None,anchor_map=None):
         items=items or [];anchor_map=anchor_map or {}
         dest=inside(self.out,target.split('#')[0]).read_text()
@@ -425,7 +475,7 @@ class Renderer:
     def run(self):
         for c in self.courses:
             for u in c['modules']:self.lesson(c,u)
-        self.resources();self.discovery();self.aliases()
+        self.resources();self.discovery();self.author_page();self.aliases()
         site=self.root/'site'
         for name in ('series.css','series.js'):
             source=site/name;destination=self.out/'assets'/name;destination.parent.mkdir(exist_ok=True)
@@ -438,6 +488,7 @@ class Renderer:
         self.write('.nojekyll','')
         sources={self.root/'series.json',Path(__file__).resolve(),Path(__file__).with_name('course_text.py').resolve()}
         sources.add(Path(__file__).with_name('terminology.py').resolve())
+        sources.update(Path(__file__).with_name(name).resolve() for name in ('reading.py','materials.py'))
         if self.glossary:sources.add(self.glossary.path)
         if self.series.get('concept_guide'):sources.add(inside(self.root,self.series['concept_guide']))
         sources.update(self.root/'site'/name for name in ('series.css','series.js') if (self.root/'site'/name).exists())
@@ -457,6 +508,7 @@ def build(root=ROOT,output=None):
     if out==root or root.is_relative_to(out) or (out.is_relative_to(root) and out!=root/'dist'):raise ValueError('输出必须为仓库dist或仓库外独立目录')
     series,courses=load_series(root)
     renderer=Renderer(root,out,series,courses)
+    renderer.validate_materials()
     renderer.validate_redirect_fragments()
     if out.exists() and any(out.iterdir()) and not (out/'build-manifest.json').is_file():
         raise ValueError('非空输出目录缺少构建标记，请使用独立输出目录')

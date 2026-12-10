@@ -1,0 +1,6 @@
+{
+  "command": "python scripts/author.py preview --port 8765",
+  "http_status": 200,
+  "has_source_editor": true,
+  "has_method_opening": true
+}

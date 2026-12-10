@@ -5,7 +5,6 @@
     {
       "id": "foundation-how-ai-works",
       "slug": "how-ai-works",
-      "title": "AI 为什么能回答，也为什么会答错",
       "stage": "理解AI",
       "source": "courses/ai-foundations/lessons/how-ai-works.md",
       "sections": [],
@@ -16,7 +15,6 @@
     {
       "id": "foundation-models-and-tools",
       "slug": "models-and-tools",
-      "title": "分清模型、产品、工具和智能体",
       "stage": "理解AI",
       "source": "courses/ai-foundations/lessons/models-and-tools.md",
       "sections": [],
@@ -29,7 +27,6 @@
     {
       "id": "foundation-choose-an-entry",
       "slug": "choose-an-entry",
-      "title": "按任务选择入口，先试最容易卡住的一步",
       "stage": "选择工具",
       "source": "courses/ai-foundations/lessons/choose-an-entry.md",
       "sections": [],
@@ -42,7 +39,6 @@
     {
       "id": "foundation-inputs-and-dialogue",
       "slug": "inputs-and-dialogue",
-      "title": "把资料和要求交清楚，让对话接得上",
       "stage": "准备协作",
       "source": "courses/ai-foundations/lessons/inputs-and-dialogue.md",
       "sections": [],
@@ -55,7 +51,6 @@
     {
       "id": "foundation-files-and-checks",
       "slug": "files-and-checks",
-      "title": "拿到真正能用的文件",
       "stage": "交付文件",
       "source": "courses/ai-foundations/lessons/files-and-checks.md",
       "sections": [],
@@ -68,7 +63,6 @@
     {
       "id": "foundation-first-practice",
       "slug": "first-practice",
-      "title": "做一次起步练习，判断自己还缺哪一步",
       "stage": "起步练习",
       "source": "courses/ai-foundations/lessons/first-practice.md",
       "sections": [],
@@ -79,5 +73,6 @@
       "scenario": "设备领取通知的新委托",
       "task": "courses/ai-foundations/materials/起步练习与自检.md"
     }
-  ]
+  ],
+  "titles_from_source": true
 }
