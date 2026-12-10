@@ -1,0 +1,216 @@
+{
+  "command": "python scripts/checks/check_w02_materials.py",
+  "exit_code": 0,
+  "result": {
+    "checked_on": "2026-12-10",
+    "date": "2026-12-01",
+    "scope": "实际DOCX公式独立求解与编辑重开、PDF内容与分页",
+    "questions": [
+      {
+        "task": "reference",
+        "id": 1,
+        "solution": "12",
+        "left": "19",
+        "right": "19",
+        "steps_equivalent": true,
+        "source": "S1"
+      },
+      {
+        "task": "reference",
+        "id": 2,
+        "solution": "6",
+        "left": "15",
+        "right": "15",
+        "steps_equivalent": true,
+        "source": "S2"
+      },
+      {
+        "task": "reference",
+        "id": 3,
+        "solution": "7",
+        "left": "27",
+        "right": "27",
+        "steps_equivalent": true,
+        "source": "S3"
+      },
+      {
+        "task": "reference",
+        "id": 4,
+        "solution": "7",
+        "left": "39",
+        "right": "39",
+        "steps_equivalent": true,
+        "source": "S3"
+      },
+      {
+        "task": "reference",
+        "id": 5,
+        "solution": "16",
+        "left": "5",
+        "right": "5",
+        "steps_equivalent": true,
+        "source": "S4"
+      },
+      {
+        "task": "reference",
+        "id": 6,
+        "solution": "17",
+        "left": "7",
+        "right": "7",
+        "steps_equivalent": true,
+        "source": "S4"
+      },
+      {
+        "task": "reference",
+        "id": 7,
+        "solution": "7",
+        "left": "13",
+        "right": "13",
+        "steps_equivalent": true,
+        "source": "S3"
+      },
+      {
+        "task": "reference",
+        "id": 8,
+        "solution": "6",
+        "left": "18/5",
+        "right": "18/5",
+        "steps_equivalent": true,
+        "source": "S4"
+      },
+      {
+        "task": "transfer",
+        "id": 1,
+        "solution": "15",
+        "left": "24",
+        "right": "24",
+        "steps_equivalent": true,
+        "source": "S1"
+      },
+      {
+        "task": "transfer",
+        "id": 2,
+        "solution": "7",
+        "left": "29",
+        "right": "29",
+        "steps_equivalent": true,
+        "source": "S2"
+      },
+      {
+        "task": "transfer",
+        "id": 3,
+        "solution": "9",
+        "left": "26",
+        "right": "26",
+        "steps_equivalent": true,
+        "source": "S3"
+      },
+      {
+        "task": "transfer",
+        "id": 4,
+        "solution": "8",
+        "left": "49",
+        "right": "49",
+        "steps_equivalent": true,
+        "source": "S3"
+      },
+      {
+        "task": "transfer",
+        "id": 5,
+        "solution": "14",
+        "left": "3",
+        "right": "3",
+        "steps_equivalent": true,
+        "source": "S4"
+      },
+      {
+        "task": "transfer",
+        "id": 6,
+        "solution": "10",
+        "left": "8",
+        "right": "8",
+        "steps_equivalent": true,
+        "source": "S4"
+      },
+      {
+        "task": "transfer",
+        "id": 7,
+        "solution": "11",
+        "left": "31",
+        "right": "31",
+        "steps_equivalent": true,
+        "source": "S3"
+      },
+      {
+        "task": "transfer",
+        "id": 8,
+        "solution": "8",
+        "left": "24/5",
+        "right": "24/5",
+        "steps_equivalent": true,
+        "source": "S4"
+      }
+    ],
+    "files": [
+      {
+        "name": "一元一次方程_练习卷",
+        "pdf_pages": 2,
+        "native_math": 8,
+        "native_fractions": 3,
+        "formula_edit_roundtrip": {
+          "method": "python-docx",
+          "passed": true
+        }
+      },
+      {
+        "name": "一元一次方程_答案与解析",
+        "pdf_pages": 2,
+        "native_math": 25,
+        "native_fractions": 3,
+        "formula_edit_roundtrip": {
+          "method": "python-docx",
+          "passed": true
+        }
+      },
+      {
+        "name": "换题迁移_练习卷",
+        "pdf_pages": 2,
+        "native_math": 8,
+        "native_fractions": 3,
+        "formula_edit_roundtrip": {
+          "method": "python-docx",
+          "passed": true
+        }
+      },
+      {
+        "name": "换题迁移_答案与解析",
+        "pdf_pages": 2,
+        "native_math": 25,
+        "native_fractions": 3,
+        "formula_edit_roundtrip": {
+          "method": "python-docx",
+          "passed": true
+        }
+      },
+      {
+        "name": "第6题_错误与修订",
+        "pdf_pages": 1,
+        "native_math": 7,
+        "intentional_error_checked": true
+      }
+    ],
+    "lesson_codes": [
+      "先缩小到这一次要练什么",
+      "资料要能找回去，题目要知道练什么",
+      "先试一行最容易坏的公式",
+      "答案写得顺，也要重新算",
+      "打开要发出去的文件，再换一组题"
+    ],
+    "errors": [],
+    "limits": [
+      "符号求解用于本组自编方程，不替代教师判断实际教学适用性",
+      "DOCX修改重开为程序操作，编辑器界面由学员自行实测",
+      "视觉QA另记；纸张试打、网页录屏与真人教学未做"
+    ]
+  }
+}

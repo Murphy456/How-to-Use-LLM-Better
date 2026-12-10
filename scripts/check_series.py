@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from urllib.parse import unquote,urlsplit
 import hashlib,json,re
 from build_series import ROOT,load_series,lesson_route
+from reading import outline
 
 class Document(HTMLParser):
     def __init__(self,text):
@@ -11,7 +12,7 @@ class Document(HTMLParser):
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if a.get('id'):self.ids.add(a['id'])
-        for key in ('href','src','poster','xlink:href'):
+        for key in ('href','src','poster','xlink:href') + (('data',) if tag=='object' else ()):
             if a.get(key):self.links.append(a[key])
         if tag in ('script','style','pre','code'):self.ignore+=1
         if not self.ignore:
@@ -77,7 +78,7 @@ def check(root=ROOT,output=None):
             source=root/unit['source'];text=source.read_text()
             if not re.search(r'^# '+re.escape(unit['title'])+'$',text,re.M):error('正文与目录名称不一致：'+unit['title'])
             if unit.get('sections'):
-                if re.findall(r'^## (.+)$',text,re.M)!=[s['title'] for s in unit['sections']]:error('小节不一致：'+unit['title'])
+                if [h['title'] for h in outline(text) if h['level']==2]!=[s['title'] for s in unit['sections']]:error('小节不一致：'+unit['title'])
                 if sum(s['minutes'] for s in unit['sections'])!=unit['planned_minutes']:error('教学预算不一致：'+unit['title'])
         for resource in course['resources_data']:
             if not (out/resource['route']).is_file():error('公开资料缺失：'+resource['source'])

@@ -100,4 +100,75 @@ class SeriesBuild(unittest.TestCase):
         with self.assertRaises(ValueError):build(self.root,out)
         self.assertEqual((out/'keep.txt').read_text(),'last good build')
 
+    def test_reader_numbers_follow_each_course_order_and_keep_heading_links(self):
+        path=self.root/'courses/first/lesson.md'
+        path.write_text('# first章节\n\n## 检查成果\n\n### 打开文件\n\n查看。\n')
+        out=self.root/'dist';build(self.root,out)
+        page=(out/'courses/first/lessons/task/index.html').read_text()
+        self.assertIn('第1章 / 共1章',page)
+        self.assertIn('id="检查成果"><span class="section-number">1.1 ',page)
+        self.assertIn('id="打开文件"><span class="section-number">1.1.1 ',page)
+        self.assertIn('href="#检查成果">1.1 检查成果',page)
+        second=(out/'courses/second/lessons/task/index.html').read_text()
+        self.assertIn('第1章 / 共1章',second)
+        author=(out/'author/index.html').read_text()
+        self.assertIn('first--task',author);self.assertIn('lesson.md#L3',author)
+        self.assertIn('/edit/main/courses/first/lesson.md',author)
+
+    def test_editing_one_source_updates_title_outline_body_and_slides(self):
+        path=self.root/'courses/first/catalog.json';data=json.loads(path.read_text())
+        data['titles_from_source']=True;data['modules'][0].pop('title')
+        data['modules'][0]['sections']=[{'minutes':5}];data['modules'][0]['planned_minutes']=5
+        path.write_text(json.dumps(data))
+        source=self.root/'courses/first/lesson.md'
+        source.write_text('# 修改后的章名\n\n## 修改后的小节\n\n这一段是改稿结果。\n\n```md\n## 示例中的标题\n```\n')
+        out=self.root/'dist';build(self.root,out)
+        for route in ('courses/first/index.html','courses/first/lessons/task/index.html','courses/first/slides/task/index.html','author/index.html'):
+            self.assertIn('修改后的章名',(out/route).read_text())
+        for kind in ('lessons','slides'):
+            page=(out/f'courses/first/{kind}/task/index.html').read_text()
+            self.assertIn('这一段是改稿结果',page);self.assertIn('1.1 ',page)
+        from check_series import check
+        # The checker also derives headings from Markdown, excluding fenced examples.
+        self.assertEqual(check(self.root,out)['errors'],[])
+
+    def test_included_text_and_media_render_in_place_with_correct_relative_paths(self):
+        p=self.root/'courses/first'
+        (p/'input.md').write_text('# 委托资料\n\n## 消息\n\n带上两本书。[查看要求](#要求)\n\n## 要求\n\n别漏地点。\n')
+        (p/'demo.mp4').write_bytes(b'test fixture')
+        (p/'sample.pdf').write_bytes(b'test fixture')
+        (p/'desk.html').write_text('<html><body>编辑区</body></html>')
+        resources=[{'source':'courses/first/'+name,'route':'courses/first/materials/'+name.replace('.md','.html')} for name in ('input.md','demo.mp4','sample.pdf','desk.html')]
+        (p/'resources.json').write_text(json.dumps({'resources':resources}))
+        (p/'lesson.md').write_text('# first章节\n\n## 接任务\n\n{{include:input.md#消息}}\n\n![示意视频](demo.mp4)\n\n![题卷](sample.pdf)\n\n![编辑海报](desk.html)\n')
+        out=self.root/'dist';build(self.root,out)
+        page=(out/'courses/first/lessons/task/index.html').read_text()
+        self.assertIn('带上两本书',page);self.assertIn('material-text',page)
+        self.assertIn('../../materials/input.html#要求',page)
+        self.assertIn('<video controls preload="none"',page)
+        self.assertIn('src="../../materials/demo.mp4"',page)
+        self.assertIn('data="../../materials/sample.pdf"',page)
+        self.assertIn('allow-downloads',page);self.assertIn('单独打开或保存',page)
+        self.assertNotIn('1.2 ',page)
+        from check_series import check
+        self.assertEqual(check(self.root,out)['errors'],[])
+
+    def test_invalid_or_circular_material_preserves_the_previous_preview(self):
+        from author import preview_build
+        out=self.root/'dist';preview_build(self.root);before=(out/'index.html').read_bytes()
+        source=self.root/'courses/first/lesson.md'
+        source.write_text('# first章节\n\n{{include:missing.md}}\n')
+        with self.assertRaisesRegex(ValueError,'未登记'):preview_build(self.root)
+        self.assertEqual((out/'index.html').read_bytes(),before)
+        source.write_text('# first章节\n\n{{include:lesson.md}}\n')
+        with self.assertRaisesRegex(ValueError,'循环'):preview_build(self.root)
+        self.assertEqual((out/'index.html').read_bytes(),before)
+
+    def test_author_can_find_an_exact_paragraph_without_searching_generated_html(self):
+        from author import locate
+        path=self.root/'courses/first/lesson.md';path.write_text('# first章节\n\n需要改的独特段落。\n')
+        matches=locate(self.root,'独特段落')
+        self.assertEqual(len(matches),1)
+        self.assertEqual(matches[0][3:5],('courses/first/lesson.md',3))
+
 if __name__=='__main__':unittest.main()

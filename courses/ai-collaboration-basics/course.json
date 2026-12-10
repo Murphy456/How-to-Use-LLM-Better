@@ -2,7 +2,7 @@
   "schema_version": 1,
   "slug": "ai-collaboration-basics",
   "title": "AI 协同快速入门实战课",
-  "summary": "从一张活动海报开始，练习提供资料、选择方案和检查成果。再按工作需要学习文字、图片、数据、PPT或视频，把方法带到下一件事。",
+  "summary": "先用一张宣传图理解想清楚、做出来、查结果、改到位，再亲手完成活动海报。按工作需要学习文字、图片、数据、PPT或视频，把判断方法带到下一件事。",
   "level": "入门",
   "topics": [
     "通用协同",
@@ -27,10 +27,11 @@
     "配套资料"
   ],
   "status": "published",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "catalog": "catalog.json",
   "resources": "meta/resources.json",
-  "start_unit": "poster",
-  "learning_path": "先做一项共同基础任务，再回看方法。按工作需要选择专项，最后换一份资料自己完成。基础概念与操作另见独立先导课，已有基础者可直接开始；各专项不要求全部学完。",
-  "guide_course": "ai-foundations"
+  "start_unit": "experience",
+  "learning_path": "从方法开篇看清四步怎样配合，再用活动海报实战，随后回看排错与改稿。按工作需要选择专项，最后换资料自己完成。基础认知和操作可先补独立先导课；各专项不要求全部学完。",
+  "guide_course": "ai-foundations",
+  "start_label": "从四步方法开始 →"
 }

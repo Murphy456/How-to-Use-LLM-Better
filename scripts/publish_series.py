@@ -7,7 +7,7 @@ from check_series import check
 def git(*args,env=None):
     return subprocess.check_output(['git',*args],cwd=ROOT,env=env,text=True).strip()
 
-def prepare():
+def prepare(record=True):
     build();report=check()
     if report['errors']:raise SystemExit('\n'.join(report['errors']))
     subprocess.run(['git','fetch','origin','pages-site'],cwd=ROOT,check=True)
@@ -21,8 +21,9 @@ def prepare():
         commit=git('commit-tree',tree,'-p',parent,'-m','Publish AI collaboration series learner site',env=env)
     result={'previous_site_commit':parent,'release_tree':tree,'local_release_commit':commit,'site':'https://murphy456.github.io/How-to-Use-LLM-Better/','status':'prepared_not_pushed','validation':report}
     path=ROOT/'docs/verification/ai-collaboration-basics/release-preparation.json'
-    path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+    if record:path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(result,ensure_ascii=False,indent=2))
+    return result
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

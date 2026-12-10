@@ -2,12 +2,15 @@
 from pathlib import Path
 import json
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(ROOT/'scripts'))
+from build_series import load_series
 
 
 def modules():
-    return json.loads((ROOT / 'courses/ai-collaboration-basics/catalog.json').read_text())['modules']
+    return next(c['modules'] for c in load_series(ROOT)[1] if c['slug']=='ai-collaboration-basics')
 
 
 def verify_unit(identifier, text, errors):
