@@ -1,0 +1,424 @@
+{
+  "checked_on": "2026-12-09",
+  "source_commit": "6de2d78d0e43de16892bc311508ef6774df07401",
+  "published_commit": "0db4f206d2babd83c6c078b68de81045b27134f1",
+  "deployment_run": "https://github.com/Murphy456/How-to-Use-LLM-Better/actions/runs/48291722597",
+  "files_checked": 59,
+  "errors": [],
+  "results": [
+    {
+      "path": "06-演示材料/A01_活动资料整理/过程/02_读取覆盖_补读前.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "matches_build": true,
+      "sha256": "28c2794a0018ca29d9cc5e318570fa67f073227949eca397209615fcd477ef4f"
+    },
+    {
+      "path": "06-演示材料/B01_旧书交换海报/参考成果/亲子迁移参考.png",
+      "status": 200,
+      "content_type": "image/png",
+      "matches_build": true,
+      "sha256": "a7117f77e4058d8918bdd65a88d5c6adc57a364929a557927cc2224f50c56b66"
+    },
+    {
+      "path": "06-演示材料/P00_公开课/参考成果/帆布袋宣传示意.mp4",
+      "status": 200,
+      "content_type": "video/mp4",
+      "matches_build": true,
+      "sha256": "158948a03192e1b6218f4bbb7ec7d176b0eaba0f7da3faeb4f95b91d8a338485"
+    },
+    {
+      "path": "06-演示材料/P01_客服试行汇报/参考成果/客服试行汇报.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "matches_build": true,
+      "sha256": "9bd3771a2cd880c49fb8d21643b5bd37926589e1ebfc80e9e03bcf5c593f40ad"
+    },
+    {
+      "path": "06-演示材料/P01_客服试行汇报/参考成果/客服试行汇报.pptx",
+      "status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "matches_build": true,
+      "sha256": "d0c754f5a6607d4daea89ed6fd009c31c8f79376b2a4ecb897cb1c267ecb996e"
+    },
+    {
+      "path": "about/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "1f9431f73b65d4f9501c562fc86f01d64b0dd76c0c3ae7a444683e93dd1beec8"
+    },
+    {
+      "path": "assets/series.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "matches_build": true,
+      "sha256": "4dc6822732a5aa9a2ee831c5a8c99d0665c97754dd7e7c435f11e2210a1ab782"
+    },
+    {
+      "path": "assets/series.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "matches_build": true,
+      "sha256": "e197ea91da48a633feba910d31d830fc3d8b61242ea505e63c1bec29fd2a533a"
+    },
+    {
+      "path": "build-manifest.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "matches_build": true,
+      "sha256": "55adbaffb1b3f54e06825ac54178b100e1f9516d2e50a9010473f3d7b5cf4c6c"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "4fdd31fb70d2146f5a1a82a69c721ee4c362b3e593bc3744d256dfdd760a7aa7"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/agent/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "7fd8453c0e0f60870a2f1125d6fead6281383474ba92d4c7ece6b381a2d21711"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/api/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "fc292f3a69f050dcdedb0c82c7f5f0534b68f614bf628cdd16500ce0010a42f6"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/data/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "47b9286275ee42fa786fb6197f100ef2b51b12c185cf57a84bccbcff03dc232c"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/experience/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "ee490830daf4b2e6e1dd3ad0d5c8afa7358a2e0941feb5d7637a4ba6f9faac3a"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/image/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "c5e453916b63a05a5571ae5ae439d34f2666cb8574392a92945995083e597d77"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/method/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "b524de938f4ebb00378c72dcf65280b4d562a82a56d208152e9a96d25dd005be"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/poster/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "cf43d52e4218e1e7f07b5fc57e3e0806160a561bfd2acc577234f5a17efbaf9c"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/practice/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "29032284183341d6f4e36fc3b6c15cf12280ca92af9eebcfae1f813827dd4db8"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/presentation/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "bb0c0029321f96d5d1d7e77615f71e2f74fb323ccf314ca9fa176237acf03e9a"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/start/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "700872a8bb385a428e5f46ced14eaaf0ec025c609cd54382c48327ae3f82da2b"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/teaching/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "4d7cda3ca28676bdc605ff03404f586e64925bb2025e342f0e128ae6fd0105d3"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/video/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "9dd5d2ca7f7fc0d914a7b8042a2f36b0a37aa83021eb5264fbe69d0b887a8d7b"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/writing/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "dbb6b7652fa851846ff6a553947f889e53114a966b5c53e6fb94cab48cbe64d5"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/materials/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "df08875ed25660e500c15bb5442519c5767624aadf8aaba481687a94ca45c412"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/agent/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "9bb41e49f5297f4e3fe44e504e377828a140f7dc3f8b0121197b5b7370e689db"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/api/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "412d41dfdade1dbc57042db01378facc0d01f87781b9f79555e27d61d7884150"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/data/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "c998277f60c28fa42a84ad07decefe27036687e239ac8b0238537450bc922957"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/experience/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "0067422f802dcaaf18173a62ebfc3b67cfecb254125f25db2125a8d0c6af6ef1"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/image/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "abdd9933261a67f98ff5c726671f129278de6b38b2e514f8d7159a030b8cb55e"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/method/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "8261560aa6dd9ea172efcf719d7713ea871d60ab8ce19d6f7e2b24fe26260423"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/poster/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "44f995e165d1642da061480d7b7fc30959082c9c68ddaf7f8a0b445752dc89c9"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/practice/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "5b6b94d1a9f603caa1ffc7d6d9f07981382bc4f8f48b58b32da34908d57a969e"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/presentation/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "615e67b8b89803e4c46975faae5e940d306b6434f2a706df6f350345130e7de1"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/start/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "84b451eb7be61cefd1041a496a8085886819c29e4569e051e10d0999ef4a1cf5"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/teaching/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "240b95e6695e3a1607b7b6e92aad3610b3693b9290f2f72ab7381b5d9e135e47"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/video/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "91da2d317cf3554a18bdd1ff6dfc735ed3e5b5147cf0486bafc7737100ea8a6a"
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/writing/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "dc33dbe885387d467b1c162de0962f11f99310b778e78886a99ba7016d117baa"
+    },
+    {
+      "path": "courses/ai-foundations/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "75f144e45d865f2e4f5c6454244a1e0110812f1572cf1b792fe20ef1aa8667b4"
+    },
+    {
+      "path": "courses/ai-foundations/lessons/choose-an-entry/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "341a8429984d7dd2646879bc5924276f36ef52977bf98ed74a000c60706cf7dd"
+    },
+    {
+      "path": "courses/ai-foundations/lessons/files-and-checks/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "9eb238b43db8f7fde8d87f982a2ee072a9e3e3244b186a511ffded5e06a51413"
+    },
+    {
+      "path": "courses/ai-foundations/lessons/first-practice/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "90b177dad646af475efccbb40e8104b4bddab12419bb4bc0646668090b7ee10f"
+    },
+    {
+      "path": "courses/ai-foundations/lessons/how-ai-works/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "f2c5ada3abe3fc1e89cf523dac3d97588f35539cb19cbc1df02c9de1a6fcbe2f"
+    },
+    {
+      "path": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "7119c56f7154ebfec0ef923c59273bc4180a9b56fc8b0c4eb0bfe807a0f165cd"
+    },
+    {
+      "path": "courses/ai-foundations/lessons/models-and-tools/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "3dbac61c42967e0a77ccdf49cffdadb4fed1de1dd4034c90b8d7dfbb588418fa"
+    },
+    {
+      "path": "courses/ai-foundations/materials/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "bd44adc2466bdad0e8fd9c05a471dcce45fb6862eea3726c54d965334639979d"
+    },
+    {
+      "path": "courses/ai-foundations/slides/choose-an-entry/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "0e2354d2dd300766130929c61e4191dcb3c199581359f8a5d25cd60a9a050e33"
+    },
+    {
+      "path": "courses/ai-foundations/slides/files-and-checks/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "826f9496d1e7669543246cfb2cff1080689f0a7e77172fdc3f2c3f4ae4437262"
+    },
+    {
+      "path": "courses/ai-foundations/slides/first-practice/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "9bef60c834a7c6008108cb39e6bf495033e46c092c29fabf8ecc439847380ab6"
+    },
+    {
+      "path": "courses/ai-foundations/slides/how-ai-works/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "911ebb602fa82ab253a4a7066d06e6103c7292de3e516c06011b4e683f5b5203"
+    },
+    {
+      "path": "courses/ai-foundations/slides/inputs-and-dialogue/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "8e8e1fc80558fa78da01fac109ca5f461fd895d50046096d759c2db2993d759b"
+    },
+    {
+      "path": "courses/ai-foundations/slides/models-and-tools/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "841abba4252b5f1befed9025948111ca743a65022c4c995e8a55c92705eee449"
+    },
+    {
+      "path": "courses/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "4f7f4a8d7fcc68267465ba7b48b807934ca5d618c653783c6f81012365420f74"
+    },
+    {
+      "path": "glossary/guide/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "efcaa672f7d1c81d413cd8a1273598ce349b3c05dec180ea28de4224707e2b1a"
+    },
+    {
+      "path": "glossary/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "b0d46bd2d3fe9e666b8d1daba57da282e4bf6f6bf7aef1fd435805112ec1fb13"
+    },
+    {
+      "path": "help/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "a5aca4082ac93d689cc59621fd9d3afb517bb731bdbafd66b45f4ec335ad8705"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "5699e32fa713ef4aab7ed4133545986dd52b5e2f47f0978b936fee72ca1dc044"
+    },
+    {
+      "path": "learn/poster.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "c5d086e72546c123b1a3a8d2d05a72312a320074947366b8973cfbb40facb2f7"
+    },
+    {
+      "path": "learn/start.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "9f1e54ed9c77119555931440af336d39614baefbf35bc010a1ff62b9df5dac76"
+    },
+    {
+      "path": "slides/start.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "matches_build": true,
+      "sha256": "1bdead860c4ba88c9df823e125ecb9a253b92d835e0768054ed78abe3bbb6779"
+    }
+  ],
+  "scope": "HTTP content and byte comparison; browser interaction recorded separately"
+}
