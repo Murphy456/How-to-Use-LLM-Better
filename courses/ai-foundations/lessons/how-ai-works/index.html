@@ -6,10 +6,13 @@
 <p>你可以先把它理解为一位练过大量表达、能够根据眼前材料组织内容的助手。这个比方只帮助理解使用方式：模型并不是一个有亲身经历、会替承诺负责的人。</p>
 <p>如果只给“请写一份活动通知”，它还不知道活动时间、地点和参加办法。它可能追问，也可能写一份通用模板；有时还会把常见但未经提供的细节填进去。文字完整，并不代表资料完整。</p>
 <p>下面是一份<strong>虚构教学便签</strong>，后面几章会继续用它：</p>
+<section class="material-text"><p class="material-label">原始委托</p>
 <blockquote>
 <p>松果读书交流，2026年12月16日19:00—20:00，社区二楼阅览室。面向成年居民，每人可带一本最近读的书；免费参加，无需报名。希望写一段发在居民群里的通知。没有提供联系人和电话。</p>
 </blockquote>
-<p>把便签交过去，模型有了约束；只说“写得热情一些”，没有补上任何事实。两种输入可能都生成流畅文字，但你能核对的程度不同。</p>
+<p class="material-file"><a href="../../materials/读书交流连续便签.html#原始委托">单独阅读这份资料</a></p></section>
+把便签交过去，模型有了约束；只说“写得热情一些”，没有补上任何事实。两种输入可能都生成流畅文字，但你能核对的程度不同。
+
 <h2 id="学过什么与这次看见什么是两件事"><span class="section-number">1.2 </span>学过什么，与这次看见什么，是两件事</h2>
 <p>模型<a class="term-ref" data-term="training" data-title="训练" data-brief="用数据调整模型参数，形成或改变模型能力。" href="../../../../glossary/index.html#training" aria-label="训练：用数据调整模型参数，形成或改变模型能力。 查看完整词条">训练</a>会用数据调整模型参数，让它形成处理语言等任务的能力。日常发消息时，通常是在使用已经训练好的模型生成结果，这个运行过程也常叫<a class="term-ref" data-term="inference" data-title="模型运行（Inference）" data-brief="使用已经训练好的模型，根据输入产生输出。" href="../../../../glossary/index.html#inference" aria-label="Inference：使用已经训练好的模型，根据输入产生输出。 查看完整词条">Inference</a>。它不等于每发一条消息就重新训练模型。</p>
 <p>这一次的要求、便签、对话中被带入的内容和<a class="term-ref" data-term="tool" data-title="工具" data-brief="执行搜索、读取、计算或文件处理等具体操作的能力。" href="../../../../glossary/index.html#tool" aria-label="工具：执行搜索、读取、计算或文件处理等具体操作的能力。 查看完整词条">工具</a>结果，组成它本次可参考的<a class="term-ref" data-term="context" data-title="上下文" data-brief="模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。" href="../../../../glossary/index.html#context" aria-label="上下文：模型生成这一次结果时能够参考的信息，例如当前要求、带入的对话内容、资料片段和工具返回结果。 查看完整词条">上下文</a>。你把活动时间改为19:30，是在更新本次材料；不能因此说模型已经永久学会了这项社区活动。</p>
@@ -26,7 +29,12 @@
 <li>“带上最近读的一本书，来聊聊其中的一段。”</li>
 <li>“现场提供免费茶点，由王老师主持。”</li>
 </ol>
+<details>
+<summary>先作判断，再看分类依据</summary>
+
 <p>第一句有事实依据；第二句可以作为邀请表达，但仍需与组织者的要求一致；第三句加入了茶点和主持人，便签并未提供。你要练的是分开事实、表达和未知项，而不是把所有句子一律当成不可信。</p>
+</details>
+
 <p>本章可以带走的一句话是：**AI能帮你处理和生成内容，依据与交付仍要查到具体地方。**下一章把模型、产品和工具分开看，你就能理解为什么有的入口会写文字，却拿不出想要的文件。</p>
 <p>概念继续查：<a href="../../../../glossary/index.html#llm">大语言模型</a>、<a href="../../../../glossary/index.html#training">训练</a>、<a href="../../../../glossary/index.html#context">上下文</a>、<a href="../../../../glossary/index.html#inference">模型运行</a>。原理依据：<a href="https://developers.google.com/machine-learning/crash-course/llm/transformers">Google机器学习课程</a>。</p>
 </article><nav class="pager" aria-label="章节翻页"><a href="../models-and-tools/index.html"><small>下一章 · 第2章</small>分清模型、产品、工具和智能体</a></nav><p class="author-link"><a href="../../../../author/index.html#ai-foundations--how-ai-works">作者改稿：编辑本章</a></p></main><aside class="toc"><details open><summary>本章目录</summary><nav aria-label="本章目录"><a href="#一段回答是怎样接出来的">1.1 一段回答是怎样接出来的</a><a href="#学过什么与这次看见什么是两件事">1.2 学过什么，与这次看见什么，是两件事</a><a href="#为什么说得肯定仍然可能说错">1.3 为什么说得肯定，仍然可能说错</a><a href="#先做一个判断不急着学所有原理">1.4 先做一个判断，不急着学所有原理</a></nav></details></aside></div></div><footer><div class="container"><strong>AI协同</strong><p>从具体任务开始，把判断和检查带到自己的工作里。</p><a href="../../../index.html">全部课程</a> · <a href="../../../../help/index.html">操作帮助</a> · <a href="../../../../glossary/index.html">概念速查</a> · <a href="../../../../author/index.html">作者改稿</a></div></footer></body></html>
