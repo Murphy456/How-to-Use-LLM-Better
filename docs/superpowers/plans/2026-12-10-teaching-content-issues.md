@@ -20,3 +20,5 @@ Spec任务：[#51](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/51)
 教学判断未验证有效、工具账户未核验、真人效果未取得的情况分别记在作者/验收说明。线上发布与本轮仓库候选交付分开；不关闭原父任务来代替范围核对。
 
 已完成#52—#58，#51和#13保留开放。#59受浏览器预览认证及URL策略阻塞，不将静态检查写成实际浏览器通过。交付证据见[记录](../../verification/teaching-depth/delivery.md)。
+
+本轮实现已推送[草稿PR #60](https://github.com/Murphy456/How-to-Use-LLM-Better/pull/60)，main和线上版本未变。
