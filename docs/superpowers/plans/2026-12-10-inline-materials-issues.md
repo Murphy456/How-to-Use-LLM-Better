@@ -4,12 +4,12 @@
 
 | Issue | 可验收交付 | 章节数 | 前置 | 当前状态 |
 | --- | --- | --- | --- | --- |
-| [#45](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/45) | 先导连续便签、文件操作与起步练习 | 6 | 样章已发布 | 待实施 |
-| [#46](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/46) | 方法回看、一页说明与教师组卷 | 3 | 样章已发布 | 待实施 |
-| [#47](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/47) | 报名数据与汇报；源数据片段展示 | 2 | 样章已发布 | 待实施 |
-| [#48](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/48) | 图片与视频过程对照 | 2 | 样章已发布 | 待实施 |
-| [#49](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/49) | 智能体、模拟API、六路线独立任务 | 3 | #47 | 待实施 |
-| [#50](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/50) | 逐章覆盖复核、回归、发布与线上验收 | 全部16 | #45—#49 | 待实施 |
+| [#45](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/45) | 先导连续便签、文件操作与起步练习 | 6 | 样章已发布 | 改稿完成，待最终验收 |
+| [#46](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/46) | 方法回看、一页说明与教师组卷 | 3 | 样章已发布 | 改稿完成，待最终验收 |
+| [#47](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/47) | 报名数据与汇报；源数据片段展示 | 2 | 样章已发布 | 改稿完成，待最终验收 |
+| [#48](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/48) | 图片与视频过程对照 | 2 | 样章已发布 | 改稿完成，待最终验收 |
+| [#49](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/49) | 智能体、模拟API、六路线独立任务 | 3 | #47 | 改稿完成，待最终验收 |
+| [#50](https://github.com/Murphy456/How-to-Use-LLM-Better/issues/50) | 逐章覆盖复核、回归、发布与线上验收 | 全部16 | #45—#49 | 改稿完成，待最终验收 |
 
 按上述顺序实施。每批同时交付素材来源、正文位置、课件同步、折叠参考及检查，不把数据层和页面层拆成不可独立学习的任务。所有现有章节沿用自动编号和稳定地址。
 

@@ -12,6 +12,13 @@
       "route": "courses/ai-foundations/materials/起步练习与自检.html",
       "title": "起步练习与自检",
       "index": true
+    },
+    {
+      "source": "courses/ai-foundations/materials/读书交流连续便签.md",
+      "route": "courses/ai-foundations/materials/读书交流连续便签.html",
+      "title": "连续通知便签与更正",
+      "index": false,
+      "role": "learner"
     }
   ]
 }

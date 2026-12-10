@@ -213,7 +213,7 @@ class Renderer:
                     self.routes[inside(root,old)]=intro
                     self.routes[new_source]=intro
         self.routes[root/'README.md']='index.html'
-        self.materials=Materials(root,self.routes,self.resolve,self.render_markdown)
+        self.materials=Materials(root,self.routes,self.resolve,lambda text,source,output:render(text),self.prepare_markdown)
     def write(self,route,text):
         path=inside(self.out,route);path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text,encoding='utf-8')
         if path.suffix=='.html':self.pages.append(route)
@@ -241,13 +241,15 @@ class Renderer:
         if parsed.query:result+='?'+parsed.query
         if parsed.fragment:result+='#'+parsed.fragment
         return result
-    def render_markdown(self,text,source,output):
+    def prepare_markdown(self,text,source,output):
+        had_newline=text.endswith('\n')
         text=visible_names(text)
+        if not had_newline:text=text.removesuffix('\n')
         text=re.sub(r'\[([^\]]*)\]\(([^\n)]+)\)',lambda m:'['+m[1]+']('+self.resolve(m[2],source,output)+')',text)
-        return render(text)
+        return text
     def markdown(self,source,output):
         text=self.materials.expand(source.read_text(encoding='utf-8'),source,output)
-        result=self.render_markdown(text,source,output)
+        result=render(text)
         return self.glossary.annotate(result,output) if self.glossary else result
     def validate_materials(self):
         for course in self.courses:

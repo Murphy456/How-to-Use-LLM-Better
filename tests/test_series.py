@@ -134,13 +134,13 @@ class SeriesBuild(unittest.TestCase):
 
     def test_included_text_and_media_render_in_place_with_correct_relative_paths(self):
         p=self.root/'courses/first'
-        (p/'input.md').write_text('# 委托资料\n\n## 消息\n\n带上两本书。[查看要求](#要求)\n\n## 要求\n\n别漏地点。\n')
+        (p/'input.md').write_text('# 委托资料\n\n## 消息 A，稿件\n\n带上两本书。[查看要求](#要求)\n\n## 要求\n\n别漏地点。\n')
         (p/'demo.mp4').write_bytes(b'test fixture')
         (p/'sample.pdf').write_bytes(b'test fixture')
         (p/'desk.html').write_text('<html><body>编辑区</body></html>')
         resources=[{'source':'courses/first/'+name,'route':'courses/first/materials/'+name.replace('.md','.html')} for name in ('input.md','demo.mp4','sample.pdf','desk.html')]
         (p/'resources.json').write_text(json.dumps({'resources':resources}))
-        (p/'lesson.md').write_text('# first章节\n\n## 接任务\n\n{{include:input.md#消息}}\n\n![示意视频](demo.mp4)\n\n![题卷](sample.pdf)\n\n![编辑海报](desk.html)\n')
+        (p/'lesson.md').write_text('# first章节\n\n## 接任务\n\n{{include:input.md#消息 A，稿件}}\n\n![示意视频](demo.mp4)\n\n![题卷](sample.pdf)\n\n![编辑海报](desk.html)\n')
         out=self.root/'dist';build(self.root,out)
         page=(out/'courses/first/lessons/task/index.html').read_text()
         self.assertIn('带上两本书',page);self.assertIn('material-text',page)
@@ -170,5 +170,31 @@ class SeriesBuild(unittest.TestCase):
         matches=locate(self.root,'独特段落')
         self.assertEqual(len(matches),1)
         self.assertEqual(matches[0][3:5],('courses/first/lesson.md',3))
+
+    def test_data_fragments_preserve_identifiers_blank_zero_and_escaped_json(self):
+        p=self.root/'courses/first'
+        (p/'rows.csv').write_text('\ufeff记录号,金额\nX01,8\nX02,\nX03,0\n')
+        (p/'record.json').write_text(json.dumps({'_teaching':{'real_api_call':False},'id':'B01','text':'<script>unsafe</script> [x](unknown.md)'},ensure_ascii=False))
+        (p/'resources.json').write_text(json.dumps({'resources':[{'source':'courses/first/'+name,'route':'courses/first/materials/'+name} for name in ('rows.csv','record.json')]}))
+        (p/'lesson.md').write_text('# first章节\n\n## 读原始数据\n\n{{include:rows.csv#X02,X03}}\n\n{{include:record.json}}\n')
+        out=self.root/'dist';build(self.root,out)
+        for kind in ('lessons','slides'):
+            page=(out/f'courses/first/{kind}/task/index.html').read_text()
+            self.assertIn('选取2 / 共3条',page);self.assertIn('（空白）',page);self.assertIn('<td>0</td>',page)
+            self.assertIn('<td>X02</td>',page);self.assertNotIn('<td>X01</td>',page)
+            self.assertIn('B01',page);self.assertIn('&lt;script&gt;unsafe&lt;/script&gt;',page)
+            self.assertIn('[x](unknown.md)',page);self.assertNotIn('blob/main/unknown.md',page)
+        (p/'rows.csv').write_text('记录号,金额\nX01,8\nX02,17\nX03,0\n')
+        build(self.root,out)
+        self.assertIn('<td>17</td>',(out/'courses/first/lessons/task/index.html').read_text())
+
+    def test_invalid_data_selection_or_limit_cannot_replace_a_working_build(self):
+        p=self.root/'courses/first';(p/'rows.csv').write_text('id,value\nA,1\n')
+        (p/'resources.json').write_text(json.dumps({'resources':[{'source':'courses/first/rows.csv','route':'courses/first/materials/rows.csv'}]}))
+        out=self.root/'dist';build(self.root,out);before=(out/'index.html').read_bytes()
+        for reference in ('rows.csv#missing','rows.csv?limit=0','rows.csv?limit=51','rows.csv?other=1'):
+            (p/'lesson.md').write_text('# first章节\n\n{{include:'+reference+'}}\n')
+            with self.assertRaises(ValueError):build(self.root,out)
+            self.assertEqual((out/'index.html').read_bytes(),before)
 
 if __name__=='__main__':unittest.main()

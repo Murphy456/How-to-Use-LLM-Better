@@ -8,20 +8,22 @@ from reading import outline
 
 class Document(HTMLParser):
     def __init__(self,text):
-        super().__init__();self.ids=set();self.links=[];self.visible=[];self.ignore=0;self.feed(text)
+        super().__init__();self.ids=set();self.links=[];self.visible=[];self.ignore=0;self.data_depth=0;self.feed(text)
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag=='section' and (self.data_depth or 'data-preview' in a.get('class','').split()):self.data_depth+=1
         if a.get('id'):self.ids.add(a['id'])
         for key in ('href','src','poster','xlink:href') + (('data',) if tag=='object' else ()):
             if a.get(key):self.links.append(a[key])
         if tag in ('script','style','pre','code'):self.ignore+=1
-        if not self.ignore:
+        if not self.ignore and not self.data_depth:
             for key in ('aria-label','alt','title'):
                 if a.get(key):self.visible.append(a[key])
     def handle_endtag(self,tag):
+        if tag=='section' and self.data_depth:self.data_depth-=1
         if tag in ('script','style','pre','code'):self.ignore=max(0,self.ignore-1)
     def handle_data(self,data):
-        if not self.ignore:self.visible.append(data)
+        if not self.ignore and not self.data_depth:self.visible.append(data)
 
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 
