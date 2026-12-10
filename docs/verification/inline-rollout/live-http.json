@@ -1,0 +1,218 @@
+[
+  {
+    "route": "courses/ai-foundations/lessons/how-ai-works/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "00a97c1c58362a365eb5ff91f64690a2dd0bfb244d5648a9d9f816e54384e274"
+  },
+  {
+    "route": "courses/ai-foundations/slides/how-ai-works/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "4bf85b9c68bbbd0123e8f73a64eb0cc63a918b40ea1602d4fa92dea6967eec57"
+  },
+  {
+    "route": "courses/ai-foundations/lessons/models-and-tools/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "3132a5d41c8104fe9d6d40dd3c1a76789bde622ae0fbc2a9710dbe0b187d4bbd"
+  },
+  {
+    "route": "courses/ai-foundations/slides/models-and-tools/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "ee089e2e852437ca627e58f9dcf233d2ccf3e58ee87dd1bebb94fe10a6bbfcf5"
+  },
+  {
+    "route": "courses/ai-foundations/lessons/choose-an-entry/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "9c79541cc7a3e8e3152c516bb2d5ae1bfa59e2b7acf7c435a43f590b33a4c2c7"
+  },
+  {
+    "route": "courses/ai-foundations/slides/choose-an-entry/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "f533b4072254d31956cd526dd54da87b0534b74dd65cfa147b1a52229499c224"
+  },
+  {
+    "route": "courses/ai-foundations/lessons/inputs-and-dialogue/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "c70831d4c32b8aae38e66621247af69762ed729dc859c5e7a9177b8de1a02bdb"
+  },
+  {
+    "route": "courses/ai-foundations/slides/inputs-and-dialogue/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "400eaa1a86aab22ff6c17a20d2d7115d04346baea2d264c1f932fd24b3df68eb"
+  },
+  {
+    "route": "courses/ai-foundations/lessons/files-and-checks/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "959c9ff28bf2c86e94d161721d5cba142034ef6d2ea6fcc629782681669f6e2a"
+  },
+  {
+    "route": "courses/ai-foundations/slides/files-and-checks/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "2c6ce3371272b162cf2d98baea1633c20a2f45d314e09e96a06875b58f7195ba"
+  },
+  {
+    "route": "courses/ai-foundations/lessons/first-practice/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "730b3be1815240f32bb0e6c6c5bc2551a677f05480800e40495d99ef70e25762"
+  },
+  {
+    "route": "courses/ai-foundations/slides/first-practice/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "20d21d031a2f1b2897a08b7650d3c501921c7ce90e6a5056a0800ca6060998cd"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/method/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "442064b917d980e8bdb1be20eb43c4ef9ec9c4a738862da891b97b3941b61162"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/method/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "ac9b081cc6ca68caaf8b833d27095b14a2a7252b494816f11df6d87623625056"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/writing/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "69e820c050b988fb69757b7d1868f95631eedf60d143fe57e09a18b4adf9d8c3"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/writing/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "862840a647b6533c83a7c180e516041b903c895849604834c2d1d530d3eebd59"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/teaching/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "fc7b990c4a7aca56098e346f44611bed15b694755e827a6cc4c236ee5a8f8e6b"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/teaching/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "080e6e2d9e11b7c5e81be1269f735369c8118322daa4dfbdbf9f2e9550f6043b"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/image/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "bec755b45702c72e1a108817c9b3281a55b7a98ff8c1fd10c7214509f5d23a04"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/image/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "89f0047ef22720c3855fd6ae7b59f782e3575b21476f70f693fb95d9b910c1bb"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/data/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "5a10d4f11de7508bf9f1d1653a53e19d6efbb7af8b71a2d2fba2bc496baf2415"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/data/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "d4ea0ef42db6190dfe92af38edb0a7a6cfd71e64531e66b10c704bec8a01593e"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/presentation/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "8deb5b59e943ebe42c4e2beda500238aa37ea8f2b49ac98fb37ba67e26e4c39a"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/presentation/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "48441841c2b6b484caded86f0f99c8f56f0c83f31c253ace8ff966da25af5a1c"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/video/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "90fc3bc8201afb0cd9f71ecfb769665f72407d6a2651d6bd092ff743b025dcae"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/video/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "373752dce3f503c40dc8a896b963b91f3d84b32fd1b1cbb05bc761d95c4e0682"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/agent/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "858783171ae98897dbc1f30d6ad6cbd58d9f01b1005b14d2d4d80bcb7d4d0d76"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/agent/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "e5cd4a70a5cccc1358d6b27305bf233f90834ae3cdd5e9f23a70cc485574e855"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/api/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "e2b2468c3856fbea410859c9196e22d95181ac9d22486b44b8ef0b90eb375291"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/api/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "3daf59fee1241be5cbf670e440d79cc5d33ae6ba0656a278fca84a4c9e7b237a"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/lessons/practice/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "67e611c004a6524135f3ad55c73cc979bd27a66945bda572b0c534dace6fe962"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/slides/practice/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "36fbd48fc71f5002b46454d25970eb366e2f2345ee34002ee39d02bf16547446"
+  },
+  {
+    "route": "index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "68f28feb4eacd89837b2a4f4603631d53b3d9b89e3682d60d8f56191d1ae3928"
+  },
+  {
+    "route": "courses/ai-foundations/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "909e320e9f59b20ca73897d145131d8fc95737a87b21d0ce2478b3268165c3d1"
+  },
+  {
+    "route": "courses/ai-collaboration-basics/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "d2c2f9d80914149fb92edefe71c4fb82c0d7366c699e9bfdb6134aec3134e76d"
+  },
+  {
+    "route": "author/index.html",
+    "status": 200,
+    "same_bytes": true,
+    "sha256": "b2401944d9eadea316c83c599e342a0afb0a7484bb0c21c0d09901ede89e2e5a"
+  }
+]
