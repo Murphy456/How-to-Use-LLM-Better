@@ -1,0 +1,262 @@
+{
+  "checked_at": "2026-12-11T08:18:18.608258+08:00",
+  "source_commit": "7d2811368556a2921bc4eadab8d7094cea900e26",
+  "site_commit": "ab7cfd9cb915b190a312f23ff88c479535083748",
+  "site_tree": "f59d8258c80a2ad4a8744c3099e49e2d02b435e2",
+  "previous_site_commit": "2061ef2f68258353389e8249dcdb8c7edfbbce8e",
+  "deployment_run": "https://github.com/Murphy456/How-to-Use-LLM-Better/actions/runs/48680176121",
+  "results": [
+    {
+      "path": "author/index.html",
+      "status": 200,
+      "bytes": 37244,
+      "sha256": "7646c70e4c4b63f218607749c28a32bff6101f309deeab8414b4f7de782a4188",
+      "matches_candidate": true
+    },
+    {
+      "path": "build-manifest.json",
+      "status": 200,
+      "bytes": 159755,
+      "sha256": "51fa8cd9184801f11e2803f1a1ef5495d3e8c6c93a897969814c4ff55cf661c4",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/agent/index.html",
+      "status": 200,
+      "bytes": 33153,
+      "sha256": "3e7f2b02b2309b57347bcd08417b78c1442743fd0c8d9e672c431b5f726cc985",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/api/index.html",
+      "status": 200,
+      "bytes": 35182,
+      "sha256": "d51399f255b66a361df739e3d2ca128b37df2766b16bb5f457658a775ac02358",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/data/index.html",
+      "status": 200,
+      "bytes": 30604,
+      "sha256": "4d9446a146da33e3863efca1bb1834c2ec80c80ed2f116a425b75918c0409e42",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/experience/index.html",
+      "status": 200,
+      "bytes": 22758,
+      "sha256": "574580055007e34646447f9b185796651d730fa98cfe0538483219c83801f73a",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/image/index.html",
+      "status": 200,
+      "bytes": 22943,
+      "sha256": "2f28905b53c7314f07450c770a4475ec74ed5c7e420c5884778e32daaaf84120",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/method/index.html",
+      "status": 200,
+      "bytes": 21124,
+      "sha256": "cbe36c10ccc220c2c9c38a16433a941f84af8785bbfb93702d3c4cbf61b5d23f",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/poster/index.html",
+      "status": 200,
+      "bytes": 21379,
+      "sha256": "e9471ef1687848978fe8ea67d5d4c142d53a8f53736b4f899b2d8e5cf542c166",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/practice/index.html",
+      "status": 200,
+      "bytes": 24665,
+      "sha256": "5d5cc1dd256703eb9f55e2dd358b0dc3a2ed3e61a4f98fc4a9ae38257b3246cc",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/presentation/index.html",
+      "status": 200,
+      "bytes": 23379,
+      "sha256": "60757f07ce73157cf99aeb2c17980de7da72c3c4bcf4f2f2585b7bb23dc80943",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/teaching/index.html",
+      "status": 200,
+      "bytes": 24676,
+      "sha256": "987d54e562f71dcb314c511abccd2da34111355616b4a5077de9cb8839c55dbb",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/video/index.html",
+      "status": 200,
+      "bytes": 29242,
+      "sha256": "98105c35df7ab44c493b4d56e9dd5b29d7b98ad3823a967a790e5fdf4d0b403a",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/lessons/writing/index.html",
+      "status": 200,
+      "bytes": 20420,
+      "sha256": "1b5a3db76858df8ccb49eba432bf49e6296cd2d5060ffd0f6085f526f6be79ad",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/materials/B02_排查与改稿/01_问题与用途变化.html",
+      "status": 200,
+      "bytes": 2884,
+      "sha256": "d1f80c473084a190ee4812ea618726ec033eccf89f0d3cbe4d7e6dc2782dc459",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/materials/X01_独立迁移/01_新任务资料.html",
+      "status": 200,
+      "bytes": 8460,
+      "sha256": "ae6dfc4745153729b73e842da1207101c0b6b49d6304a4cd79bcbe7be83bcaee",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/materials/X01_独立迁移/02_本人记录.html",
+      "status": 200,
+      "bytes": 3687,
+      "sha256": "7c5fc51f236967cbdb07e0a6d4fcb154064b62e8d6b3ae52f0f11c19de100b39",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/materials/X01_独立迁移/03_完成后核验.html",
+      "status": 200,
+      "bytes": 4845,
+      "sha256": "f307e7514360ec4896bdbe97f9850b0b89d419aac851ca29ad25fe887e04010e",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/materials/X01_独立迁移/README.html",
+      "status": 200,
+      "bytes": 5695,
+      "sha256": "889bd97af8b943fd51d9b7e96e2d620bd9540e3231d79bfaeda7515c5098a4fd",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/agent/index.html",
+      "status": 200,
+      "bytes": 30308,
+      "sha256": "a703ae5d792095af03ef4b53f2f2a8b331f368fa58abd1132968279af9df6193",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/api/index.html",
+      "status": 200,
+      "bytes": 32429,
+      "sha256": "cb8db38e39edb1e002ea7b5dbd9d6418edbd11dad61194975b54ca36a9d4eaff",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/data/index.html",
+      "status": 200,
+      "bytes": 27757,
+      "sha256": "5f79f60d2957fb27d5446cd8aea7254505b29ed78d4450a2d3edbeb4b2eddefd",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/experience/index.html",
+      "status": 200,
+      "bytes": 19866,
+      "sha256": "6c720329b0658c31e473cfabdacbd3d31de0823eb31612c256f129af9c665044",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/image/index.html",
+      "status": 200,
+      "bytes": 19978,
+      "sha256": "194fdcd0e13376f8e8d9d5552a5afdd222e87187971ce89e476dcb8070ad280a",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/method/index.html",
+      "status": 200,
+      "bytes": 18446,
+      "sha256": "20bf259b4b1fd1e59f2c402bf6df0cb23aa5133a2e3308739ed5559c1c0eb54e",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/poster/index.html",
+      "status": 200,
+      "bytes": 18600,
+      "sha256": "d0371148446169e7bd4dbb54dae33a89ee788dbe5e6c6ccc686119114194f84d",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/practice/index.html",
+      "status": 200,
+      "bytes": 22105,
+      "sha256": "5ca50b7ff655d93db58ff3268d161291c71284e76c86fcbb0795ee603c6578a8",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/presentation/index.html",
+      "status": 200,
+      "bytes": 20615,
+      "sha256": "f05e21c8acc06c30e5385d34f68ca68dbbda5683dd69c0102d73b8e4ed0d63b1",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/teaching/index.html",
+      "status": 200,
+      "bytes": 21900,
+      "sha256": "170389efc5297e9617e92929c8f033cefe567fec253f627ab0e0a3824b996a29",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/video/index.html",
+      "status": 200,
+      "bytes": 26216,
+      "sha256": "89197102f5ecf6dd1d0490d8b654d4092895bc7d5fa62f7ad4ee2fee80a9544b",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/slides/writing/index.html",
+      "status": 200,
+      "bytes": 17575,
+      "sha256": "244883dfa7c268f4286d6fb667117992616eeeaceaf09fb550e69a851e9c4c1c",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-collaboration-basics/tools/案例与学习评价.html",
+      "status": 200,
+      "bytes": 5304,
+      "sha256": "94afcc85daa918715eee3832dcf8287436e594211fb1130f83f50d27eecc650f",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-foundations/lessons/first-practice/index.html",
+      "status": 200,
+      "bytes": 10562,
+      "sha256": "03b62f269a55885a38cc37870095f942c1e01e64beef4b1ff4d422922292ea25",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-foundations/materials/起步练习与自检.html",
+      "status": 200,
+      "bytes": 3582,
+      "sha256": "279fac17a5ddeda31758320fd9b76b24ee2347278ed91ea45084ae4dc339d7fe",
+      "matches_candidate": true
+    },
+    {
+      "path": "courses/ai-foundations/slides/first-practice/index.html",
+      "status": 200,
+      "bytes": 8798,
+      "sha256": "28220df7b7a9bac86fb02bb95a5e983fed07ec78ed55cc0d6070ae799b4e53ee",
+      "matches_candidate": true
+    },
+    {
+      "path": "shared/templates/任务工作卡.html",
+      "status": 200,
+      "bytes": 4878,
+      "sha256": "82adbe9037703e7c65a16db0a7c6a5daefba73cda24e6d773ac9f71242169ca4",
+      "matches_candidate": true
+    }
+  ]
+}

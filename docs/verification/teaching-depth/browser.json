@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "environment": "Cloud Chrome; public GitHub Pages",
+  "viewport": {
+    "width": 1363,
+    "height": 936
+  },
+  "source_commit": "7d2811368556a2921bc4eadab8d7094cea900e26",
+  "site_commit": "ab7cfd9cb915b190a312f23ff88c479535083748",
+  "reading_checks": [
+    {
+      "slug": "method",
+      "page_scroll_width": 1348,
+      "horizontal_page_overflow": false,
+      "prompt_initially_closed": true,
+      "open_then_close": true,
+      "disclosures_checked": 4
+    },
+    {
+      "slug": "data",
+      "page_scroll_width": 1348,
+      "horizontal_page_overflow": false,
+      "prompt_initially_closed": true,
+      "open_then_close": true,
+      "disclosures_checked": 1
+    },
+    {
+      "slug": "presentation",
+      "page_scroll_width": 1348,
+      "horizontal_page_overflow": false,
+      "prompt_initially_closed": true,
+      "open_then_close": true,
+      "disclosures_checked": 1
+    },
+    {
+      "slug": "practice",
+      "page_scroll_width": 1348,
+      "horizontal_page_overflow": false,
+      "prompt_initially_closed": true,
+      "open_then_close": true,
+      "disclosures_checked": 1
+    },
+    {
+      "slug": "poster",
+      "page_scroll_width": 1348,
+      "horizontal_page_overflow": false,
+      "prompt_initially_closed": true,
+      "open_then_close": true,
+      "disclosures_checked": 1
+    }
+  ],
+  "workbench": {
+    "iframe": "Fields changed to 社区旧书交换 / 15:00—17:00; page reported PNG download initiated; download event was not captured before timeout.",
+    "standalone": "Same published workbench opened through lesson link; title/time changed; actual PNG and HTML downloads received.",
+    "png": {
+      "bytes": 179966,
+      "width": 1080,
+      "height": 1440,
+      "sha256": "10b626f811cfc77beee7c7da1d0dc5f468262f9470f5cabcb2db86661a213d43",
+      "visual_check": "Title/time match edits; other activity facts remain; first-version low contrast retained deliberately."
+    },
+    "html": {
+      "bytes": 18586,
+      "sha256": "42954673e97db078eaaf45897806fa583a62b4db4f7f3141ed6b52efe9fb0bce",
+      "saved_state": {
+        "title1": "社区旧书交换",
+        "time": "15:00—17:00",
+        "place": "松果社区活动室",
+        "emphasis": false
+      },
+      "saved_state_checked": true,
+      "download_reopened_in_browser": false
+    }
+  },
+  "slides": {
+    "slug": "presentation",
+    "button_counter_sequence": [
+      "1 / 6",
+      "2 / 6",
+      "1 / 6"
+    ],
+    "width": 1363,
+    "page_scroll_width": 1363,
+    "keyboard": "locator.press failed; not counted as passed"
+  },
+  "course_entry": {
+    "heading": "AI 协同快速入门实战课",
+    "lesson_links": 13,
+    "page_scroll_width": 1348,
+    "horizontal_page_overflow": false
+  },
+  "not_tested": [
+    "360/768/1280 resized browser viewports",
+    "JavaScript disabled in current release",
+    "Browser reopening of downloaded HTML",
+    "Slides left/right keyboard navigation"
+  ],
+  "followup": "https://github.com/Murphy456/How-to-Use-LLM-Better/issues/61",
+  "effectiveness": "No human learning-effect validation"
+}
