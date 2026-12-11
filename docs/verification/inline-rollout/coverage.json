@@ -227,7 +227,7 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/method/index.html",
-          "folded_reference_count": 1,
+          "folded_reference_count": 5,
           "embedded_media": [
             {
               "tag": "img",
@@ -247,7 +247,7 @@
         },
         {
           "route": "courses/ai-collaboration-basics/slides/method/index.html",
-          "folded_reference_count": 1,
+          "folded_reference_count": 5,
           "embedded_media": [
             {
               "tag": "img",
@@ -307,7 +307,7 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/writing/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "object",
@@ -327,7 +327,7 @@
         },
         {
           "route": "courses/ai-collaboration-basics/slides/writing/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "object",
@@ -392,7 +392,7 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/teaching/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "object",
@@ -419,7 +419,7 @@
         },
         {
           "route": "courses/ai-collaboration-basics/slides/teaching/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "object",
@@ -516,7 +516,7 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/image/index.html",
-          "folded_reference_count": 1,
+          "folded_reference_count": 3,
           "embedded_media": [
             {
               "tag": "img",
@@ -585,7 +585,7 @@
         },
         {
           "route": "courses/ai-collaboration-basics/slides/image/index.html",
-          "folded_reference_count": 1,
+          "folded_reference_count": 3,
           "embedded_media": [
             {
               "tag": "img",
@@ -699,7 +699,7 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/data/index.html",
-          "folded_reference_count": 4,
+          "folded_reference_count": 6,
           "embedded_media": [
             {
               "tag": "img",
@@ -712,7 +712,7 @@
         },
         {
           "route": "courses/ai-collaboration-basics/slides/data/index.html",
-          "folded_reference_count": 4,
+          "folded_reference_count": 6,
           "embedded_media": [
             {
               "tag": "img",
@@ -785,7 +785,7 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/presentation/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "object",
@@ -812,7 +812,7 @@
         },
         {
           "route": "courses/ai-collaboration-basics/slides/presentation/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "object",
@@ -894,7 +894,7 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/video/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "video",
@@ -935,7 +935,7 @@
         },
         {
           "route": "courses/ai-collaboration-basics/slides/video/index.html",
-          "folded_reference_count": 2,
+          "folded_reference_count": 4,
           "embedded_media": [
             {
               "tag": "video",
@@ -1066,12 +1066,12 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/agent/index.html",
-          "folded_reference_count": 8,
+          "folded_reference_count": 11,
           "embedded_media": []
         },
         {
           "route": "courses/ai-collaboration-basics/slides/agent/index.html",
-          "folded_reference_count": 8,
+          "folded_reference_count": 11,
           "embedded_media": []
         }
       ]
@@ -1136,12 +1136,12 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/api/index.html",
-          "folded_reference_count": 5,
+          "folded_reference_count": 8,
           "embedded_media": []
         },
         {
           "route": "courses/ai-collaboration-basics/slides/api/index.html",
-          "folded_reference_count": 5,
+          "folded_reference_count": 8,
           "embedded_media": []
         }
       ]
@@ -1226,12 +1226,12 @@
       "pages": [
         {
           "route": "courses/ai-collaboration-basics/lessons/practice/index.html",
-          "folded_reference_count": 11,
+          "folded_reference_count": 12,
           "embedded_media": []
         },
         {
           "route": "courses/ai-collaboration-basics/slides/practice/index.html",
-          "folded_reference_count": 11,
+          "folded_reference_count": 12,
           "embedded_media": []
         }
       ]

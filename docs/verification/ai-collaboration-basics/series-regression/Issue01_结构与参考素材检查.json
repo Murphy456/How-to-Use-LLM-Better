@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-09",
+  "checked_on": "2026-12-10",
   "date": "2026-12-01",
   "scope": "课程结构、源图与静态参考成果；不含浏览器交互",
   "lessons": 57,
@@ -23,7 +23,7 @@
     155,
     160
   ],
-  "local_links_checked": 1042,
+  "local_links_checked": 1124,
   "reference_artifacts": [
     {
       "name": "第一版",
